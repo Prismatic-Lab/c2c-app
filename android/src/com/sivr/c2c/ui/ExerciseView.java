@@ -583,6 +583,7 @@ public final class ExerciseView extends LinearLayout {
         final List<Spinner> spinners = new ArrayList<>();
         final List<Integer> answer;
         final List<String> labels = new ArrayList<>();
+        final List<Integer> last = new ArrayList<>();
         final JSONArray right;
         boolean restoring;
 
@@ -624,18 +625,22 @@ public final class ExerciseView extends LinearLayout {
                 };
                 ad.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
                 sp.setAdapter(ad);
+                final int row_ = k;
                 sp.setOnItemSelectedListener(new AdapterView.OnItemSelectedListener() {
-                    public void onItemSelected(AdapterView<?> p, View v, int pos, long id) { if (!restoring && ready) changed(Match.this); }
+                    public void onItemSelected(AdapterView<?> p, View v, int pos, long id) {
+                        if (restoring || pos == last.get(row_)) return;
+                        last.set(row_, pos);
+                        changed(Match.this);
+                    }
                     public void onNothingSelected(AdapterView<?> p) {}
                 });
                 spinners.add(sp);
+                last.add(0);
                 row.addView(sp, Ui.lp(Ui.dp(act, 92), ViewGroup.LayoutParams.WRAP_CONTENT));
                 view.addView(row, Ui.mw());
             }
             addFeedbackView();
-            view.post(new Runnable() { public void run() { ready = true; } });
         }
-        boolean ready;
 
         Object answer() {
             JSONArray a = new JSONArray();
@@ -645,7 +650,11 @@ public final class ExerciseView extends LinearLayout {
         void restore(Object a) {
             restoring = true;
             JSONArray j = (JSONArray) a;
-            for (int k = 0; k < spinners.size() && k < j.length(); k++) spinners.get(k).setSelection(j.optInt(k) + 1, false);
+            for (int k = 0; k < spinners.size() && k < j.length(); k++) {
+                int pos = Math.max(0, Math.min(j.optInt(k) + 1, spinners.get(k).getCount() - 1));
+                spinners.get(k).setSelection(pos, false);
+                last.set(k, pos);
+            }
             restoring = false;
         }
         Boolean check() {
@@ -671,7 +680,7 @@ public final class ExerciseView extends LinearLayout {
             if (!prev.contains(line)) feedback.setText(prev.isEmpty() ? line : prev + "\n" + line);
             if (prev.isEmpty()) feedback.setTextColor(ok);
         }
-        void reset() { super.reset(); restoring = true; for (Spinner s : spinners) s.setSelection(0, false); restoring = false; }
+        void reset() { super.reset(); restoring = true; for (int k = 0; k < spinners.size(); k++) { spinners.get(k).setSelection(0, false); last.set(k, 0); } restoring = false; }
     }
 
     // order --------------------------------------------------------------
