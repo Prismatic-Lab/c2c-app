@@ -1,0 +1,10 @@
+build/
+dist/
+deps/ex/
+deps/flat/
+deps/m2/
+android/lib/
+*.jks
+*.keystore
+.pass
+*.idsig

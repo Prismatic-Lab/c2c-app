@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "id": "unit-00",
+  "number": 0,
+  "title": "Sample Unit: Weddings",
+  "pages": [1, 4],
+  "sections": [
+    {
+      "id": "u00-p1",
+      "title": "Part 1: Getting Married",
+      "kind": "part1",
+      "blocks": [
+        {"id": "u00-p1-b01", "type": "heading", "level": 1, "text": "Before Reading"},
+        {"id": "u00-p1-b02", "type": "instruction", "text": "Look at the picture and answer the questions with a partner.", "fa": "به تصویر نگاه کن و با هم‌گروهی‌ات به سؤال‌ها جواب بده."},
+        {"id": "u00-p1-b03", "type": "image", "src": "images/u00-couple.webp", "caption": "A couple on their wedding day."},
+        {"id": "u00-p1-b04", "type": "skill", "title": "Reading Skill: Scanning", "text": "Scanning means looking quickly through a text to find a specific piece of information, such as a name, a date, or a number. You do not read every word."},
+        {"id": "u00-p1-b05", "type": "heading", "level": 2, "text": "Reading"},
+        {"id": "u00-p1-r1", "type": "reading", "title": "The Couple That Loves Weddings", "source": "Adapted for testing", "words": 142,
+          "paragraphs": [
+            {"n": 1, "sentences": ["Mr. and Mrs. Hill got married in 1998 in a small church in Ohio.", "Since then, they have renewed their vows 12 times, each time in a different country.", "Their friends think they are a little crazy."]},
+            {"n": 2, "sentences": ["Dr. Ann Hill, a teacher, says that every wedding feels like the first one.", "\u201cWe save money all year for the next trip,\u201d she explains.", "Her husband, Tom, agrees with her completely."]},
+            {"n": 3, "sentences": ["Last year they went to Iran and had a traditional Persian ceremony.", "They were surprised by how kind and welcoming the people were.", "Next year, they hope to get married again on a mountain in Nepal."]}
+          ]},
+        {"id": "u00-p1-b06", "type": "vocab", "items": [
+          {"word": "renew", "def": "to do something again", "example": "They renewed their vows on the beach."},
+          {"word": "ceremony", "def": "a formal event, such as a wedding", "example": "The ceremony lasted two hours."},
+          {"word": "attitude", "def": "the way you think or feel about something", "example": "She has a positive attitude."}
+        ]},
+        {"id": "u00-p1-b07", "type": "table", "rows": [["Year", "Country", "Kind of wedding"], ["1998", "USA", "church"], ["2024", "Iran", "Persian ceremony"], ["2026", "Nepal", "mountain"]]},
+        {"id": "u00-p1-ex-a", "type": "exercise", "title": "A. Finding Main Ideas", "instruction": "Circle the correct answer.", "ref": "u00-p1-r1",
+          "items": [
+            {"kind": "mcq", "q": "What is the main idea of the reading?", "options": ["a. The Hills like to travel for work.", "b. The Hills have married each other many times.", "c. The Hills had a big wedding in 1998."], "answer": [1], "explain": "Paragraph 1: they have renewed their vows 12 times.", "explain_fa": "پاراگراف ۱: آن‌ها ۱۲ بار پیمانشان را تازه کرده‌اند."},
+            {"kind": "mcq", "q": "Which TWO countries are in the reading?", "options": ["a. Iran", "b. France", "c. Nepal", "d. Japan"], "answer": [0, 2], "explain": "Iran (paragraph 3) and Nepal (paragraph 3)."}
+          ]},
+        {"id": "u00-p1-ex-b", "type": "exercise", "title": "B. True or False?", "instruction": "Write T for true or F for false.", "ref": "u00-p1-r1",
+          "items": [
+            {"kind": "tf", "q": "The Hills got married in a church.", "answer": true, "explain": "Paragraph 1: in a small church in Ohio."},
+            {"kind": "tf", "q": "Their friends think they are normal.", "answer": false, "explain": "Paragraph 1: their friends think they are a little crazy."},
+            {"kind": "tf", "q": "Does Tom agree with Ann?", "labels": ["Yes", "No"], "answer": true, "explain": "Paragraph 2: he agrees with her completely."}
+          ]},
+        {"id": "u00-p1-ex-c", "type": "exercise", "title": "C. Vocabulary", "instruction": "Complete the sentences with words from the box.", "ref": null,
+          "items": [
+            {"kind": "fill", "q": "They got married in ___ in Ohio.", "answer": ["1998"], "alts": [["nineteen ninety-eight"]]},
+            {"kind": "fill", "q": "The ___ in Iran was a traditional Persian ___ .", "answer": ["wedding", "ceremony"], "bank": ["ceremony", "wedding", "attitude", "vows"]},
+            {"kind": "odd", "q": "attitudes", "options": ["viewpoints", "outlooks", "decrease"], "answer": [2], "explain": "decrease does not mean a way of thinking."}
+          ]},
+        {"id": "u00-p1-ex-d", "type": "exercise", "title": "D. Matching", "instruction": "Match the words with their meanings.", "ref": null,
+          "items": [
+            {"kind": "match", "left": ["renew", "ceremony", "welcoming"], "right": ["a formal event", "friendly to guests", "do again"], "answer": [2, 0, 1]}
+          ]},
+        {"id": "u00-p1-ex-e", "type": "exercise", "title": "E. Sequencing", "instruction": "Put the events in the correct order.", "ref": "u00-p1-r1",
+          "items": [
+            {"kind": "order", "items": ["They had a Persian ceremony in Iran.", "They got married in Ohio.", "They hope to marry on a mountain in Nepal."], "answer": [1, 0, 2]}
+          ]},
+        {"id": "u00-p1-ex-f", "type": "exercise", "title": "F. Discussion", "instruction": "Answer the questions.", "ref": null,
+          "items": [
+            {"kind": "open", "q": "Would you like to renew your wedding vows? Why or why not?", "model": "Yes, I would. I think it is a nice way to remember the first day. We can also travel to a new place.", "keywords": ["yes", "no", "because", "remember"]},
+            {"kind": "note", "q": "Time yourself as you read the text again. Write your time in the chart."}
+          ]},
+        {"id": "u00-p1-b08", "type": "chart", "title": "Timed Repeated Reading Chart", "note": "Read the text three times and write your reading time each time."}
+      ]
+    },
+    {
+      "id": "u00-ext",
+      "title": "Extensive Reading",
+      "kind": "extensive",
+      "blocks": [
+        {"id": "u00-ext-b01", "type": "heading", "level": 3, "text": "A Short Story"},
+        {"id": "u00-ext-r1", "type": "reading", "title": "The Ring", "words": 48,
+          "paragraphs": [
+            {"n": 1, "sentences": ["It was 6 p.m. when Sam finally found the ring under the sofa.", "He smiled, put it in his pocket, and called Mrs. Lee at No. 5 Park St.", "\u201cI've got it!\u201d he said."]}
+          ]}
+      ]
+    }
+  ]
+}
