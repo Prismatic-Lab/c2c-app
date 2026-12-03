@@ -1,0 +1,1696 @@
+{
+ "schema": 1,
+ "id": "unit-06",
+ "number": 6,
+ "title": "Age",
+ "pages": [
+  71,
+  84
+ ],
+ "sections": [
+  {
+   "id": "u06-intro",
+   "title": "Unit 6: Age",
+   "kind": "intro",
+   "blocks": [
+    {
+     "id": "u06-intro-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Unit 6: Age"
+    },
+    {
+     "id": "u06-intro-ex-discuss",
+     "type": "exercise",
+     "title": "Discuss the questions.",
+     "instruction": "Discuss the questions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "1. Who is the oldest person you know?",
+       "model": "The oldest person I know is my grandmother. She is 89 years old, and she still cooks for the whole family."
+      },
+      {
+       "kind": "open",
+       "q": "2. Why do some people live longer than other people?",
+       "model": "I think some people live longer because they eat healthy food, exercise, and don’t smoke. Their genes are important too."
+      }
+     ],
+     "fa": "درباره‌ی این سؤال‌ها گفت‌وگو کن."
+    },
+    {
+     "id": "u06-intro-b02",
+     "type": "reading",
+     "title": "About This Unit",
+     "words": 65,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "This unit is about how long people live.",
+        "In Part 1, you will read about someone who lived a long life.",
+        "In Part 2, you will read about a scientist who studies aging.",
+        "The unit is followed by Extensive Reading 6, which is an extract from a book called Christmas in Prague.",
+        "It is about an old man who has a secret from his past."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u06-p1",
+   "title": "Part 1: The Secret to a Long Life",
+   "kind": "part1",
+   "blocks": [
+    {
+     "id": "u06-p1-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Part 1: The Secret to a Long Life"
+    },
+    {
+     "id": "u06-p1-b02",
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading"
+    },
+    {
+     "id": "u06-p1-ex-before",
+     "type": "exercise",
+     "title": "Before Reading",
+     "instruction": "Look at the photo on page 73. Do you think the statements are true (T) or false (F)? Check your guesses after reading.",
+     "ref": "u06-p1-reading",
+     "items": [
+      {
+       "kind": "tf",
+       "q": "1. The woman in the photo lived to be 150 years old.",
+       "answer": false,
+       "explain": "Jeanne Calment lived to the age of 122."
+      },
+      {
+       "kind": "tf",
+       "q": "2. She smoked for over 100 years.",
+       "answer": false,
+       "explain": "The text says she smoked for 100 years, not over 100 years (she stopped at 121)."
+      },
+      {
+       "kind": "tf",
+       "q": "3. She learned the sport of fencing when she was 85.",
+       "answer": true,
+       "explain": "“At the age of 85, she learned fencing.”"
+      }
+     ],
+     "fa": "به عکس نگاه کن و حدس بزن جمله‌ها درست‌اند یا غلط."
+    },
+    {
+     "id": "u06-p1-b03",
+     "type": "skill",
+     "title": "Comprehension Strategy: Identifying Meaning From Context",
+     "text": "You can often work out the meaning of words you don’t know from the words and phrases nearby. Try to work out the part of speech (noun, verb, adjective, adverb) of the new word. Look at the sentences before and after the word. They may use words with the same meaning or with the opposite meaning."
+    },
+    {
+     "id": "u06-p1-ex-a",
+     "type": "exercise",
+     "title": "A. Meaning from Context",
+     "instruction": "Find the words in bold in the text. Use the strategy to work out the meanings, then circle the answers.",
+     "ref": "u06-p1-reading",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "1. Life expectancy (par. 2) means something about ___ .",
+       "options": [
+        "age",
+        "birthday parties"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Life expectancy = how many years people usually live (63, 85, 78 years)."
+      },
+      {
+       "kind": "mcq",
+       "q": "2. Gender (par. 4) means something about ___ .",
+       "options": [
+        "men and women",
+        "countries"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "The paragraph compares women and men."
+      },
+      {
+       "kind": "mcq",
+       "q": "3. Marital status (par. 5) means something about ___ .",
+       "options": [
+        "health",
+        "marriage"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "The paragraph compares married and single people."
+      }
+     ],
+     "fa": "معنی کلمه‌های پررنگ را از روی متن حدس بزن و گزینه‌ی درست را انتخاب کن."
+    },
+    {
+     "id": "u06-p1-b04",
+     "type": "instruction",
+     "text": "B. Read the text again and answer the questions that follow.",
+     "fa": "متن را دوباره بخوان و به سؤال‌های بعدی جواب بده."
+    },
+    {
+     "id": "u06-p1-reading",
+     "type": "reading",
+     "title": "The Secret to a Long Life",
+     "words": 410,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "What is the secret to a long life?",
+        "The oldest known person on record is a French woman, Jeanne Calment.",
+        "She seemed to disprove the idea that healthy living was the answer.",
+        "Despite smoking for 100 years, she lived to the age of 122.",
+        "She believed her long life was thanks to her diet."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "The average life expectancy for all people in the world today is 63 years.",
+        "This figure varies widely from country to country.",
+        "Japan has the world’s highest life expectancy; 85 for women and 78 for men.",
+        "More than 20,000 of its population have celebrated their 100th birthday.",
+        "Researchers believe part of the reason for this lies in the healthy Japanese diet and their good health care system."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "People who live in developed countries generally live longer than those who live in poorer parts of the world.",
+        "Factors like war, disease, quality of diet, and access to health care all affect life expectancy.",
+        "When a country’s health care and education improve, life expectancy goes up."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "Another important factor is gender.",
+        "Women, on average, live longer than men.",
+        "Over 80 percent of people who live beyond the age of 100 are women.",
+        "The reasons for this are not fully understood.",
+        "Some scientists believe that women are born with genes that help them live longer than men.",
+        "Others argue that men often lead more risky lifestyles that put them at greater chance of dying than women.",
+        "They have more dangerous jobs.",
+        "Also, men generally drive more, and also smoke more than women.",
+        "Men are even killed more often than women."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "Another area that researchers have looked at is marital status.",
+        "They have not found a clear difference in life expectancy between married women and single women.",
+        "However, one British study found that married men appeared to live longer, on average, than single men.",
+        "This may be because married men tend to have a healthier lifestyle than single men.",
+        "They eat more healthily, and, on average, take fewer risks."
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "Jeanne Calment did not seem to worry about taking risks.",
+        "At the age of 85, she learned fencing.",
+        "At the age of 100, she was still riding a bicycle.",
+        "She gave up smoking when she was 121, but not for health reasons.",
+        "She couldn’t see clearly enough to light the cigarettes herself, and she was too proud to ask other people to do it for her.",
+        "Perhaps the secret to her age was that she never got bored with life."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u06-p1-b05",
+     "type": "heading",
+     "level": 2,
+     "text": "Checking Comprehension"
+    },
+    {
+     "id": "u06-p1-ex-cc-a",
+     "type": "exercise",
+     "title": "A. True or False?",
+     "instruction": "Mark the statements true (T) or false (F). Correct the ones which are false.",
+     "ref": "u06-p1-reading",
+     "items": [
+      {
+       "kind": "tf",
+       "q": "1. This article is about what causes people to live a long life.",
+       "answer": true,
+       "explain": "It discusses diet, health care, gender, marital status and lifestyle."
+      },
+      {
+       "kind": "tf",
+       "q": "2. Life expectancy is similar for all people around the world.",
+       "answer": false,
+       "explain": "Correction: Life expectancy varies widely from country to country."
+      },
+      {
+       "kind": "tf",
+       "q": "3. The food people eat does not affect how long they live.",
+       "answer": false,
+       "explain": "Correction: Diet affects how long people live (e.g. the healthy Japanese diet; quality of diet is a factor)."
+      },
+      {
+       "kind": "tf",
+       "q": "4. Activities such as driving can affect life expectancy.",
+       "answer": true,
+       "explain": "Men drive more and lead riskier lifestyles, which puts them at greater chance of dying."
+      },
+      {
+       "kind": "tf",
+       "q": "5. We don’t know for certain why women live longer than men.",
+       "answer": true,
+       "explain": "“The reasons for this are not fully understood.”"
+      },
+      {
+       "kind": "tf",
+       "q": "6. Jeanne Calment proves the theory that a risky lifestyle lowers life expectancy.",
+       "answer": false,
+       "explain": "Correction: Jeanne Calment seemed to disprove the theory: she smoked and took risks but lived to 122."
+      }
+     ],
+     "fa": "درست یا غلط بودن جمله‌ها را مشخص کن و جمله‌های غلط را اصلاح کن."
+    },
+    {
+     "id": "u06-p1-ex-cc-b",
+     "type": "exercise",
+     "title": "B. Jeanne Calment’s Chart",
+     "instruction": "Fill in the blanks in the chart to show what Jeanne Calment was doing at each age. Write yes or no.",
+     "ref": "u06-p1-reading",
+     "items": [
+      {
+       "kind": "fill",
+       "q": "1. Age 25 — Smoking: ___ Fencing: ___",
+       "answer": [
+        "yes",
+        "no"
+       ],
+       "explain": "She smoked for 100 years until 121 (so from about age 21); she learned fencing at 85."
+      },
+      {
+       "kind": "fill",
+       "q": "2. Age 85 — Smoking: ___ Fencing: ___",
+       "answer": [
+        "yes",
+        "yes"
+       ],
+       "explain": "She still smoked, and she learned fencing at 85."
+      },
+      {
+       "kind": "fill",
+       "q": "3. Age 100 — Smoking: ___ Riding a bicycle: ___",
+       "answer": [
+        "yes",
+        "yes"
+       ],
+       "explain": "She still smoked, and “at the age of 100, she was still riding a bicycle.”"
+      },
+      {
+       "kind": "fill",
+       "q": "4. Age 121 — Smoking: ___",
+       "answer": [
+        "no"
+       ],
+       "explain": "“She gave up smoking when she was 121.”"
+      }
+     ],
+     "fa": "جدول را با yes یا no پر کن."
+    },
+    {
+     "id": "u06-p1-b06",
+     "type": "heading",
+     "level": 2,
+     "text": "Looking at Vocabulary in Context"
+    },
+    {
+     "id": "u06-p1-ex-voc-a",
+     "type": "exercise",
+     "title": "A. Correct Definitions",
+     "instruction": "Find the words in bold in the text. Circle the correct definitions.",
+     "ref": "u06-p1-reading",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "1. If you disprove (par. 1) an idea, you show it is ___ .",
+       "options": [
+        "true",
+        "false"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Disprove = show something is false."
+      },
+      {
+       "kind": "mcq",
+       "q": "2. Population (par. 2) means the ___ .",
+       "options": [
+        "number of people in a particular area",
+        "things that people enjoy"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Population = the people living in a place."
+      },
+      {
+       "kind": "mcq",
+       "q": "3. Developed countries (par. 3) are countries with ___ .",
+       "options": [
+        "an advanced level of technology",
+        "not much technology"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Developed countries are rich and modern."
+      },
+      {
+       "kind": "mcq",
+       "q": "4. Genes (par. 4) are ___ .",
+       "options": [
+        "parts of a cell in humans, animals, and plants",
+        "parts of a computer"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Genes are passed from parents to children."
+      },
+      {
+       "kind": "mcq",
+       "q": "5. A risky (par. 4) activity is ___ .",
+       "options": [
+        "safe",
+        "unsafe"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Risky = dangerous."
+      },
+      {
+       "kind": "mcq",
+       "q": "6. Your lifestyle (par. 4) is ___ .",
+       "options": [
+        "the clothes you wear",
+        "the way you live"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Lifestyle = the way you live (food, work, habits)."
+      }
+     ],
+     "fa": "کلمه‌های پررنگ را در متن پیدا کن و تعریف درست را انتخاب کن."
+    },
+    {
+     "id": "u06-p1-ex-voc-b",
+     "type": "exercise",
+     "title": "B. Fill in the Blanks",
+     "instruction": "Fill in the blanks with the correct form of the words in A.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "fill",
+       "q": "1. Good health care and education is available for many people in ___ .",
+       "answer": [
+        "developed countries"
+       ],
+       "bank": [
+        "disprove",
+        "population",
+        "developed countries",
+        "genes",
+        "risky",
+        "lifestyle"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "2. Scientists ___ the old belief that the world is flat.",
+       "answer": [
+        "disproved"
+       ],
+       "alts": [
+        [
+         "have disproved"
+        ]
+       ],
+       "bank": [
+        "disprove",
+        "population",
+        "developed countries",
+        "genes",
+        "risky",
+        "lifestyle"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "3. Our parents give us ___ that determine the color of our hair and eyes.",
+       "answer": [
+        "genes"
+       ],
+       "bank": [
+        "disprove",
+        "population",
+        "developed countries",
+        "genes",
+        "risky",
+        "lifestyle"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "4. Emma wanted to change her ___ , so she quit smoking and joined a gym.",
+       "answer": [
+        "lifestyle"
+       ],
+       "bank": [
+        "disprove",
+        "population",
+        "developed countries",
+        "genes",
+        "risky",
+        "lifestyle"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "5. The world’s ___ is expected to reach over eight billion people by 2025.",
+       "answer": [
+        "population"
+       ],
+       "bank": [
+        "disprove",
+        "population",
+        "developed countries",
+        "genes",
+        "risky",
+        "lifestyle"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "6. It can be extremely ___ to drive during a snowstorm.",
+       "answer": [
+        "risky"
+       ],
+       "bank": [
+        "disprove",
+        "population",
+        "developed countries",
+        "genes",
+        "risky",
+        "lifestyle"
+       ]
+      }
+     ],
+     "fa": "جاهای خالی را با شکل درست کلمه‌های تمرین A پر کن."
+    },
+    {
+     "id": "u06-p1-b07",
+     "type": "heading",
+     "level": 2,
+     "text": "What’s Your Opinion?"
+    },
+    {
+     "id": "u06-p1-ex-op-a",
+     "type": "exercise",
+     "title": "A. Rank the Factors",
+     "instruction": "How important are these things in determining life expectancy? Number them from 1 (most important) to 5 (least important): education, health of parents, job, diet, hobbies.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Number these from 1 (most important) to 5 (least important): education, health of parents, job, diet, hobbies.",
+       "model": "1 diet, 2 health of parents, 3 job, 4 education, 5 hobbies. I think food is the most important, because what you eat every day affects your body."
+      }
+     ],
+     "fa": "این عوامل را از ۱ (مهم‌ترین) تا ۵ (کم‌اهمیت‌ترین) شماره بزن."
+    },
+    {
+     "id": "u06-p1-ex-op-b",
+     "type": "exercise",
+     "title": "B. Discuss",
+     "instruction": "Discuss your answers with a partner. Give reasons for your answers.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "Discuss your answers with a partner. Give reasons."
+      }
+     ],
+     "fa": "با هم‌گروهی‌ات گفت‌وگو کن و دلیل بیاور."
+    }
+   ]
+  },
+  {
+   "id": "u06-p2",
+   "title": "Part 2: A Cure for Aging?",
+   "kind": "part2",
+   "blocks": [
+    {
+     "id": "u06-p2-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Part 2: A Cure for Aging?"
+    },
+    {
+     "id": "u06-p2-b02",
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading"
+    },
+    {
+     "id": "u06-p2-ex-before",
+     "type": "exercise",
+     "title": "Before Reading",
+     "instruction": "Discuss the questions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "1. Do you know anyone who is over 100 years old?",
+       "model": "No, I don’t. My great-grandfather was 96 when he died, but I don’t know anyone over 100."
+      },
+      {
+       "kind": "open",
+       "q": "2. Would you like to live for 1,000 years? Why or why not?",
+       "model": "No, I wouldn’t. I think life would become boring, and all my friends and family would die before me."
+      }
+     ],
+     "fa": "درباره‌ی این سؤال‌ها گفت‌وگو کن."
+    },
+    {
+     "id": "u06-p2-b03",
+     "type": "skill",
+     "title": "Fluency Strategy: Recognizing Signal Words",
+     "text": "Signal words show how the text is organized. Words like main, key, or major often introduce the most important point. In addition and also give more information. However gives contrasting information."
+    },
+    {
+     "id": "u06-p2-ex-a",
+     "type": "exercise",
+     "title": "A. Signal Words",
+     "instruction": "Scan the text for the signal words. Match them with the information they introduce.",
+     "ref": "u06-p2-reading",
+     "items": [
+      {
+       "kind": "match",
+       "left": [
+        "1. in addition",
+        "2. however",
+        "3. main point",
+        "4. also"
+       ],
+       "right": [
+        "a. Dr. de Grey’s most important argument",
+        "b. Dr. de Grey’s second point",
+        "c. Dr. de Grey’s third point",
+        "d. arguments against de Grey"
+       ],
+       "answer": [
+        1,
+        3,
+        0,
+        2
+       ]
+      }
+     ],
+     "fa": "کلمه‌های نشانه را در متن پیدا کن و به اطلاعاتی که معرفی می‌کنند وصل کن."
+    },
+    {
+     "id": "u06-p2-b04",
+     "type": "instruction",
+     "text": "B. Read the whole text quickly. Record your reading time below and in the chart on page 169.",
+     "fa": "متن را سریع بخوان و زمان خواندنت را ثبت کن."
+    },
+    {
+     "id": "u06-p2-b05",
+     "type": "chart",
+     "title": "Reading Rate Chart",
+     "note": "Record your start time, finish time and reading time for this text (book chart on page 169)."
+    },
+    {
+     "id": "u06-p2-reading",
+     "type": "reading",
+     "title": "A Cure for Aging?",
+     "words": 414,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "(Cambridge, England) Dr. Aubrey de Grey believes that one day it will be possible for humans to live for 1,000 years.",
+        "Dr. de Grey is a scientist at Cambridge University, England.",
+        "Many other scientists reject his theory, but he stands by it."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "Dr. de Grey’s main point is that we can control aging.",
+        "He says aging is caused by damage to the cells of the human body.",
+        "He believes that if we fix the damaged cells, then we will cure aging.",
+        "This means that humans will be able to live for 1,000 years, and maybe even longer."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "In addition, Dr. de Grey believes that people who are 1,000 years old will not be weak.",
+        "Instead, he says they will be strong and healthy, full of physical and mental energy.",
+        "Dr. de Grey thinks this is a wonderful possibility.",
+        "For example, people often have many new ideas and things they want to do, but they die before they can finish them.",
+        "If they can live for 1,000 years, they will have more time to complete their goals."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "Dr. de Grey also believes that it is natural for humans to want to fix things and to change the world.",
+        "It is unnatural, he says, for humans to accept the world as it is now.",
+        "He thinks if people live that long, they will work hard to make the world better than it is today."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "However, many people disagree with de Grey’s ideas.",
+        "They say that even if we could increase the natural human lifespan, it would not be a good thing.",
+        "They argue that aging is a natural part of the human experience.",
+        "If people started to live much longer, the world would have too many people in it.",
+        "How would we feed everyone when there are so many poor and starving people in the world today?",
+        "Even if there was an aging cure, they say, it would be so expensive that only rich people could afford it.",
+        "Finally, they argue that most people would not want to live for that long."
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "Dr. de Grey is not worried about these arguments.",
+        "As we live longer, he says, we will have a greater chance of solving the world’s problems.",
+        "We are losing 100,000 people to old age every day.",
+        "If we can cure aging, he says, we are gaining the chance to save lives.",
+        "According to Dr. de Grey, that is the most important thing a person can spend their time doing."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u06-p2-b06",
+     "type": "heading",
+     "level": 2,
+     "text": "Checking Fluency and Comprehension"
+    },
+    {
+     "id": "u06-p2-ex-cf-a",
+     "type": "exercise",
+     "title": "A. Complete the Sentences",
+     "instruction": "Complete the sentences. Do not look back at the text.",
+     "ref": "u06-p2-reading",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "1. The article is mainly about ___ .",
+       "options": [
+        "a. how to live forever.",
+        "b. a scientist and his ideas about aging."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "It presents Dr. de Grey’s ideas and the arguments against them."
+      },
+      {
+       "kind": "mcq",
+       "q": "2. Dr. de Grey believes we can live longer if ___ .",
+       "options": [
+        "a. we fix damaged cells.",
+        "b. we solve the world’s problems."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "“If we fix the damaged cells, then we will cure aging.”"
+      },
+      {
+       "kind": "mcq",
+       "q": "3. Most scientists ___ .",
+       "options": [
+        "a. believe in Dr. de Grey’s ideas.",
+        "b. don’t believe in Dr. de Grey’s ideas."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "“Many other scientists reject his theory.”"
+      },
+      {
+       "kind": "mcq",
+       "q": "4. Dr. de Grey believes that aging is ___ .",
+       "options": [
+        "a. natural and shouldn’t change.",
+        "b. something that can be cured."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "His main point is that we can control and cure aging."
+      },
+      {
+       "kind": "mcq",
+       "q": "5. Dr. de Grey thinks the most important thing to do is to ___ .",
+       "options": [
+        "a. save lives.",
+        "b. help poor people."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Curing aging gives the chance to save lives — “the most important thing”."
+      }
+     ],
+     "fa": "بدون نگاه کردن به متن، جمله‌ها را کامل کن."
+    },
+    {
+     "id": "u06-p2-ex-cf-b",
+     "type": "exercise",
+     "title": "B. Check Your Score",
+     "instruction": "Check your answers with a partner. Record your score on page 169.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "Check your answers with a partner and record your score."
+      }
+     ],
+     "fa": "جواب‌ها را با هم‌گروهی چک کن و امتیازت را ثبت کن."
+    },
+    {
+     "id": "u06-p2-b07",
+     "type": "heading",
+     "level": 2,
+     "text": "Expanding Vocabulary"
+    },
+    {
+     "id": "u06-p2-ex-ev-a1",
+     "type": "exercise",
+     "title": "A. Definitions",
+     "instruction": "Find the words in bold in the text. Match them with the definitions.",
+     "ref": "u06-p2-reading",
+     "items": [
+      {
+       "kind": "match",
+       "left": [
+        "1. stands by (par. 1)",
+        "2. fix (par. 2)",
+        "3. strong (par. 3)",
+        "4. unnatural (par. 4)",
+        "5. rich (par. 5)",
+        "6. gaining (par. 6)"
+       ],
+       "right": [
+        "a. mend",
+        "b. strange, odd",
+        "c. defends",
+        "d. powerful",
+        "e. increasing",
+        "f. wealthy"
+       ],
+       "answer": [
+        2,
+        0,
+        3,
+        1,
+        5,
+        4
+       ]
+      }
+     ],
+     "fa": "کلمه‌های پررنگ را به تعریفشان وصل کن."
+    },
+    {
+     "id": "u06-p2-ex-ev-a2",
+     "type": "exercise",
+     "title": "A. Antonyms",
+     "instruction": "Then find the antonyms of the words in the text.",
+     "ref": "u06-p2-reading",
+     "items": [
+      {
+       "kind": "fill",
+       "q": "1. stands by ↔ ___ (par. 1)",
+       "answer": [
+        "reject"
+       ],
+       "alts": [
+        [
+         "rejects"
+        ]
+       ],
+       "explain": "“Many other scientists reject his theory, but he stands by it.”"
+      },
+      {
+       "kind": "fill",
+       "q": "2. fix ↔ ___ (par. 2)",
+       "answer": [
+        "damage"
+       ],
+       "alts": [
+        [
+         "damaged"
+        ]
+       ],
+       "explain": "“aging is caused by damage to the cells”"
+      },
+      {
+       "kind": "fill",
+       "q": "3. strong ↔ ___ (par. 3)",
+       "answer": [
+        "weak"
+       ],
+       "explain": "“will not be weak. Instead… strong”"
+      },
+      {
+       "kind": "fill",
+       "q": "4. unnatural ↔ ___ (par. 4)",
+       "answer": [
+        "natural"
+       ],
+       "explain": "“it is natural for humans to want to fix things”"
+      },
+      {
+       "kind": "fill",
+       "q": "5. rich ↔ ___ (par. 5)",
+       "answer": [
+        "poor"
+       ],
+       "explain": "“so many poor and starving people”"
+      },
+      {
+       "kind": "fill",
+       "q": "6. gaining ↔ ___ (par. 6)",
+       "answer": [
+        "losing"
+       ],
+       "explain": "“We are losing 100,000 people to old age every day.”"
+      }
+     ],
+     "fa": "متضاد هر کلمه را در متن پیدا کن."
+    },
+    {
+     "id": "u06-p2-ex-ev-b",
+     "type": "exercise",
+     "title": "B. Fill in the Blanks",
+     "instruction": "Fill in the blanks with the words in bold from A or their antonyms. Be sure to use the correct forms.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "fill",
+       "q": "1. You need to be ___ to move that heavy box.",
+       "answer": [
+        "strong"
+       ],
+       "bank": [
+        "stand by",
+        "reject",
+        "fix",
+        "damage",
+        "strong",
+        "weak",
+        "unnatural",
+        "natural",
+        "rich",
+        "poor",
+        "gain",
+        "lose"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "2. Please be careful not to ___ that new TV.",
+       "answer": [
+        "damage"
+       ],
+       "bank": [
+        "stand by",
+        "reject",
+        "fix",
+        "damage",
+        "strong",
+        "weak",
+        "unnatural",
+        "natural",
+        "rich",
+        "poor",
+        "gain",
+        "lose"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "3. People who don’t exercise often ___ weight as they get older.",
+       "answer": [
+        "gain"
+       ],
+       "bank": [
+        "stand by",
+        "reject",
+        "fix",
+        "damage",
+        "strong",
+        "weak",
+        "unnatural",
+        "natural",
+        "rich",
+        "poor",
+        "gain",
+        "lose"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "4. We’re too ___ to afford eating at expensive restaurants.",
+       "answer": [
+        "poor"
+       ],
+       "bank": [
+        "stand by",
+        "reject",
+        "fix",
+        "damage",
+        "strong",
+        "weak",
+        "unnatural",
+        "natural",
+        "rich",
+        "poor",
+        "gain",
+        "lose"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "5. Even if the voters don’t like the president, his supporters will ___ him.",
+       "answer": [
+        "stand by"
+       ],
+       "bank": [
+        "stand by",
+        "reject",
+        "fix",
+        "damage",
+        "strong",
+        "weak",
+        "unnatural",
+        "natural",
+        "rich",
+        "poor",
+        "gain",
+        "lose"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "6. Most people prefer ___ sunlight to electric light.",
+       "answer": [
+        "natural"
+       ],
+       "bank": [
+        "stand by",
+        "reject",
+        "fix",
+        "damage",
+        "strong",
+        "weak",
+        "unnatural",
+        "natural",
+        "rich",
+        "poor",
+        "gain",
+        "lose"
+       ]
+      }
+     ],
+     "fa": "جاهای خالی را با کلمه‌های تمرین A یا متضادشان (با شکل درست) پر کن."
+    },
+    {
+     "id": "u06-p2-b08",
+     "type": "heading",
+     "level": 2,
+     "text": "What’s Your Opinion?"
+    },
+    {
+     "id": "u06-p2-ex-op-a",
+     "type": "exercise",
+     "title": "A. Agree or Disagree?",
+     "instruction": "Do you agree or disagree with the statements? Check (✓) your answers.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "1. It is possible for humans to live much longer than they do now.",
+       "model": "I agree. Science and medicine are getting better every year, so people will live longer."
+      },
+      {
+       "kind": "open",
+       "q": "2. The world will be better if humans live for 1,000 years.",
+       "model": "I disagree. There will be too many people and not enough jobs or food."
+      },
+      {
+       "kind": "open",
+       "q": "3. People don’t have enough time to complete their goals.",
+       "model": "I agree. Life is short, and many people never do everything they want to do."
+      },
+      {
+       "kind": "open",
+       "q": "4. There will not be enough food if we live for 1,000 years.",
+       "model": "I agree. Even today many people are hungry, so it will be worse with more people."
+      },
+      {
+       "kind": "open",
+       "q": "5. It is natural for humans to live about 100 years.",
+       "model": "I disagree a little. I think it is natural to live about 80 years; 100 years is very old."
+      }
+     ],
+     "fa": "با این جمله‌ها موافقی یا مخالف؟"
+    },
+    {
+     "id": "u06-p2-ex-op-b",
+     "type": "exercise",
+     "title": "B. Discuss",
+     "instruction": "Discuss your answers with a partner.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "Discuss your answers with a partner."
+      }
+     ],
+     "fa": "با هم‌گروهی‌ات گفت‌وگو کن."
+    },
+    {
+     "id": "u06-p2-b09",
+     "type": "heading",
+     "level": 2,
+     "text": "Increasing Fluency"
+    },
+    {
+     "id": "u06-p2-ex-fluency",
+     "type": "exercise",
+     "title": "Increasing Fluency",
+     "instruction": "Scan the line to find the word on the left. Words may appear more than once. Can you finish in 15 seconds?",
+     "ref": null,
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "poor",
+       "options": [
+        "a. pool",
+        "b. pour",
+        "c. poor",
+        "d. boor",
+        "e. poor"
+       ],
+       "answer": [
+        2,
+        4
+       ],
+       "explain": "“poor” appears in: c, e."
+      },
+      {
+       "kind": "mcq",
+       "q": "live",
+       "options": [
+        "a. life",
+        "b. live",
+        "c. liver",
+        "d. lives",
+        "e. line"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "“live” appears in: b."
+      },
+      {
+       "kind": "mcq",
+       "q": "goals",
+       "options": [
+        "a. goals",
+        "b. poles",
+        "c. gores",
+        "d. goals",
+        "e. foals"
+       ],
+       "answer": [
+        0,
+        3
+       ],
+       "explain": "“goals” appears in: a, d."
+      },
+      {
+       "kind": "mcq",
+       "q": "long",
+       "options": [
+        "a. song",
+        "b. long",
+        "c. long",
+        "d. loon",
+        "e. lone"
+       ],
+       "answer": [
+        1,
+        2
+       ],
+       "explain": "“long” appears in: b, c."
+      },
+      {
+       "kind": "mcq",
+       "q": "losing",
+       "options": [
+        "a. losing",
+        "b. nosing",
+        "c. rousing",
+        "d. doing",
+        "e. suing"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "“losing” appears in: a."
+      },
+      {
+       "kind": "mcq",
+       "q": "die",
+       "options": [
+        "a. die",
+        "b. diet",
+        "c. dies",
+        "d. died",
+        "e. lie"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "“die” appears in: a."
+      },
+      {
+       "kind": "mcq",
+       "q": "could",
+       "options": [
+        "a. should",
+        "b. could",
+        "c. cold",
+        "d. could",
+        "e. scold"
+       ],
+       "answer": [
+        1,
+        3
+       ],
+       "explain": "“could” appears in: b, d."
+      },
+      {
+       "kind": "mcq",
+       "q": "cells",
+       "options": [
+        "a. cells",
+        "b. cell",
+        "c. sells",
+        "d. spell",
+        "e. sills"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "“cells” appears in: a."
+      }
+     ],
+     "fa": "در هر ردیف، کلمه‌ی سمت چپ را پیدا کن (ممکن است چند بار تکرار شده باشد). در ۱۵ ثانیه تمامش کن."
+    }
+   ]
+  },
+  {
+   "id": "u06-er",
+   "title": "Extensive Reading 6: Christmas in Prague",
+   "kind": "extensive",
+   "blocks": [
+    {
+     "id": "u06-er-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Extensive Reading 6: Christmas in Prague"
+    },
+    {
+     "id": "u06-er-b02",
+     "type": "reading",
+     "title": "Introduction",
+     "words": 106,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "This extract from an Oxford Bookworms reader gives you the opportunity to read more in English.",
+        "The more you read, the faster and more fluent you will become.",
+        "Christmas in Prague is set in England and in Prague, in the Czech Republic.",
+        "The story is about an old man’s family secret from the past.",
+        "The old man is Josef.",
+        "Josef was born in Prague.",
+        "He now lives in England with his son, Jan, and his son’s wife, Carol.",
+        "The extract you will read begins with Carol getting an invitation to Prague to play the harp at a concert for Christmas.",
+        "Will Josef join her in Prague?"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u06-er-b03",
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading"
+    },
+    {
+     "id": "u06-er-ex-before",
+     "type": "exercise",
+     "title": "A. Predict",
+     "instruction": "What do you think will happen in the extract? Check (✓) your answers. Then read to see what happens.",
+     "ref": "u06-er-reading",
+     "items": [
+      {
+       "kind": "tf",
+       "q": "1. Josef wants to go to Prague because he has lots of good memories of it.",
+       "answer": false,
+       "explain": "He talks about Prague, but he never wants to go there; Jan thinks Prague reminds him of his dead wife."
+      },
+      {
+       "kind": "tf",
+       "q": "2. Josef doesn’t want to go to Prague.",
+       "answer": false,
+       "explain": "Before, he always said no — but in this extract he agrees to go."
+      },
+      {
+       "kind": "tf",
+       "q": "3. Josef decides to go to Prague one last time.",
+       "answer": true,
+       "explain": "“Perhaps now…before I die…just once I can go back again…” “Let’s all go to Prague for Christmas.”"
+      },
+      {
+       "kind": "tf",
+       "q": "4. Josef tells Carol and Jan his secret from the past.",
+       "answer": false,
+       "explain": "He doesn’t tell them any secret in this extract."
+      }
+     ],
+     "fa": "حدس بزن در داستان چه اتفاقی می‌افتد؛ بعد از خواندن جواب‌ها را چک کن."
+    },
+    {
+     "id": "u06-er-b04",
+     "type": "instruction",
+     "text": "B. Now read the extract to see what happens.",
+     "fa": "حالا داستان را بخوان تا ببینی چه می‌شود."
+    },
+    {
+     "id": "u06-er-reading",
+     "type": "reading",
+     "title": "Christmas in Prague",
+     "words": 669,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "“Hey, Jan, look at this!” Carol said.",
+        "She had a letter in her hand and took it across to her husband at the breakfast table.",
+        "“It’s from the Oxford Orchestra,” she said.",
+        "“They’re giving concerts in the Czech Republic this Christmas.",
+        "They’re doing three concerts in Prague and they’re asking me to go because they need a harpist.",
+        "Shall we go to Prague for Christmas?",
+        "I can play with the orchestra, and you can come with us.”"
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "“When are the concerts?” asked Jan.",
+        "“I always have a lot of work in the weeks before Christmas.",
+        "I must finish writing my new book then.”"
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "Jan taught Czech at Oxford University and wrote books about languages.",
+        "He was born in Czechoslovakia, but came to England with his father when he was very young.",
+        "He met Carol when she was one of his students at the university."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "“The first concert is on December 20th,” Carol answered.",
+        "“Are you free then?”"
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "“No, I’m sorry, Carol,” Jan said, “but I can’t come before December 24th.”"
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "“Well, it doesn’t matter.",
+        "You can come for the second concert.",
+        "It’s on December 25th.”"
+       ]
+      },
+      {
+       "n": 7,
+       "sentences": [
+        "“But what about my father?” said Jan.",
+        "“We can’t go away and leave him at Christmas time.",
+        "He loves a family Christmas with us—you know that.”"
+       ]
+      },
+      {
+       "n": 8,
+       "sentences": [
+        "Josef Vlach was sixty-eight years old, and his eyes were bad.",
+        "He couldn’t see very well, so he lived with Carol and Jan."
+       ]
+      },
+      {
+       "n": 9,
+       "sentences": [
+        "“Josef can come with us,” Carol said.",
+        "“He often talks about Prague at Christmas.",
+        "He says it’s the most beautiful time of the year there because of all the snow on the old buildings.”"
+       ]
+      },
+      {
+       "n": 10,
+       "sentences": [
+        "“I know,” said Jan.",
+        "“But he only talks about Prague.",
+        "He never wants to go there.",
+        "Every time we ask him to come with us, he says no.",
+        "I don’t know why, but I think it’s because of my mother.",
+        "When he thinks about Prague, he remembers her.",
+        "You know, sometimes he cries when he looks at his photo of her—after all these years!”"
+       ]
+      },
+      {
+       "n": 11,
+       "sentences": [
+        "Just then the door opened and Jan’s father came slowly into the room."
+       ]
+      },
+      {
+       "n": 12,
+       "sentences": [
+        "“Good morning,” he said, and sat down at the table.",
+        "“Is there any coffee?”"
+       ]
+      },
+      {
+       "n": 13,
+       "sentences": [
+        "“It’s cold now,” said Carol.",
+        "“Shall I make you some more?”"
+       ]
+      },
+      {
+       "n": 14,
+       "sentences": [
+        "“Thank you, my dear,” he answered.",
+        "“You’re very good to me.”"
+       ]
+      },
+      {
+       "n": 15,
+       "sentences": [
+        "Carol went out for some coffee.",
+        "Jan looked at his father carefully.",
+        "“I must ask him now,” he thought, “while Carol is out of the room.”"
+       ]
+      },
+      {
+       "n": 16,
+       "sentences": [
+        "“You’re very quiet, Jan,” said the old man.",
+        "“Is something wrong?”"
+       ]
+      },
+      {
+       "n": 17,
+       "sentences": [
+        "“No, no,” said Jan quickly.",
+        "“Nothing’s wrong. It’s just...I want to ask you a question, but I...I...it’s difficult.”"
+       ]
+      },
+      {
+       "n": 18,
+       "sentences": [
+        "Jan stopped.",
+        "His father smiled."
+       ]
+      },
+      {
+       "n": 19,
+       "sentences": [
+        "“Difficult? Why is it difficult?",
+        "Are you afraid of an old man?”"
+       ]
+      },
+      {
+       "n": 20,
+       "sentences": [
+        "“Of course not,” said Jan.",
+        "“But I am afraid of your answer.",
+        "You see, Carol wants to go very much.",
+        "She loves playing her harp, but it’s Christmas time and—”"
+       ]
+      },
+      {
+       "n": 21,
+       "sentences": [
+        "“Stop!” said Josef.",
+        "“What are you talking about?",
+        "Where does Carol want to go at Christmas?”"
+       ]
+      },
+      {
+       "n": 22,
+       "sentences": [
+        "“To Prague,” said Jan.",
+        "“And I would like to go with her.",
+        "We want you to come too.”"
+       ]
+      },
+      {
+       "n": 23,
+       "sentences": [
+        "“Ah!” said the old man.",
+        "“To Prague. I understand now.”"
+       ]
+      },
+      {
+       "n": 24,
+       "sentences": [
+        "The room was suddenly very quiet.",
+        "Jan drank his cold coffee and waited."
+       ]
+      },
+      {
+       "n": 25,
+       "sentences": [
+        "The old man took something out of his pocket.",
+        "It was a photograph of his dead wife, Jan’s mother.",
+        "He spoke very quietly—not to Jan, but to the photograph in his hand."
+       ]
+      },
+      {
+       "n": 26,
+       "sentences": [
+        "“Perhaps now...before I die...just once I can go back again...”"
+       ]
+      },
+      {
+       "n": 27,
+       "sentences": [
+        "Carol came back with some hot coffee.",
+        "She looked at Josef, then at Jan."
+       ]
+      },
+      {
+       "n": 28,
+       "sentences": [
+        "“Shhh...He’s thinking about Prague,” Jan said quietly."
+       ]
+      },
+      {
+       "n": 29,
+       "sentences": [
+        "Carol put the coffee on the table and sat down.",
+        "The hands on the clock slowly moved through two long minutes.",
+        "Then the old man put the photograph back in his pocket."
+       ]
+      },
+      {
+       "n": 30,
+       "sentences": [
+        "“All right,” he said.",
+        "“Let’s all go to Prague for Christmas.",
+        "It’s beautiful there when it snows.",
+        "I remember it so well...so very well.”"
+       ]
+      }
+     ],
+     "source": "Extract from Christmas in Prague, by Joyce Hannam, in the Oxford Bookworms Library, Oxford University Press."
+    },
+    {
+     "id": "u06-er-b05",
+     "type": "heading",
+     "level": 2,
+     "text": "After Reading"
+    },
+    {
+     "id": "u06-er-ex-after",
+     "type": "exercise",
+     "title": "After Reading",
+     "instruction": "Answer the questions.",
+     "ref": "u06-er-reading",
+     "items": [
+      {
+       "kind": "open",
+       "q": "1. What is Carol’s job?",
+       "model": "She is a harpist. She plays the harp in an orchestra.",
+       "keywords": [
+        "harp"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "2. Why does Josef live with Jan and Carol?",
+       "model": "Because his eyes are bad and he can’t see very well.",
+       "keywords": [
+        "eyes",
+        "see"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "3. Why did Jan think Josef might not want to go to Prague?",
+       "model": "Because of Jan’s mother. When Josef thinks about Prague, he remembers his dead wife, and it makes him sad.",
+       "keywords": [
+        "mother",
+        "wife"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "4. What does Josef take out of his pocket?",
+       "model": "He takes out a photograph of his dead wife, Jan’s mother.",
+       "keywords": [
+        "photograph",
+        "photo",
+        "wife"
+       ]
+      }
+     ],
+     "fa": "به سؤال‌ها جواب بده."
+    },
+    {
+     "id": "u06-er-b06",
+     "type": "heading",
+     "level": 2,
+     "text": "Thinking About the Story"
+    },
+    {
+     "id": "u06-er-ex-thinking",
+     "type": "exercise",
+     "title": "Thinking About the Story",
+     "instruction": "Answer the questions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "1. Did you enjoy reading the extract? Do you want to read more about Carol, Jan, and Josef?",
+       "model": "Yes, I enjoyed it. I want to know Josef’s secret and what happens in Prague."
+      },
+      {
+       "kind": "open",
+       "q": "2. What do you think happened to Josef’s wife?",
+       "model": "I think she died in Prague a long time ago. Maybe something bad happened to her there, and that is Josef’s secret."
+      },
+      {
+       "kind": "open",
+       "q": "3. Do you think they will all have a happy Christmas in Prague?",
+       "model": "I’m not sure. Prague will be beautiful in the snow, but Josef may feel sad because of his memories."
+      }
+     ],
+     "fa": "به سؤال‌ها جواب بده (جواب شخصی)."
+    },
+    {
+     "id": "u06-er-b07",
+     "type": "heading",
+     "level": 2,
+     "text": "Timed Repeated Reading"
+    },
+    {
+     "id": "u06-er-b08",
+     "type": "instruction",
+     "text": "How many words can you read in one minute? Follow the instructions to practice increasing your reading speed.",
+     "fa": "در یک دقیقه چند کلمه می‌توانی بخوانی؟ طبق دستور تمرین کن تا سرعتت بیشتر شود."
+    },
+    {
+     "id": "u06-er-ex-timed",
+     "type": "exercise",
+     "title": "Timed Repeated Reading",
+     "instruction": "Follow the steps.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "1. Time yourself. Read the extract for one minute. When you stop, underline the last word you read and write “first” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "2. Go back to the beginning of the extract. Read again for one minute. Try to read faster this time. When you stop, underline the last word you read and write “second” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "3. Go back to the beginning of the extract. Read again for one minute. Try to read even faster this time. When you stop, underline the last word you read and write “third” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "4. Count the number of words you read each time. Record the three numbers on the Timed Repeated Reading Chart on page 169."
+      }
+     ],
+     "fa": "سه بار، هر بار یک دقیقه بخوان و تعداد کلمه‌ها را ثبت کن."
+    },
+    {
+     "id": "u06-er-b09",
+     "type": "chart",
+     "title": "Timed Repeated Reading Chart",
+     "note": "Record your three word counts (first, second, third) for this extract."
+    }
+   ]
+  }
+ ]
+}

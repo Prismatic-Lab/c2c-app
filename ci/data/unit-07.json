@@ -1,0 +1,1555 @@
+{
+ "schema": 1,
+ "id": "unit-07",
+ "number": 7,
+ "title": "Survivors",
+ "pages": [
+  85,
+  98
+ ],
+ "sections": [
+  {
+   "id": "u07-in",
+   "title": "Unit 7: Survivors",
+   "kind": "intro",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 1,
+     "text": "Survivors",
+     "id": "u07-in-b01"
+    },
+    {
+     "type": "exercise",
+     "id": "u07-in-ex-a",
+     "title": "Discuss the questions.",
+     "instruction": "Discuss the questions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Which countries did the 2004 tsunami hit?",
+       "model": "The 2004 tsunami hit many countries around the Indian Ocean, for example Indonesia, Thailand, Sri Lanka, India, and Tanzania.",
+       "keywords": [
+        "Indonesia",
+        "Thailand",
+        "Sri Lanka",
+        "India"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "Do you know any stories of people who survived a natural disaster?",
+       "model": "Yes. I know a story about a family who survived an earthquake. They were under their house for two days, and then rescue workers found them."
+      }
+     ],
+     "instruction_fa": "درباره سوال‌ها گفتگو کن."
+    },
+    {
+     "type": "instruction",
+     "text": "This unit is about survivors of the 2004 tsunami. In Part 1, you will read about a man who survived for eight days at sea. In Part 2, you will read about a friendship that started between two survivors. The unit is followed by Extensive Reading 7, which is an extract from a book called The Wizard of Oz. It is about a little girl who survives a big storm that takes her to a strange place.",
+     "fa": "معرفی درس: بازماندگان سونامی ۲۰۰۴.",
+     "id": "u07-in-b02"
+    }
+   ]
+  },
+  {
+   "id": "u07-p1",
+   "title": "Part 1: Survival After Eight Days at Sea",
+   "kind": "part1",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 1,
+     "text": "Survival After Eight Days at Sea",
+     "id": "u07-p1-b01"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading",
+     "id": "u07-p1-b02"
+    },
+    {
+     "type": "exercise",
+     "id": "u07-p1-ex-br",
+     "title": "Before Reading",
+     "instruction": "Discuss the questions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "How long do you think someone could survive in the ocean without a boat?",
+       "model": "I think someone could survive for only a few days without a boat. They need water and something to hold onto."
+      },
+      {
+       "kind": "open",
+       "q": "How would someone find water to drink in the middle of the ocean?",
+       "model": "They can’t drink sea water, so they would need to collect rainwater. They could also drink the water from coconuts."
+      }
+     ],
+     "instruction_fa": "درباره سوال‌ها گفتگو کن."
+    },
+    {
+     "type": "skill",
+     "title": "Comprehension Strategy: Finding Main Ideas in Paragraphs",
+     "text": "Every paragraph has a main idea. This is the most important thing the writer wants to say. The main idea is often near the beginning of the paragraph.",
+     "id": "u07-p1-b03"
+    },
+    {
+     "type": "exercise",
+     "id": "u07-p1-ex-a",
+     "title": "A. Finding Main Ideas",
+     "instruction": "Read the text. Write the paragraph number with its main idea.",
+     "ref": "u07-p1-read",
+     "items": [
+      {
+       "kind": "match",
+       "left": [
+        "a. The tsunami was caused by an earthquake under the ocean.",
+        "b. The tsunami had a terrible impact on many countries.",
+        "c. A man survived the tsunami after eight days at sea.",
+        "d. Rizal is making a new life for himself.",
+        "e. Rizal survived by holding onto a tree, drinking rainwater, and eating coconuts.",
+        "f. Aceh was one of the areas hit very badly by the tsunami."
+       ],
+       "right": [
+        "Paragraph 1",
+        "Paragraph 2",
+        "Paragraph 3",
+        "Paragraph 4",
+        "Paragraph 5",
+        "Paragraph 6"
+       ],
+       "answer": [
+        3,
+        2,
+        0,
+        5,
+        1,
+        4
+       ],
+       "q": "Match each main idea with its paragraph. (a = 4 is the example.)"
+      }
+     ],
+     "instruction_fa": "متن را بخوان و شماره پاراگراف را کنار ایده اصلی‌اش بنویس."
+    },
+    {
+     "type": "instruction",
+     "text": "B. Read the text again and answer the questions that follow.",
+     "fa": "متن را دوباره بخوان و به سوال‌های بعدی جواب بده.",
+     "id": "u07-p1-b04"
+    },
+    {
+     "type": "reading",
+     "title": "Survival After Eight Days at Sea",
+     "words": 404,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "In January 2005, an amazing picture appeared on newspaper front pages around the world.",
+        "It was a photo of a man drifting in the middle of the ocean.",
+        "He was standing on a floating tree.",
+        "The man, Rizal Shah Putra, was a survivor of the 2004 Indian Ocean tsunami.",
+        "He had spent eight days at sea."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "Rizal was cleaning a mosque in Aceh, Indonesia, when the tsunami struck on December 26, 2004.",
+        "Just before the tsunami destroyed his village, he says, he heard warning calls.",
+        "But it was too late for him to run to higher ground.",
+        "The huge waves swept him out to sea.",
+        "He spent hours fighting the raging water.",
+        "Just as he was about to give up, he saw a tree floating near him.",
+        "He managed to reach it and hold on.",
+        "He held onto the tree for eight days.",
+        "He said he thought each day would be his last.",
+        "He survived by drinking rainwater and eating coconuts he found floating in the water.",
+        "He cracked them open with a doorknob.",
+        "On the eighth day, sailors on a passing ship saw him and rescued him.",
+        "The strong currents from the tsunami had carried him almost 160 kilometers from shore."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "The tsunami was one of the worst natural disasters in history.",
+        "It affected many countries, including Indonesia, Thailand, Sri Lanka, India, and Tanzania.",
+        "Over 250,000 people were killed.",
+        "Coastal areas were devastated.",
+        "Thousands drowned in their homes or on beaches.",
+        "Houses and land were destroyed.",
+        "Over three million people lost their jobs.",
+        "Millions more became homeless."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "The tsunami was caused by a huge earthquake under the Indian Ocean.",
+        "The earthquake caused a huge wave, which moved across the ocean at the speed of a jet plane.",
+        "When the tsunami struck land, the waves were up to 15 meters high."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "Rizal came from one of the areas worst hit by the tsunami.",
+        "He and his family lived in the Indonesian province of Aceh, at the tip of Sumatra.",
+        "Rizal’s parents, brother, and sister were all lost in the disaster.",
+        "Whole towns and villages in the area were destroyed.",
+        "In some villages more than 70 percent of the people died.",
+        "The Asian Development Bank says that about 44 percent of people in Aceh lost their jobs."
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "Rizal is rebuilding his life.",
+        "In 2005, he decided to continue his studies at a university in Malaysia.",
+        "He says he is now living his second life."
+       ]
+      }
+     ],
+     "audio": "CD 2 Track 2",
+     "bold": [
+      "drifting",
+      "mosque",
+      "struck",
+      "devastated",
+      "drowned",
+      "destroyed"
+     ],
+     "id": "u07-p1-read"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Checking Comprehension",
+     "id": "u07-p1-b06"
+    },
+    {
+     "type": "exercise",
+     "id": "u07-p1-ex-cc-a",
+     "title": "A. Checking Comprehension",
+     "instruction": "Number the events in the order they happened to Rizal from 1 to 8.",
+     "ref": "u07-p1-read",
+     "items": [
+      {
+       "kind": "order",
+       "items": [
+        "a. He started studying at a university in Malaysia.",
+        "b. He was cleaning a mosque.",
+        "c. He was seen by sailors on a ship.",
+        "d. He caught hold of a tree.",
+        "e. He ate coconuts and drank rainwater.",
+        "f. He was washed out to sea.",
+        "g. He heard villagers calling warnings.",
+        "h. He was rescued."
+       ],
+       "answer": [
+        1,
+        6,
+        5,
+        3,
+        4,
+        2,
+        7,
+        0
+       ],
+       "positions": [
+        8,
+        1,
+        6,
+        4,
+        5,
+        3,
+        2,
+        7
+       ]
+      }
+     ],
+     "instruction_fa": "رویدادها را به ترتیب وقوع از ۱ تا ۸ شماره‌گذاری کن."
+    },
+    {
+     "type": "exercise",
+     "id": "u07-p1-ex-cc-b",
+     "title": "B. Checking Comprehension",
+     "instruction": "Answer the questions.",
+     "ref": "u07-p1-read",
+     "items": [
+      {
+       "kind": "open",
+       "q": "How far was Rizal from land when he was rescued?",
+       "model": "He was almost 160 kilometers from shore.",
+       "keywords": [
+        "160 kilometers"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "Did Rizal think he would survive when he was on the tree?",
+       "model": "No, he didn’t. He thought each day would be his last.",
+       "keywords": [
+        "no",
+        "last"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "Which countries were affected by the tsunami?",
+       "model": "Many countries were affected, including Indonesia, Thailand, Sri Lanka, India, and Tanzania.",
+       "keywords": [
+        "Indonesia",
+        "Thailand",
+        "Sri Lanka",
+        "India",
+        "Tanzania"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "How many people in these countries became unemployed as a result of the tsunami?",
+       "model": "Over three million people lost their jobs.",
+       "keywords": [
+        "three million"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "What caused the tsunami?",
+       "model": "A huge earthquake under the Indian Ocean caused the tsunami.",
+       "keywords": [
+        "earthquake"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "What happened in the province of Aceh?",
+       "model": "Whole towns and villages were destroyed. In some villages more than 70 percent of the people died, and about 44 percent of people lost their jobs.",
+       "keywords": [
+        "destroyed",
+        "70 percent",
+        "44 percent"
+       ]
+      }
+     ],
+     "instruction_fa": "به سوال‌ها جواب بده."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Looking at Vocabulary in Context",
+     "id": "u07-p1-b07"
+    },
+    {
+     "type": "exercise",
+     "id": "u07-p1-ex-v-a",
+     "title": "A. Vocabulary in Context",
+     "instruction": "Find the words in bold in the text. Circle the correct definitions.",
+     "ref": "u07-p1-read",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "If something is drifting (par. 1), it is ___.",
+       "options": [
+        "moving with no control or direction",
+        "moving quickly to its destination"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "The man was on a floating tree in the middle of the ocean, going wherever the water took him."
+      },
+      {
+       "kind": "mcq",
+       "q": "A mosque (par. 2) is a ___.",
+       "options": [
+        "mountain",
+        "place of religious worship"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "A mosque is a building where Muslims pray."
+      },
+      {
+       "kind": "mcq",
+       "q": "If something struck (par. 2) you, it ___ you.",
+       "options": [
+        "crashed into",
+        "went away from"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "The tsunami struck = it hit the land."
+      },
+      {
+       "kind": "mcq",
+       "q": "If a place is devastated (par. 3), it is ___.",
+       "options": [
+        "damaged a little bit",
+        "damaged very badly"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Coastal areas were devastated: very badly damaged."
+      },
+      {
+       "kind": "mcq",
+       "q": "If someone drowned (par. 3), they ___.",
+       "options": [
+        "died in water",
+        "died from hunger"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Thousands drowned in their homes or on beaches, in the water."
+      },
+      {
+       "kind": "mcq",
+       "q": "If something is destroyed (par. 3), it is ___.",
+       "options": [
+        "newly made",
+        "broken so it can’t be used"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Houses and land were destroyed: broken so they can’t be used."
+      }
+     ],
+     "instruction_fa": "کلمات پررنگ را در متن پیدا کن و تعریف درست را انتخاب کن."
+    },
+    {
+     "type": "exercise",
+     "id": "u07-p1-ex-v-b",
+     "title": "B. Vocabulary in Context",
+     "instruction": "Fill in the blanks with the words from A. Be sure to use the correct forms.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "fill",
+       "q": "The car went off the road and ___ a tree but no one was hurt.",
+       "answer": [
+        "struck"
+       ],
+       "bank": [
+        "drifted",
+        "struck",
+        "drowned",
+        "destroyed",
+        "devastated",
+        "mosque"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "My sister nearly ___ after she fell off her surfboard, but someone rescued her.",
+       "answer": [
+        "drowned"
+       ],
+       "bank": [
+        "drifted",
+        "struck",
+        "drowned",
+        "destroyed",
+        "devastated",
+        "mosque"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "Most of my CDs were ___ by the fire.",
+       "answer": [
+        "destroyed"
+       ],
+       "bank": [
+        "drifted",
+        "struck",
+        "drowned",
+        "destroyed",
+        "devastated",
+        "mosque"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "My hat fell into the water and ___ slowly down the river.",
+       "answer": [
+        "drifted"
+       ],
+       "bank": [
+        "drifted",
+        "struck",
+        "drowned",
+        "destroyed",
+        "devastated",
+        "mosque"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "Many African countries have been ___ by war and disease.",
+       "answer": [
+        "devastated"
+       ],
+       "bank": [
+        "drifted",
+        "struck",
+        "drowned",
+        "destroyed",
+        "devastated",
+        "mosque"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "People must take off their shoes before they pray in the ___ .",
+       "answer": [
+        "mosque"
+       ],
+       "bank": [
+        "drifted",
+        "struck",
+        "drowned",
+        "destroyed",
+        "devastated",
+        "mosque"
+       ]
+      }
+     ],
+     "instruction_fa": "جاهای خالی را با کلمات بخش A پر کن؛ شکل درست کلمه را به کار ببر."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What’s Your Opinion?",
+     "id": "u07-p1-b08"
+    },
+    {
+     "type": "exercise",
+     "id": "u07-p1-ex-op-a",
+     "title": "A. What’s Your Opinion?",
+     "instruction": "Do you agree or disagree with the statements? Check (✔) your answers: Agree / Disagree / Not Sure.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "I would know what to do if a tsunami hit.",
+       "model": "Not sure. I know I should run to higher ground, but I might panic."
+      },
+      {
+       "kind": "open",
+       "q": "I think bad experiences can make people stronger.",
+       "model": "Agree. Rizal lost his family, but now he is studying and living his second life."
+      },
+      {
+       "kind": "open",
+       "q": "I think bad experiences damage people for the rest of their lives.",
+       "model": "Disagree. Bad experiences are hard, but many people get better with time and help."
+      },
+      {
+       "kind": "open",
+       "q": "I would be so frightened in an emergency, I wouldn’t know what to do.",
+       "model": "Disagree. I did a first aid course, so I think I would stay calm and help."
+      },
+      {
+       "kind": "open",
+       "q": "I would be able to control my feelings in an emergency and deal with it calmly.",
+       "model": "Agree. I try to breathe slowly and think about the next step."
+      }
+     ],
+     "instruction_fa": "با جمله‌ها موافقی یا مخالف؟ علامت بزن.",
+     "choices": [
+      "Agree",
+      "Disagree",
+      "Not Sure"
+     ]
+    },
+    {
+     "type": "exercise",
+     "id": "u07-p1-ex-op-b",
+     "title": "B. Discuss",
+     "instruction": "Discuss your answers with a partner. Give reasons for your answers.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "Discuss your answers with a partner. Give reasons for your answers."
+      }
+     ],
+     "instruction_fa": "جواب‌هایت را با هم‌گروهی‌ات بررسی کن و دلیل بیاور."
+    }
+   ]
+  },
+  {
+   "id": "u07-p2",
+   "title": "Part 2: An Unlikely Friendship",
+   "kind": "part2",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 1,
+     "text": "An Unlikely Friendship",
+     "id": "u07-p2-b01"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading",
+     "id": "u07-p2-b02"
+    },
+    {
+     "type": "exercise",
+     "id": "u07-p2-ex-br",
+     "title": "Before Reading",
+     "instruction": "Discuss the questions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "How did you meet your best friend?",
+       "model": "I met my best friend at school. We sat next to each other in the first year."
+      },
+      {
+       "kind": "open",
+       "q": "Are you and your best friend similar or very different?",
+       "model": "We are quite different. He is quiet, but I talk a lot. We both love mountains, though."
+      }
+     ],
+     "instruction_fa": "درباره سوال‌ها گفتگو کن."
+    },
+    {
+     "type": "skill",
+     "title": "Fluency Strategy: Predicting the Topic",
+     "text": "You can often predict the topic before you read. The topic is the general subject of the text. Look at the title and the pictures in the text. These will give you clues about the topic.",
+     "id": "u07-p2-b03"
+    },
+    {
+     "type": "exercise",
+     "id": "u07-p2-ex-a",
+     "title": "A. Predicting the Topic",
+     "instruction": "Use the strategy to predict the topic. Then skim to check your answer.",
+     "ref": "u07-p2-read",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "What is the topic of the text?",
+       "options": [
+        "Protecting animals in Africa.",
+        "Friendship between a pair of animals.",
+        "Friendship between an animal and a person."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "The text is about Owen the hippo and Mzee the tortoise, two animals who are friends."
+      }
+     ],
+     "instruction_fa": "با این راهبرد موضوع متن را حدس بزن، بعد سریع متن را نگاه کن."
+    },
+    {
+     "type": "instruction",
+     "text": "B. Read the whole text quickly. Record your reading time below and in the chart on page 169.",
+     "fa": "متن را سریع بخوان و زمان خواندنت را ثبت کن.",
+     "id": "u07-p2-b04"
+    },
+    {
+     "type": "reading",
+     "title": "An Unlikely Friendship",
+     "words": 391,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "Owen and Mzee are friends.",
+        "At first sight, they seem like an unlikely pair.",
+        "For a start, there is the age difference.",
+        "Mzee is over 130 years old.",
+        "Owen is just two.",
+        "There is also the fact that Mzee is a tortoise and Owen is a hippo."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "The story of their friendship began in the East African country of Kenya.",
+        "In December 2004, on the day before the tsunami, heavy rains suddenly washed a group of hippos down a river and out to sea.",
+        "The next day the tsunami washed the hippos back up the river—all except one.",
+        "The hippo that was left behind was a baby.",
+        "He had somehow become separated from his family."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "People on the beach saw the baby hippo in the ocean, not far from shore.",
+        "He was trying to get to the beach, but the waves were too high.",
+        "They decided to rescue the hippo.",
+        "Using boats, nets, and cars, they managed to drag the tired animal out of the ocean.",
+        "They named him Owen after one of the people who saved him."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "Owen was put in a truck and taken to a wildlife park.",
+        "As soon as he was released into the park, he immediately ran toward a giant tortoise.",
+        "The frightened hippo tried to hide behind the huge creature.",
+        "The 130-year-old tortoise, named Mzee, moved away.",
+        "But Owen did not give up.",
+        "He followed Mzee.",
+        "Park officials think he was probably looking for help and safety.",
+        "After a while, Mzee allowed Owen to come closer to him.",
+        "Mzee started to act like a parent.",
+        "If someone came too close to Owen, Mzee would try to chase the person away."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "Now Mzee and Owen are seen together frequently.",
+        "Owen stays near Mzee, and follows the tortoise closely around the park.",
+        "They even sleep next to each other.",
+        "Owen rests his head on the giant tortoise.",
+        "He spends most of the day in the mud pond with the tortoise."
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "As Owen gets older, and bigger, wildlife park officials have to consider plans for his future.",
+        "Owen cannot go back to a group of wild hippos.",
+        "Male hippos might kill him to stop him from finding a female hippo.",
+        "At some point, they plan to move Owen in with a 12-year-old female hippo in the park and hope that eventually the two will have a family."
+       ]
+      }
+     ],
+     "audio": "CD 2 Track 3",
+     "timed": true,
+     "id": "u07-p2-read"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Checking Fluency and Comprehension",
+     "id": "u07-p2-b06"
+    },
+    {
+     "type": "exercise",
+     "id": "u07-p2-ex-cf-a",
+     "title": "A. Checking Fluency and Comprehension",
+     "instruction": "Answer the questions. Do not look back at the text.",
+     "ref": "u07-p2-read",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "What is true about Owen and Mzee?",
+       "options": [
+        "They are the same age.",
+        "They are the same kind of animal.",
+        "They are friends."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "Paragraph 1: Owen and Mzee are friends. Mzee is over 130 and a tortoise; Owen is two and a hippo."
+      },
+      {
+       "kind": "mcq",
+       "q": "What happened to the baby hippo after the tsunami?",
+       "options": [
+        "He became separated from other animals in a wildlife park.",
+        "He became separated from his family.",
+        "He was washed back up the river."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Paragraph 2: the other hippos were washed back up the river, but the baby had become separated from his family."
+      },
+      {
+       "kind": "mcq",
+       "q": "Who rescued the baby hippo from the ocean?",
+       "options": [
+        "One person called Owen.",
+        "A group of people on the beach.",
+        "Officials in a wildlife park."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Paragraph 3: people on the beach used boats, nets, and cars to rescue him."
+      },
+      {
+       "kind": "mcq",
+       "q": "What did the tortoise do when it first met Owen?",
+       "options": [
+        "The tortoise moved away.",
+        "The tortoise moved toward Owen.",
+        "The tortoise tried to hide behind Owen."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Paragraph 4: the tortoise, named Mzee, moved away. It was Owen who tried to hide."
+      },
+      {
+       "kind": "mcq",
+       "q": "Will Owen ever go back to the wild?",
+       "options": [
+        "Yes.",
+        "No.",
+        "Maybe."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Paragraph 6: Owen cannot go back to a group of wild hippos, because male hippos might kill him."
+      }
+     ],
+     "instruction_fa": "بدون نگاه کردن به متن جواب بده."
+    },
+    {
+     "type": "instruction",
+     "text": "B. Check your answers with a partner. Record your score on page 169.",
+     "fa": "جواب‌ها را با هم‌گروهی‌ات چک کن و نمره‌ات را ثبت کن.",
+     "id": "u07-p2-b07"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Expanding Vocabulary",
+     "id": "u07-p2-b08"
+    },
+    {
+     "type": "exercise",
+     "id": "u07-p2-ex-ev-a",
+     "title": "A. Expanding Vocabulary",
+     "instruction": "Find the adverb forms of these adjectives in the text.",
+     "ref": "u07-p2-read",
+     "items": [
+      {
+       "kind": "fill",
+       "q": "sudden (par. 2) → ___",
+       "answer": [
+        "suddenly"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "immediate (par. 4) → ___",
+       "answer": [
+        "immediately"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "probable (par. 4) → ___",
+       "answer": [
+        "probably"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "frequent (par. 5) → ___",
+       "answer": [
+        "frequently"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "close (par. 5) → ___",
+       "answer": [
+        "closely"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "eventual (par. 6) → ___",
+       "answer": [
+        "eventually"
+       ]
+      }
+     ],
+     "instruction_fa": "شکل قیدی این صفت‌ها را در متن پیدا کن."
+    },
+    {
+     "type": "exercise",
+     "id": "u07-p2-ex-ev-b",
+     "title": "B. Expanding Vocabulary",
+     "instruction": "Fill in the blanks with the correct form of the words in italics.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "fill",
+       "q": "The ___ storm made the roads unsafe for driving. (sudden)",
+       "answer": [
+        "sudden"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "We must leave ___ or we will miss our flight. (immediate)",
+       "answer": [
+        "immediately"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "You should ___ take an umbrella or you might get wet. (probable)",
+       "answer": [
+        "probably"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "It is Mika’s favorite coffee shop, so she is a ___ customer. (frequent)",
+       "answer": [
+        "frequent"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "Don’t stand so ___ to the edge of that cliff. (close)",
+       "answer": [
+        "close"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "They are happy where they live now, but ___ they would like to move into a bigger house. (eventual)",
+       "answer": [
+        "eventually"
+       ]
+      }
+     ],
+     "instruction_fa": "جاهای خالی را با شکل درست کلمه داخل پرانتز پر کن."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What’s Your Opinion?",
+     "id": "u07-p2-b09"
+    },
+    {
+     "type": "exercise",
+     "id": "u07-p2-ex-op-a",
+     "title": "A. What’s Your Opinion?",
+     "instruction": "What do you look for in a friend? Check (✔) your answers: Very Important / Fairly Important / Not Important. Someone who…",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "…is close in age",
+       "model": "Fairly important. It is easier to share things with someone my age, but not necessary."
+      },
+      {
+       "kind": "open",
+       "q": "…is loyal",
+       "model": "Very important. A good friend never talks about me behind my back."
+      },
+      {
+       "kind": "open",
+       "q": "…is understanding",
+       "model": "Very important. I need a friend who listens when I have problems."
+      },
+      {
+       "kind": "open",
+       "q": "…has the same interests",
+       "model": "Fairly important. It is fun to go climbing with a friend who loves it too."
+      },
+      {
+       "kind": "open",
+       "q": "…looks after me",
+       "model": "Not important. I can look after myself, but it is nice when a friend helps."
+      }
+     ],
+     "instruction_fa": "در یک دوست دنبال چه هستی؟ علامت بزن.",
+     "choices": [
+      "Very Important",
+      "Fairly Important",
+      "Not Important"
+     ]
+    },
+    {
+     "type": "exercise",
+     "id": "u07-p2-ex-op-b",
+     "title": "B. Discuss",
+     "instruction": "Discuss your answers with a partner. Give reasons for your answers.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "Discuss your answers with a partner. Give reasons for your answers."
+      }
+     ],
+     "instruction_fa": "جواب‌هایت را با هم‌گروهی‌ات بررسی کن و دلیل بیاور."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Increasing Fluency",
+     "id": "u07-p2-b10"
+    },
+    {
+     "type": "exercise",
+     "id": "u07-p2-ex-if",
+     "title": "Increasing Fluency",
+     "instruction": "Scan the line to find the word on the left. Words may appear more than once. Can you finish in 15 seconds?",
+     "ref": null,
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "river",
+       "options": [
+        "liver",
+        "river",
+        "rival",
+        "river",
+        "risen"
+       ],
+       "answer": [
+        1,
+        3
+       ],
+       "explain": "“river” appears in column b, d.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "kill",
+       "options": [
+        "kill",
+        "kills",
+        "sill",
+        "hill",
+        "gill"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "“kill” appears in column a.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "pond",
+       "options": [
+        "bond",
+        "punt",
+        "pod",
+        "pond",
+        "pond"
+       ],
+       "answer": [
+        3,
+        4
+       ],
+       "explain": "“pond” appears in column d, e.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "male",
+       "options": [
+        "mail",
+        "mate",
+        "male",
+        "mare",
+        "hale"
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "“male” appears in column c.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "using",
+       "options": [
+        "using",
+        "suing",
+        "doing",
+        "using",
+        "swing"
+       ],
+       "answer": [
+        0,
+        3
+       ],
+       "explain": "“using” appears in column a, d.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "drag",
+       "options": [
+        "brag",
+        "drag",
+        "crag",
+        "pray",
+        "drag"
+       ],
+       "answer": [
+        1,
+        4
+       ],
+       "explain": "“drag” appears in column b, e.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "saved",
+       "options": [
+        "sawed",
+        "raved",
+        "saved",
+        "saves",
+        "caved"
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "“saved” appears in column c.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "giant",
+       "options": [
+        "giant",
+        "grant",
+        "giant",
+        "gaunt",
+        "gland"
+       ],
+       "answer": [
+        0,
+        2
+       ],
+       "explain": "“giant” appears in column a, c.",
+       "multi": true
+      }
+     ],
+     "instruction_fa": "در هر ردیف کلمه سمت چپ را پیدا کن (ممکن است بیش از یک بار بیاید). ۱۵ ثانیه وقت داری.",
+     "time_limit": 15,
+     "columns": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u07-er",
+   "title": "Extensive Reading 7: The Wizard of Oz",
+   "kind": "extensive",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 1,
+     "text": "The Wizard of Oz",
+     "id": "u07-er-b01"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Introduction",
+     "id": "u07-er-b02"
+    },
+    {
+     "type": "instruction",
+     "text": "This extract from an Oxford Bookworms reader gives you the opportunity to read more in English. The more you read, the faster and more fluent you will become. The Wizard of Oz is set in Kansas, USA, and a strange place far away. The story is about a girl named Dorothy who lives with her aunt and uncle and her dog, Toto, in Kansas. One day there is a strong wind storm called a tornado. The tornado blows Dorothy’s house to a place far away. The extract you will read starts as the tornado lifts the house into the sky.",
+     "fa": "معرفی داستان جادوگر شهر اُز: طوفان خانه دوروتی را به سرزمینی دور می‌برد.",
+     "id": "u07-er-b03"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading",
+     "id": "u07-er-b04"
+    },
+    {
+     "type": "exercise",
+     "id": "u07-er-ex-br-a",
+     "title": "A. Before Reading",
+     "instruction": "What do you think will happen in the extract? Check (✔) your answers.",
+     "ref": "u07-er-read",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "What happens to Dorothy’s house?",
+       "options": [
+        "Dorothy’s house lands in another town in the USA.",
+        "Dorothy’s house lands in a strange country with witches.",
+        "Dorothy’s house lands in the middle of the ocean.",
+        "Dorothy’s house lands in Europe."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "The house lands in the country of Oz, where there are four witches and a wizard."
+      }
+     ],
+     "instruction_fa": "فکر می‌کنی در این بخش چه اتفاقی می‌افتد؟ علامت بزن."
+    },
+    {
+     "type": "instruction",
+     "text": "B. Now read the extract to find out what happened.",
+     "fa": "حالا متن را بخوان تا ببینی چه اتفاقی افتاد.",
+     "id": "u07-er-b05"
+    },
+    {
+     "type": "reading",
+     "title": "The Wizard of Oz",
+     "words": 711,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "The house moved, and then it went slowly up, up, up into the sky.",
+        "Aunt Em and Uncle Henry were down in the cellar under the ground, but the house, Dorothy, and Toto went up to the top of the tornado.",
+        "Dorothy looked through the open cellar door and saw hills and houses, a long way down.",
+        "She closed the cellar door quickly."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "The wind blew the house along for many hours.",
+        "At first Dorothy was afraid."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "“But we can’t do anything about it,” she said to Toto.",
+        "“So let’s wait and see.”",
+        "And after two or three hours, she and Toto went to sleep."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "When Dorothy opened her eyes again, the house was on the ground, and everything was quiet.",
+        "She picked up Toto, opened the door, and went out.",
+        "They saw tall trees, beautiful flowers, and little houses with blue doors."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "Dorothy gave a little cry.",
+        "“This isn’t Kansas, Toto!",
+        "And who are these people?”"
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "There were three very short men in blue hats, coats and trousers, and a little old woman in a beautiful white dress.",
+        "The woman walked up to Dorothy and said, “Thank you, thank you!",
+        "Now the people are free!”"
+       ]
+      },
+      {
+       "n": 7,
+       "sentences": [
+        "“Why are you thanking me?” Dorothy asked."
+       ]
+      },
+      {
+       "n": 8,
+       "sentences": [
+        "“You killed the Witch of the East,” said the woman.",
+        "“She was a bad witch, and her people, the Munchkins, were very afraid of her.",
+        "Now she is dead, and we and the Munchkins want to thank you.”"
+       ]
+      },
+      {
+       "n": 9,
+       "sentences": [
+        "The little old woman and the three little men all smiled happily at Dorothy, but Dorothy did not understand."
+       ]
+      },
+      {
+       "n": 10,
+       "sentences": [
+        "“But I didn’t kill anybody!” she said."
+       ]
+      },
+      {
+       "n": 11,
+       "sentences": [
+        "“Your house fell on the Witch,” laughed the little woman.",
+        "“Look!",
+        "You can see her feet!”"
+       ]
+      },
+      {
+       "n": 12,
+       "sentences": [
+        "Dorothy looked and saw two feet with red shoes under the house.",
+        "Suddenly, one of the Munchkins gave a shout.",
+        "“Look!",
+        "Her feet are disappearing in the hot sun.”"
+       ]
+      },
+      {
+       "n": 13,
+       "sentences": [
+        "A second later, there were only the red shoes."
+       ]
+      },
+      {
+       "n": 14,
+       "sentences": [
+        "“Good,” said the little woman.",
+        "She picked up the shoes and gave them to Dorothy.",
+        "“They’re your shoes now.",
+        "You must wear them because a witch’s shoes can sometimes do wonderful things.”"
+       ]
+      },
+      {
+       "n": 15,
+       "sentences": [
+        "“Thank you,” said Dorothy.",
+        "“But who are you?",
+        "Are you a Munchkin?”"
+       ]
+      },
+      {
+       "n": 16,
+       "sentences": [
+        "“No, but I’m their friend.",
+        "I’m the Witch of the North, and I came to see the dead Witch of the East.",
+        "But don’t be afraid—I’m a good witch.”"
+       ]
+      },
+      {
+       "n": 17,
+       "sentences": [
+        "“But Aunt Em says there aren’t any witches.”"
+       ]
+      },
+      {
+       "n": 18,
+       "sentences": [
+        "“Oh yes, there are!” said the Witch.",
+        "“Here in the country of Oz we have four witches.",
+        "The witches of the North and the South are good witches, but those of the East and the West are bad witches.",
+        "Now the Witch of the East is dead, so there is only one bad witch.",
+        "We have a famous wizard, too.",
+        "We call him the Wizard of Oz, and he lives in the Emerald City.",
+        "How many witches and wizards do you have in your country?”"
+       ]
+      },
+      {
+       "n": 19,
+       "sentences": [
+        "“We don’t have any,” said Dorothy.",
+        "Suddenly she remembered Aunt Em and Uncle Henry.",
+        "“How can I get back home to Kansas?” she asked."
+       ]
+      },
+      {
+       "n": 20,
+       "sentences": [
+        "“Where is Kansas?” asked the good Witch.",
+        "“I don’t know a country called Kansas, so I can’t tell you the way.”"
+       ]
+      },
+      {
+       "n": 21,
+       "sentences": [
+        "Dorothy began to cry.",
+        "“Oh, dear!",
+        "What can I do?”"
+       ]
+      },
+      {
+       "n": 22,
+       "sentences": [
+        "“Please don’t cry!” said the Witch.",
+        "“Go and see the Wizard of Oz.",
+        "He’s a good wizard, and perhaps he can help you.",
+        "It’s a long way, and you have to walk there.",
+        "I can’t go with you, but I can give you my kiss.”"
+       ]
+      },
+      {
+       "n": 23,
+       "sentences": [
+        "She gave Dorothy a little kiss.",
+        "It looked like a small red flower on Dorothy’s face."
+       ]
+      },
+      {
+       "n": 24,
+       "sentences": [
+        "“Now nothing can hurt you,” she said.",
+        "“Look—there is the road to the Emerald City.",
+        "It is made of yellow bricks, so you can’t lose your way… Goodbye.”"
+       ]
+      },
+      {
+       "n": 25,
+       "sentences": [
+        "“Goodbye!” said the three little Munchkins."
+       ]
+      },
+      {
+       "n": 26,
+       "sentences": [
+        "In the house Dorothy found some bread and some apples, and she put them all in a bag.",
+        "Then she put on her blue and white dress.",
+        "“Now I look nice,” she said.",
+        "She looked down at her old shoes.",
+        "Then she remembered the bad Witch’s red shoes and put them on."
+       ]
+      },
+      {
+       "n": 27,
+       "sentences": [
+        "She picked up her bag of food.",
+        "“Come on, Toto!” she called.",
+        "“We’re going to find the Wizard of Oz.”"
+       ]
+      }
+     ],
+     "numbered": false,
+     "source": "Extract from The Wizard of Oz, by L. Frank Baum, retold by Rosemary Border for the Oxford Bookworms Library, Oxford University Press.",
+     "audio": "CD 2 Track 4",
+     "id": "u07-er-read"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "After Reading",
+     "id": "u07-er-b07"
+    },
+    {
+     "type": "exercise",
+     "id": "u07-er-ex-ar",
+     "title": "After Reading",
+     "instruction": "Answer the questions.",
+     "ref": "u07-er-read",
+     "items": [
+      {
+       "kind": "open",
+       "q": "Who did the house fall on?",
+       "model": "The house fell on the Witch of the East, a bad witch.",
+       "keywords": [
+        "Witch of the East"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "Who are the two good witches?",
+       "model": "The Witch of the North and the Witch of the South are the good witches.",
+       "keywords": [
+        "North",
+        "South"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "What did Dorothy do with the red shoes?",
+       "model": "She put them on and wore them when she left to find the Wizard of Oz.",
+       "keywords": [
+        "put them on",
+        "wore"
+       ]
+      }
+     ],
+     "instruction_fa": "به سوال‌ها جواب بده."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Thinking About the Story",
+     "id": "u07-er-b08"
+    },
+    {
+     "type": "exercise",
+     "id": "u07-er-ex-ts",
+     "title": "Thinking About the Story",
+     "instruction": "Answer the questions.",
+     "ref": "u07-er-read",
+     "items": [
+      {
+       "kind": "open",
+       "q": "Did you enjoy reading the extract? Do you want to read more about Dorothy, her friends, and the Wizard?",
+       "model": "Yes, I enjoyed it. I want to read more because I want to know if the Wizard can help Dorothy."
+      },
+      {
+       "kind": "open",
+       "q": "Do you think Oz sounds like an interesting place?",
+       "model": "Yes, I think Oz is very interesting. It has witches, little people, and a yellow road to the Emerald City."
+      },
+      {
+       "kind": "open",
+       "q": "Do you think Dorothy and Toto will be able to go home to Kansas?",
+       "model": "I think they will go home in the end. The Wizard of Oz or the red shoes will probably help them."
+      }
+     ],
+     "instruction_fa": "به سوال‌ها جواب بده."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Timed Repeated Reading",
+     "id": "u07-er-b09"
+    },
+    {
+     "type": "exercise",
+     "id": "u07-er-ex-trr",
+     "title": "Timed Repeated Reading",
+     "instruction": "How many words can you read in one minute? Follow the instructions to practice increasing your reading speed.",
+     "ref": "u07-er-read",
+     "items": [
+      {
+       "kind": "note",
+       "q": "Time yourself. Read the extract for one minute. When you stop, underline the last word you read and write “first” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Go back to the beginning of the extract. Read again for one minute. Try to read faster this time. When you stop, underline the last word you read and write “second” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Go back to the beginning of the extract. Read again for one minute. Try to read even faster this time. When you stop, underline the last word you read and write “third” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Count the number of words you read each time. Record the three numbers on the Timed Repeated Reading Chart on page 169."
+      }
+     ],
+     "instruction_fa": "در یک دقیقه چند کلمه می‌توانی بخوانی؟ طبق دستور تمرین کن."
+    },
+    {
+     "type": "chart",
+     "title": "Timed Repeated Reading Chart",
+     "note": "Record your three reading counts on the chart on page 169.",
+     "id": "u07-er-b10"
+    }
+   ]
+  }
+ ],
+ "pdf_pages": [
+  91,
+  104
+ ]
+}

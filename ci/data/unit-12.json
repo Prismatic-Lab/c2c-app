@@ -1,0 +1,1702 @@
+{
+ "schema": 1,
+ "id": "unit-12",
+ "number": 12,
+ "title": "Space",
+ "pages": [
+  155,
+  168
+ ],
+ "sections": [
+  {
+   "id": "u12-intro",
+   "title": "Unit 12: Space",
+   "kind": "intro",
+   "blocks": [
+    {
+     "id": "u12-intro-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Unit 12: Space"
+    },
+    {
+     "id": "u12-intro-b02",
+     "type": "skill",
+     "title": "Reading Strategies",
+     "text": "Comprehension: Finding Main Ideas in Paragraphs. Fluency: Recognizing Signal Words."
+    },
+    {
+     "type": "exercise",
+     "id": "u12-intro-ex-a",
+     "title": "Getting Started",
+     "instruction": "Discuss the questions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Do you think there is life on other planets?",
+       "model": "Yes, I think so. The universe is very big, so maybe there is simple life on some other planets."
+      },
+      {
+       "kind": "open",
+       "q": "Would you like to travel in space?",
+       "model": "Yes, I would. I would love to see the Earth from space, but I think it is very expensive."
+      }
+     ],
+     "fa": "درباره‌ی سوال‌ها بحث کن."
+    },
+    {
+     "id": "u12-intro-b03",
+     "type": "skill",
+     "title": "About This Unit",
+     "text": "This unit is about space and space travel. In Part 1, you will read about UFOs (Unidentified Flying Objects). In Part 2, you will read about becoming a space tourist. The unit is followed by Extensive Reading 12, which is an extract from a book called Under the Moon. It is set in the year 2522, where people travel in spaceships and the Earth is in danger."
+    }
+   ]
+  },
+  {
+   "id": "u12-p1",
+   "title": "Part 1: UFOs: Are They Out There?",
+   "kind": "part1",
+   "blocks": [
+    {
+     "id": "u12-p1-b01",
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading"
+    },
+    {
+     "type": "exercise",
+     "id": "u12-p1-ex-pre",
+     "title": "Before Reading",
+     "instruction": "Discuss the questions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "What does the photo on page 157 show?",
+       "model": "It shows a strange flat, round object in the sky over a country road with trees. It looks like a flying saucer."
+      },
+      {
+       "kind": "open",
+       "q": "Does the photo prove that UFOs are real?",
+       "model": "No, I don’t think so. It is easy to make fake photos, so a photo is not enough evidence."
+      }
+     ],
+     "fa": "درباره‌ی سوال‌ها بحث کن."
+    },
+    {
+     "id": "u12-p1-b02",
+     "type": "skill",
+     "title": "Comprehension Strategy: Finding Main Ideas in Paragraphs",
+     "text": "Every paragraph has a main idea. This is the most important thing the writer wants to say. The main idea is often near the beginning of the paragraph."
+    },
+    {
+     "type": "exercise",
+     "id": "u12-p1-ex-a",
+     "title": "A. Main Ideas",
+     "instruction": "Read the text. Write the paragraph number with its main idea.",
+     "ref": "u12-p1-b04",
+     "items": [
+      {
+       "kind": "match",
+       "left": [
+        "Many people in different places have described similar objects.",
+        "Skeptics don’t believe UFOs are visitors from other planets.",
+        "A UFO incident took place at a military base in China.",
+        "Many people believe UFOs are visitors from other planets.",
+        "The number of UFO reports increased at the end of the 20th century."
+       ],
+       "right": [
+        "Paragraph 1",
+        "Paragraph 2",
+        "Paragraph 3",
+        "Paragraph 4",
+        "Paragraph 5"
+       ],
+       "answer": [
+        4,
+        3,
+        1,
+        2,
+        0
+       ],
+       "explain": "a = 5 (given as the example), b = 4, c = 2, d = 3, e = 1. The main idea is in the first sentence of each paragraph."
+      }
+     ],
+     "fa": "متن را بخوان و شماره‌ی هر پاراگراف را کنار ایده‌ی اصلی‌اش بنویس."
+    },
+    {
+     "id": "u12-p1-b03",
+     "type": "instruction",
+     "text": "B. Read the text again and answer the questions that follow.",
+     "fa": "متن را دوباره بخوان و به سوال‌های بعدی جواب بده."
+    },
+    {
+     "id": "u12-p1-b04",
+     "type": "reading",
+     "title": "UFOs: Are They Out There?",
+     "words": 419,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "As the twentieth century came to an end, something strange seemed to be happening in the skies.",
+        "Reports of UFOs, or “Unidentified Flying Objects,” suddenly increased.",
+        "Many of these reports came from China."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "One of the most dramatic UFO reports came in October 1998.",
+        "It took place at a military base in the northern province of Hebei.",
+        "Four radar stations reported an unidentified object in the sky.",
+        "Over 140 people on the ground said they saw the UFO.",
+        "They said it looked like a small star.",
+        "A Chinese air force plane was ordered to intercept the UFO.",
+        "When the plane got close to the UFO, the object moved quickly away.",
+        "The two pilots of the plane kept trying to get closer to the UFO.",
+        "Each time they were about 4,000 meters from it, the UFO quickly flew away.",
+        "The plane had to return to its base because it was running out of fuel."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "Many people believe UFOs are visitors from other planets.",
+        "One survey found that 50 percent of the Chinese population believes UFOs come from outer space.",
+        "The percentage is similar in the United States.",
+        "They point to thousands of sightings as evidence.",
+        "In some cases, many witnesses say they have seen the same thing at the same time.",
+        "Many airline pilots have reported seeing UFOs.",
+        "Around one in seven Americans say they, or someone they know, have seen a UFO.",
+        "How could all these people be wrong?",
+        "Finally, they say hundreds of photos of strange objects in the sky prove UFOs exist."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "Skeptics believe there are rational explanations for UFOs.",
+        "They say many witnesses just don’t understand what they see.",
+        "The objects that they see are not visitors from outer space.",
+        "They are really ordinary things like airplane lights, or unusual weather conditions.",
+        "In addition, skeptics say many reports of UFOs are hoaxes.",
+        "It is easy to create fake photographs, especially with digital images."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "Many people in different places have described seeing similar objects.",
+        "Most of the early reports, in the 1940s, described things that looked like “flying saucers.”",
+        "They were flat and round, with bright lights.",
+        "In the 1980s, many people also started describing UFOs shaped like triangles.",
+        "Believers say this shows people are all seeing the same things.",
+        "Skeptics say people are just describing UFOs from movies.",
+        "For example, the Chinese air force pilots said the object they saw looked like UFOs from foreign movies.",
+        "To find out what UFOs will look like in the twenty-first century, maybe we should visit a movie theater."
+       ]
+      }
+     ],
+     "source": "CD 2 Track 17"
+    },
+    {
+     "id": "u12-p1-b05",
+     "type": "heading",
+     "level": 2,
+     "text": "Checking Comprehension"
+    },
+    {
+     "type": "exercise",
+     "id": "u12-p1-ex-cc-a",
+     "title": "A. True or False",
+     "instruction": "Mark the statements true (T) or false (F). Correct the ones which are false.",
+     "ref": "u12-p1-b04",
+     "items": [
+      {
+       "kind": "tf",
+       "q": "The topic of the article is UFOs.",
+       "answer": true,
+       "explain": "True. Every paragraph is about UFOs."
+      },
+      {
+       "kind": "tf",
+       "q": "The Chinese plane finally returned to the base because the UFO disappeared.",
+       "answer": false,
+       "explain": "False. The plane returned because it was running out of fuel (par. 2)."
+      },
+      {
+       "kind": "tf",
+       "q": "About half the people in China believe UFOs come from outer space.",
+       "answer": true,
+       "explain": "True. A survey found that 50 percent of the Chinese population believes this (par. 3)."
+      },
+      {
+       "kind": "tf",
+       "q": "About half the people in the United States say they, or someone they know, have seen a UFO.",
+       "answer": false,
+       "explain": "False. Around one in seven Americans say this. (About half of Americans believe UFOs come from outer space.) (par. 3)"
+      },
+      {
+       "kind": "tf",
+       "q": "People who don’t believe in UFOs say the witnesses are all lying.",
+       "answer": false,
+       "explain": "False. Skeptics say many witnesses just don’t understand what they see; some reports are hoaxes, but not all (par. 4)."
+      },
+      {
+       "kind": "tf",
+       "q": "UFOs are sometimes called flying saucers because they are flat and round.",
+       "answer": true,
+       "explain": "True. Early reports described “flying saucers” that were flat and round, with bright lights (par. 5)."
+      }
+     ],
+     "fa": "درست یا غلط بودن جمله‌ها را مشخص کن و غلط‌ها را اصلاح کن."
+    },
+    {
+     "id": "u12-p1-b06",
+     "type": "table",
+     "rows": [
+      [
+       "Evidence",
+       "People who believe in UFOs say …",
+       "People who don’t believe in UFOs say …"
+      ],
+      [
+       "1. Number of witness reports",
+       "How could all these people be wrong? (example)",
+       "___"
+      ],
+      [
+       "2. Photographs",
+       "___",
+       "___"
+      ],
+      [
+       "3. Similar UFO descriptions",
+       "___",
+       "___"
+      ]
+     ]
+    },
+    {
+     "type": "exercise",
+     "id": "u12-p1-ex-cc-b",
+     "title": "B. Complete the Chart",
+     "instruction": "What do the two groups of people say about each piece of evidence? Complete the chart with the missing information.",
+     "ref": "u12-p1-b04",
+     "items": [
+      {
+       "kind": "open",
+       "q": "1. Number of witness reports — People who don’t believe in UFOs say …",
+       "model": "Many witnesses don’t understand what they see. They really see ordinary things like airplane lights or unusual weather.",
+       "keywords": [
+        "don’t understand",
+        "airplane lights",
+        "weather"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "2. Photographs — People who believe in UFOs say …",
+       "model": "Hundreds of photos of strange objects in the sky prove UFOs exist.",
+       "keywords": [
+        "photos",
+        "prove"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "2. Photographs — People who don’t believe in UFOs say …",
+       "model": "Many reports are hoaxes. It is easy to create fake photographs, especially digital ones.",
+       "keywords": [
+        "fake",
+        "hoaxes"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "3. Similar UFO descriptions — People who believe in UFOs say …",
+       "model": "This shows that people are all seeing the same things.",
+       "keywords": [
+        "same things"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "3. Similar UFO descriptions — People who don’t believe in UFOs say …",
+       "model": "People are just describing UFOs from movies.",
+       "keywords": [
+        "movies"
+       ]
+      }
+     ],
+     "fa": "جاهای خالی جدول را کامل کن."
+    },
+    {
+     "id": "u12-p1-b07",
+     "type": "heading",
+     "level": 2,
+     "text": "Looking at Vocabulary in Context"
+    },
+    {
+     "type": "exercise",
+     "id": "u12-p1-ex-v-a",
+     "title": "A. Closest Meaning",
+     "instruction": "Find the words in bold in the text. Circle the word or phrase with the closest meaning.",
+     "ref": "u12-p1-b04",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "dramatic (par. 2)",
+       "options": [
+        "ordinary",
+        "amazing"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "A dramatic report is exciting and surprising — amazing."
+      },
+      {
+       "kind": "mcq",
+       "q": "intercept (par. 2)",
+       "options": [
+        "stop",
+        "shoot down"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "The plane was ordered to intercept (stop) the UFO, so it tried to get close to it."
+      },
+      {
+       "kind": "mcq",
+       "q": "evidence (par. 3)",
+       "options": [
+        "facts",
+        "money"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Sightings are used as evidence — facts that show something is true."
+      },
+      {
+       "kind": "mcq",
+       "q": "witnesses (par. 3)",
+       "options": [
+        "onlookers",
+        "skeptics"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Witnesses are people who see something happen — onlookers."
+      },
+      {
+       "kind": "mcq",
+       "q": "rational (par. 4)",
+       "options": [
+        "crazy",
+        "reasonable"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Rational explanations are reasonable, sensible ones."
+      },
+      {
+       "kind": "mcq",
+       "q": "hoaxes (par. 4)",
+       "options": [
+        "tricks",
+        "facts"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Hoaxes are tricks, like fake photographs."
+      }
+     ],
+     "fa": "نزدیک‌ترین معنی را برای کلمه‌های پررنگ انتخاب کن."
+    },
+    {
+     "type": "exercise",
+     "id": "u12-p1-ex-v-b",
+     "title": "B. Fill in the Blanks",
+     "instruction": "Fill in the blanks with the words in bold from A. Use the correct forms.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "fill",
+       "q": "A ___ to the robbery said she saw two men in a car outside the bank.",
+       "answer": [
+        "witness"
+       ],
+       "bank": [
+        "dramatic",
+        "intercept",
+        "evidence",
+        "witness",
+        "rational",
+        "hoax"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "A lot of scientific ___ links smoking to heart disease.",
+       "answer": [
+        "evidence"
+       ],
+       "bank": [
+        "dramatic",
+        "intercept",
+        "evidence",
+        "witness",
+        "rational",
+        "hoax"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "Governments can use spying technology to ___ emails and phone calls.",
+       "answer": [
+        "intercept"
+       ],
+       "bank": [
+        "dramatic",
+        "intercept",
+        "evidence",
+        "witness",
+        "rational",
+        "hoax"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "I got an email saying I had won a thousand dollars, but sadly it was just a ___ .",
+       "answer": [
+        "hoax"
+       ],
+       "bank": [
+        "dramatic",
+        "intercept",
+        "evidence",
+        "witness",
+        "rational",
+        "hoax"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "The police made a ___ rescue using a helicopter.",
+       "answer": [
+        "dramatic"
+       ],
+       "bank": [
+        "dramatic",
+        "intercept",
+        "evidence",
+        "witness",
+        "rational",
+        "hoax"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "I am very angry about losing my job, but I must calm down and make a ___ decision about my future.",
+       "answer": [
+        "rational"
+       ],
+       "bank": [
+        "dramatic",
+        "intercept",
+        "evidence",
+        "witness",
+        "rational",
+        "hoax"
+       ]
+      }
+     ],
+     "fa": "جاهای خالی را با کلمه‌های پررنگ تمرین A (با شکل درست) پر کن."
+    },
+    {
+     "id": "u12-p1-b08",
+     "type": "heading",
+     "level": 2,
+     "text": "What’s Your Opinion?"
+    },
+    {
+     "type": "exercise",
+     "id": "u12-p1-ex-op-a",
+     "title": "A. Class Interview",
+     "instruction": "Interview other people in your class. For each question, find someone who answers “Yes” and write their name.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Do you believe UFOs are travelers from other planets?",
+       "model": "Name: Reza. He said, “Yes, I believe they come from other planets.”"
+      },
+      {
+       "kind": "open",
+       "q": "Do you think UFO reports are often hoaxes?",
+       "model": "Name: Sara. She said, “Yes, many photos are fake.”"
+      },
+      {
+       "kind": "open",
+       "q": "Would you like to see a UFO?",
+       "model": "Name: Ali. He said, “Yes, it would be very exciting.”"
+      },
+      {
+       "kind": "open",
+       "q": "Do you know someone who has seen a UFO?",
+       "model": "Name: Mina. She said, “Yes, my uncle saw strange lights in the sky.”"
+      },
+      {
+       "kind": "open",
+       "q": "Would you like to find out more about UFOs?",
+       "model": "Name: Hamid. He said, “Yes, I want to read more about them.”"
+      }
+     ],
+     "fa": "از هم‌کلاسی‌هایت بپرس و برای هر سوال کسی را که «بله» می‌گوید پیدا کن."
+    },
+    {
+     "type": "exercise",
+     "id": "u12-p1-ex-op-b",
+     "title": "B. Report",
+     "instruction": "Tell the rest of the class what you found out.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Tell the class what you found out.",
+       "model": "Most people in my class would like to see a UFO, but only two people believe UFOs come from other planets. Many people think the reports are hoaxes."
+      }
+     ],
+     "fa": "نتیجه را به بقیه‌ی کلاس بگو."
+    }
+   ]
+  },
+  {
+   "id": "u12-p2",
+   "title": "Part 2: A Ticket to Outer Space",
+   "kind": "part2",
+   "blocks": [
+    {
+     "id": "u12-p2-b01",
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading"
+    },
+    {
+     "type": "exercise",
+     "id": "u12-p2-ex-pre",
+     "title": "Before Reading",
+     "instruction": "Discuss the questions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "How much do you think a ticket to the far side of the moon would cost?",
+       "model": "I think it would cost millions of dollars—maybe about 100 million dollars."
+      },
+      {
+       "kind": "open",
+       "q": "When do you think ordinary people will be able to buy trips to space?",
+       "model": "I think ordinary people will be able to buy trips to space in about 30 or 40 years, when tickets become cheaper."
+      }
+     ],
+     "fa": "درباره‌ی سوال‌ها بحث کن."
+    },
+    {
+     "id": "u12-p2-b02",
+     "type": "skill",
+     "title": "Fluency Strategy: Recognizing Signal Words",
+     "text": "Signal words show how the text is organized. First of all introduces the first in a series of points. Secondly and thirdly give more information about the subject. Finally gives the last point."
+    },
+    {
+     "type": "exercise",
+     "id": "u12-p2-ex-a",
+     "title": "A. Signal Words",
+     "instruction": "Paragraph 4 lists some problems with space travel. Scan for the signal words and match them with the problems.",
+     "ref": "u12-p2-b03",
+     "items": [
+      {
+       "kind": "match",
+       "left": [
+        "First of all",
+        "Secondly",
+        "Thirdly",
+        "Finally"
+       ],
+       "right": [
+        "physical effects on the body",
+        "amount of training and preparation",
+        "practical difficulties caused by lack of gravity",
+        "cost of space travel"
+       ],
+       "answer": [
+        3,
+        1,
+        2,
+        0
+       ],
+       "explain": "First of all, there is the price; Secondly, training and preparation; Thirdly, the lack of gravity; Finally, the physical effects on the body (par. 4)."
+      }
+     ],
+     "fa": "کلمه‌های نشانه را در پاراگراف ۴ پیدا کن و به مشکل مربوطش وصل کن."
+    },
+    {
+     "type": "exercise",
+     "id": "u12-p2-ex-b",
+     "title": "B. Timed Reading",
+     "instruction": "Read the whole text quickly. Record your reading time below and in the chart on page 169.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "Start: ___  Finish: ___  Reading Time: ___"
+      }
+     ],
+     "fa": "کل متن را سریع بخوان و زمانت را ثبت کن."
+    },
+    {
+     "id": "u12-p2-b03",
+     "type": "reading",
+     "title": "A Ticket to Outer Space",
+     "words": 404,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "A dramatic moment in world history took place on July 20, 1969, with one small step.",
+        "That was when Neil Armstrong became the first person to walk on the moon.",
+        "Since then, many people have dreamed of traveling into space."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "Some companies are now offering to make this dream come true—for a price.",
+        "They are selling tickets for trips into space on the Russian spacecraft Soyuz.",
+        "A few people have already taken these trips, or “space tours” as they have been called.",
+        "The space tourists stay at the International Space Station, a large space research center which rotates around the earth.",
+        "The program lasts just over a week, and tourists are able to go around the Earth 120 times and travel millions of kilometers."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "More space tours are planned for the near future.",
+        "One tour plans to take space travelers around the far side of the moon and back to Earth.",
+        "The space travelers will be able to view Earth and the moon from the windows of the craft.",
+        "Many people say that they would like to take these tours."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "However, before everyone starts lining up to get a ticket, there are some things to consider.",
+        "First of all, there is the price.",
+        "The cost for the trip to the far side of the moon will be about 100 million dollars.",
+        "Secondly, there is the amount of training and preparation required for space flights.",
+        "The tours require all travelers to train for six months before they can take the trip.",
+        "They must also get in shape so that they pass the medical examinations.",
+        "Thirdly, the lack of gravity in space means that practical activities become difficult.",
+        "Everything is weightless.",
+        "Everyone and anything that is not tied down will float.",
+        "It is not possible to sit, walk, or lie down.",
+        "It is impossible to do simple things like taking a shower.",
+        "You cannot use water or shampoo because liquids float.",
+        "Instead, people use a wet, soapy cloth to wash.",
+        "Finally, there are the physical effects on the body.",
+        "The lack of gravity causes blood to flow toward the head.",
+        "As a result, people get terrible headaches.",
+        "Also, their bones and muscles become weak because there is no gravity to push against them.",
+        "To stay fit, space travelers need to exercise several hours each day."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "Space exploration is not yet for everyone.",
+        "It is a true adventure, but like all adventures, it has its challenges."
+       ]
+      }
+     ],
+     "source": "CD 2 Track 18"
+    },
+    {
+     "id": "u12-p2-b04",
+     "type": "heading",
+     "level": 2,
+     "text": "Checking Fluency and Comprehension"
+    },
+    {
+     "type": "exercise",
+     "id": "u12-p2-ex-cf-a",
+     "title": "A. Comprehension",
+     "instruction": "Answer the questions. Do not look back at the passage.",
+     "ref": "u12-p2-b03",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "Why do you think this article was written?",
+       "options": [
+        "To try to get people to buy trips into space.",
+        "To tell people about the challenges of being a space tourist."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Most of the text lists problems; it ends “like all adventures, it has its challenges” (par. 4–5)."
+      },
+      {
+       "kind": "mcq",
+       "q": "What is described as one of the greatest moments in world history?",
+       "options": [
+        "When Neil Armstrong walked on the moon.",
+        "When companies began to sell space tours."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "“A dramatic moment in world history took place on July 20, 1969 … Neil Armstrong became the first person to walk on the moon” (par. 1)."
+      },
+      {
+       "kind": "mcq",
+       "q": "What can people do on a space tour?",
+       "options": [
+        "Operate a spacecraft and take an examination.",
+        "Travel around the Earth and stay at a space station."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Tourists stay at the International Space Station and go around the Earth 120 times (par. 2)."
+      },
+      {
+       "kind": "mcq",
+       "q": "Why is it impossible to lie in bed in space?",
+       "options": [
+        "Because everything in space is weightless.",
+        "Because people get terrible headaches."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "“Everything is weightless … It is not possible to sit, walk, or lie down” (par. 4)."
+      },
+      {
+       "kind": "mcq",
+       "q": "Why will space travelers need to exercise every day?",
+       "options": [
+        "Because they will take space walks.",
+        "Because their bones and muscles will become weak."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Their bones and muscles become weak without gravity, so they exercise several hours a day (par. 4)."
+      }
+     ],
+     "fa": "بدون نگاه کردن به متن، به سوال‌ها جواب بده."
+    },
+    {
+     "type": "exercise",
+     "id": "u12-p2-ex-cf-b",
+     "title": "B. Score",
+     "instruction": "Check your answers with a partner. Record your score on page 169.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "Record your score in the chart on page 169."
+      }
+     ],
+     "fa": "جواب‌هایت را با هم‌کلاسی‌ات چک کن و نمره‌ات را ثبت کن."
+    },
+    {
+     "id": "u12-p2-b05",
+     "type": "heading",
+     "level": 2,
+     "text": "Expanding Vocabulary"
+    },
+    {
+     "type": "exercise",
+     "id": "u12-p2-ex-ev-a",
+     "title": "A. Nouns and Verbs",
+     "instruction": "Find the missing verbs and nouns in the text. Complete the chart.",
+     "ref": "u12-p2-b03",
+     "items": [
+      {
+       "kind": "fill",
+       "q": "Noun: rotation — Verb: ___ (par. 2)",
+       "answer": [
+        "rotate"
+       ],
+       "alts": [
+        [
+         "rotates"
+        ]
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "Noun: consideration — Verb: ___ (par. 4)",
+       "answer": [
+        "consider"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "Noun: flotation — Verb: ___ (par. 4)",
+       "answer": [
+        "float"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "Noun: ___ (par. 4) — Verb: prepare",
+       "answer": [
+        "preparation"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "Noun: ___ (par. 4) — Verb: examine",
+       "answer": [
+        "examination"
+       ],
+       "alts": [
+        [
+         "examinations"
+        ]
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "Noun: ___ (par. 5) — Verb: explore",
+       "answer": [
+        "exploration"
+       ]
+      }
+     ],
+     "fa": "اسم‌ها و فعل‌های جاافتاده را در متن پیدا کن و جدول را کامل کن."
+    },
+    {
+     "type": "exercise",
+     "id": "u12-p2-ex-ev-b",
+     "title": "B. Fill in the Blanks",
+     "instruction": "Fill in the blanks with the verbs or nouns from A. Use the correct forms.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "fill",
+       "q": "An empty bottle will ___ on water.",
+       "answer": [
+        "float"
+       ],
+       "bank": [
+        "rotate",
+        "consider",
+        "float",
+        "preparation",
+        "examination",
+        "exploration",
+        "rotation",
+        "consideration",
+        "flotation",
+        "prepare",
+        "examine",
+        "explore"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "Sonja stayed late at the library because she had to study for her history ___ .",
+       "answer": [
+        "examination"
+       ],
+       "alts": [
+        [
+         "exam"
+        ]
+       ],
+       "bank": [
+        "rotate",
+        "consider",
+        "float",
+        "preparation",
+        "examination",
+        "exploration",
+        "rotation",
+        "consideration",
+        "flotation",
+        "prepare",
+        "examine",
+        "explore"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "There are many points you should ___ before you decide to buy a house.",
+       "answer": [
+        "consider"
+       ],
+       "bank": [
+        "rotate",
+        "consider",
+        "float",
+        "preparation",
+        "examination",
+        "exploration",
+        "rotation",
+        "consideration",
+        "flotation",
+        "prepare",
+        "examine",
+        "explore"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "How many ___ does the Earth make around the Sun each year?",
+       "answer": [
+        "rotations"
+       ],
+       "bank": [
+        "rotate",
+        "consider",
+        "float",
+        "preparation",
+        "examination",
+        "exploration",
+        "rotation",
+        "consideration",
+        "flotation",
+        "prepare",
+        "examine",
+        "explore"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "It takes a lot of time and effort to ___ for a trip into space.",
+       "answer": [
+        "prepare"
+       ],
+       "bank": [
+        "rotate",
+        "consider",
+        "float",
+        "preparation",
+        "examination",
+        "exploration",
+        "rotation",
+        "consideration",
+        "flotation",
+        "prepare",
+        "examine",
+        "explore"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "The first ___ of Mars occurred in the 1960s.",
+       "answer": [
+        "exploration"
+       ],
+       "bank": [
+        "rotate",
+        "consider",
+        "float",
+        "preparation",
+        "examination",
+        "exploration",
+        "rotation",
+        "consideration",
+        "flotation",
+        "prepare",
+        "examine",
+        "explore"
+       ]
+      }
+     ],
+     "fa": "جاهای خالی را با اسم یا فعل‌های تمرین A (با شکل درست) پر کن."
+    },
+    {
+     "id": "u12-p2-b06",
+     "type": "heading",
+     "level": 2,
+     "text": "What’s Your Opinion?"
+    },
+    {
+     "type": "exercise",
+     "id": "u12-p2-ex-op-a",
+     "title": "A. Agree or Disagree",
+     "instruction": "Do you agree or disagree with the statements? Check (✔) your answers.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "I would like to go to space if tickets become cheaper in the future. (Agree / Disagree / Not Sure)",
+       "model": "Agree. Seeing the Earth from space would be the best trip of my life."
+      },
+      {
+       "kind": "open",
+       "q": "I wouldn’t like to go to space because of the physical effects. (Agree / Disagree / Not Sure)",
+       "model": "Disagree. Headaches and weak muscles are a problem, but you can exercise every day."
+      },
+      {
+       "kind": "open",
+       "q": "I would enjoy floating in space without gravity. (Agree / Disagree / Not Sure)",
+       "model": "Agree. I think floating would be fun, but taking a shower would be difficult!"
+      },
+      {
+       "kind": "open",
+       "q": "I wouldn’t like to do six months of space training. (Agree / Disagree / Not Sure)",
+       "model": "Not sure. Six months is a long time, but the training is important for safety."
+      },
+      {
+       "kind": "open",
+       "q": "I would enjoy training to go to space. (Agree / Disagree / Not Sure)",
+       "model": "Agree. I like hard physical training, so I think I would enjoy it."
+      }
+     ],
+     "fa": "با هر جمله موافقی، مخالفی یا مطمئن نیستی؟"
+    },
+    {
+     "type": "exercise",
+     "id": "u12-p2-ex-op-b",
+     "title": "B. Discussion",
+     "instruction": "Discuss your answers with a partner. Give reasons for your answers.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Compare your answers with your partner. Give reasons.",
+       "model": "My partner doesn’t want to go to space because of the headaches, but I would like to go if tickets become cheaper."
+      }
+     ],
+     "fa": "جواب‌هایت را با هم‌کلاسی‌ات مقایسه کن و دلیل بیاور."
+    },
+    {
+     "id": "u12-p2-b07",
+     "type": "heading",
+     "level": 2,
+     "text": "Increasing Fluency"
+    },
+    {
+     "type": "exercise",
+     "id": "u12-p2-ex-if",
+     "title": "Increasing Fluency",
+     "instruction": "Scan the line to find the word on the left. Words may appear more than once. Can you finish in 15 seconds?",
+     "ref": null,
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "true",
+       "options": [
+        "true",
+        "blue",
+        "rue",
+        "true",
+        "lure"
+       ],
+       "answer": [
+        0,
+        3
+       ],
+       "explain": "“true” appears in column(s) a, d."
+      },
+      {
+       "kind": "mcq",
+       "q": "space",
+       "options": [
+        "spaces",
+        "paces",
+        "space",
+        "capes",
+        "space"
+       ],
+       "answer": [
+        2,
+        4
+       ],
+       "explain": "“space” appears in column(s) c, e."
+      },
+      {
+       "kind": "mcq",
+       "q": "soapy",
+       "options": [
+        "soupy",
+        "soapy",
+        "ropy",
+        "copy",
+        "dopey"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "“soapy” appears in column(s) b."
+      },
+      {
+       "kind": "mcq",
+       "q": "tied",
+       "options": [
+        "tied",
+        "lied",
+        "tried",
+        "teed",
+        "tied"
+       ],
+       "answer": [
+        0,
+        4
+       ],
+       "explain": "“tied” appears in column(s) a, e."
+      },
+      {
+       "kind": "mcq",
+       "q": "center",
+       "options": [
+        "renter",
+        "central",
+        "center",
+        "sender",
+        "fender"
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "“center” appears in column(s) c."
+      },
+      {
+       "kind": "mcq",
+       "q": "blood",
+       "options": [
+        "brood",
+        "blood",
+        "booed",
+        "blood",
+        "hood"
+       ],
+       "answer": [
+        1,
+        3
+       ],
+       "explain": "“blood” appears in column(s) b, d."
+      },
+      {
+       "kind": "mcq",
+       "q": "moon",
+       "options": [
+        "moon",
+        "noon",
+        "room",
+        "moor",
+        "moon"
+       ],
+       "answer": [
+        0,
+        4
+       ],
+       "explain": "“moon” appears in column(s) a, e."
+      },
+      {
+       "kind": "mcq",
+       "q": "tours",
+       "options": [
+        "sour",
+        "tools",
+        "store",
+        "tours",
+        "tour"
+       ],
+       "answer": [
+        3
+       ],
+       "explain": "“tours” appears in column(s) d."
+      }
+     ],
+     "fa": "کلمه‌ی سمت چپ را در هر ردیف سریع پیدا کن (ممکن است بیش از یک بار باشد)."
+    }
+   ]
+  },
+  {
+   "id": "u12-er",
+   "title": "Extensive Reading 12: Under the Moon",
+   "kind": "extensive",
+   "blocks": [
+    {
+     "id": "u12-er-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Extensive Reading 12: Under the Moon"
+    },
+    {
+     "id": "u12-er-b02",
+     "type": "skill",
+     "title": "Introduction",
+     "text": "This extract from an Oxford Bookworms reader gives you the opportunity to read more in English. The more you read, the faster and more fluent you will become. Under the Moon is set in the future, in the year 2522. It is about two people, Kiah and Rilla, who work on a space ship, OM-45. They learn that the Earth is in danger, because the Artificial Ozone Layer, the AOL, is breaking up. If the AOL breaks up, the Earth will burn up from the heat of the sun. But the leaders on Earth don’t want to hear about the problem. The last person who tried to warn them, a man called Adai, was sent to a moon colony as a punishment. How will Kiah and Rilla make the leader of Earth, Gog, listen to them? They think the leader of Australia, Commander Zadak, might help. The extract you will read begins as they travel to Earth to meet with Commander Zadak."
+    },
+    {
+     "id": "u12-er-b03",
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading"
+    },
+    {
+     "type": "exercise",
+     "id": "u12-er-ex-pre-a",
+     "title": "A. Predict",
+     "instruction": "What do you think will happen in the extract? Check (✔) your answers.",
+     "ref": "u12-er-b05",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "What happens in the extract? (Make your prediction, then check after reading.)",
+       "options": [
+        "Kiah and Rilla meet Zadak and he agrees to help them.",
+        "Kiah and Rilla meet Zadak, but he does not believe that Earth will die.",
+        "Kiah and Rilla travel to Earth and find it is already getting hotter from the sun.",
+        "Kiah and Rilla cannot meet Zadak because Earth is destroyed."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "They stop Zadak’s train and talk to him, but he doesn’t take the AOL problem seriously; he only wants to talk to Gog about rain."
+      }
+     ],
+     "fa": "حدس بزن در این بخش چه اتفاقی می‌افتد."
+    },
+    {
+     "id": "u12-er-b04",
+     "type": "instruction",
+     "text": "B. Now read the extract to see what happens.",
+     "fa": "حالا متن را بخوان تا ببینی چه اتفاقی می‌افتد."
+    },
+    {
+     "id": "u12-er-b05",
+     "type": "reading",
+     "title": "Under the Moon",
+     "words": 708,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "On Friday, after three weeks in space, Kiah and Rilla finished work and left Ship OM-45 on a space plane to Kisangani.",
+        "Kiah called Adai and Rilla called Commander Zadak in Australia.",
+        "The next morning they took an airplane to Sydney.",
+        "A taxi took them from the airport to Commander Zadak’s office, some kilometers north of Sydney."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "“Wait for us here,” Kiah said to the taxi driver."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "Kiah and Rilla walked to the gate.",
+        "About ten guards stood in front of the gate.",
+        "Across the road, a train waited."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "“Rilla, OM-45,” Rilla said.",
+        "“To see Commander Zadak at four-thirty.”"
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "“Let me call the Commander’s office,” the guard said."
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "Kiah and Rilla waited.",
+        "It was hot, and Kiah began to feel thirsty."
+       ]
+      },
+      {
+       "n": 7,
+       "sentences": [
+        "The guard came back.",
+        "“I’m sorry,” he said.",
+        "“The Commander can’t see you.”"
+       ]
+      },
+      {
+       "n": 8,
+       "sentences": [
+        "“But I talked to the Commander yesterday,” Rilla said.",
+        "“He wanted to see us at four-thirty.”"
+       ]
+      },
+      {
+       "n": 9,
+       "sentences": [
+        "“The Commander’s leaving on the train in three minutes,” the guard said."
+       ]
+      },
+      {
+       "n": 10,
+       "sentences": [
+        "“Can we wait and see him here?” Kiah asked."
+       ]
+      },
+      {
+       "n": 11,
+       "sentences": [
+        "“No!” the guard shouted.",
+        "“Get out of here!”"
+       ]
+      },
+      {
+       "n": 12,
+       "sentences": [
+        "Kiah and Rilla walked back to the taxi."
+       ]
+      },
+      {
+       "n": 13,
+       "sentences": [
+        "“Where’s the driver?” Kiah asked."
+       ]
+      },
+      {
+       "n": 14,
+       "sentences": [
+        "“Look!",
+        "He’s sitting by that wall,” Rilla said."
+       ]
+      },
+      {
+       "n": 15,
+       "sentences": [
+        "Just then, Commander Zadak came out of the gate.",
+        "He was a very tall, big man with blue eyes and a lot of white hair.",
+        "Two guards marched in front of him, and two guards marched behind him.",
+        "They all carried guns."
+       ]
+      },
+      {
+       "n": 16,
+       "sentences": [
+        "“There he is!” Rilla cried.",
+        "“Commander!”",
+        "And she began to run along the road to him."
+       ]
+      },
+      {
+       "n": 17,
+       "sentences": [
+        "Commander Zadak did not stop.",
+        "A guard opened the door of the train and the Commander got in.",
+        "Slowly, the train began to move."
+       ]
+      },
+      {
+       "n": 18,
+       "sentences": [
+        "Kiah ran to the taxi and jumped in.",
+        "Then he drove the taxi fast down the road.",
+        "The taxi driver saw him and ran after him.",
+        "The train began to move faster.",
+        "Suddenly, Kiah drove the taxi off the road.",
+        "He drove in front of the train and stopped."
+       ]
+      },
+      {
+       "n": 19,
+       "sentences": [
+        "The train came nearer.",
+        "And then the train stopped, very near the taxi, and some guards jumped off.",
+        "Kiah opened the door and got out of the taxi."
+       ]
+      },
+      {
+       "n": 20,
+       "sentences": [
+        "“Put up your hands!” the guards shouted."
+       ]
+      },
+      {
+       "n": 21,
+       "sentences": [
+        "Two of the guards began to hit Kiah."
+       ]
+      },
+      {
+       "n": 22,
+       "sentences": [
+        "“Stop that!” someone shouted.",
+        "“Bring him over here!”",
+        "It was Commander Zadak."
+       ]
+      },
+      {
+       "n": 23,
+       "sentences": [
+        "Kiah stood in front of the Commander.",
+        "Just then, Rilla arrived."
+       ]
+      },
+      {
+       "n": 24,
+       "sentences": [
+        "“Oh, it’s you!”",
+        "Commander Zadak said.",
+        "He did not smile.",
+        "“Rilla, your father’s going to be angry.”"
+       ]
+      },
+      {
+       "n": 25,
+       "sentences": [
+        "“We want to talk to you, Commander,” Rilla said.",
+        "“It’s very important.”"
+       ]
+      },
+      {
+       "n": 26,
+       "sentences": [
+        "“Very well.",
+        "I’m listening.”"
+       ]
+      },
+      {
+       "n": 27,
+       "sentences": [
+        "Kiah began to talk.",
+        "“Two years ago, Adai told you about the holes in the AOL.",
+        "Now they’re worse.",
+        "The AOL is breaking up over Europe.",
+        "Please look at these numbers and this satellite picture.”"
+       ]
+      },
+      {
+       "n": 28,
+       "sentences": [
+        "He gave his book to Commander Zadak, and the Commander looked at the numbers."
+       ]
+      },
+      {
+       "n": 29,
+       "sentences": [
+        "“It’s important, Commander,” Kiah said.",
+        "“In ten years Earth is going to die.”"
+       ]
+      },
+      {
+       "n": 30,
+       "sentences": [
+        "“You stopped my train because of this?”",
+        "Commander Zadak asked.",
+        "“Two years ago Adai talked to me about the AOL.",
+        "Then he talked to Earth Commander, and what happened?",
+        "Where is Adai now?",
+        "Is the Moon colony helping the AOL?”"
+       ]
+      },
+      {
+       "n": 31,
+       "sentences": [
+        "“We know about Adai, Commander,” Rilla said.",
+        "“But someone needs to talk to Earth Commander again.”"
+       ]
+      },
+      {
+       "n": 32,
+       "sentences": [
+        "“I’m going to talk to Gog about rain, I can tell you that.",
+        "Earth needs rain; there was no rain last winter.",
+        "Half of Australia has no water, and my trees here are dying.",
+        "Without rain, many people are going to die.",
+        "Is Gog going to understand that?",
+        "I don’t know!”"
+       ]
+      },
+      {
+       "n": 33,
+       "sentences": [
+        "Commander Zadak began to walk back to his train.",
+        "“Move that taxi!” he called to his guards."
+       ]
+      },
+      {
+       "n": 34,
+       "sentences": [
+        "Some guards moved the taxi back to the road and then they jumped on to the train again.",
+        "The train began to move."
+       ]
+      },
+      {
+       "n": 35,
+       "sentences": [
+        "“OK,” the taxi driver shouted.",
+        "“What are you going to do next?",
+        "Drive my taxi into the river?”"
+       ]
+      },
+      {
+       "n": 36,
+       "sentences": [
+        "Kiah smiled.",
+        "He took some money from his pocket and gave it to the taxi driver."
+       ]
+      },
+      {
+       "n": 37,
+       "sentences": [
+        "The taxi driver looked at the money.",
+        "“OK, OK,” he said.",
+        "“Where now?",
+        "Back to the airport?”"
+       ]
+      },
+      {
+       "n": 38,
+       "sentences": [
+        "Kiah took Rilla’s hand.",
+        "“Yes,” he said.",
+        "“Let’s get back to Kisangani.",
+        "We can call Adai again tomorrow.”"
+       ]
+      }
+     ],
+     "source": "Extract from Under the Moon, by Rowena Akinyemi, in the Oxford Bookworms Library, Oxford University Press. CD 2 Track 19. Total words: 709"
+    },
+    {
+     "id": "u12-er-b06",
+     "type": "heading",
+     "level": 2,
+     "text": "After Reading"
+    },
+    {
+     "type": "exercise",
+     "id": "u12-er-ex-ar",
+     "title": "After Reading",
+     "instruction": "Answer the questions.",
+     "ref": "u12-er-b05",
+     "items": [
+      {
+       "kind": "open",
+       "q": "Why do the guards say Kiah and Rilla can’t meet with Zadak?",
+       "model": "Because the Commander is leaving on the train in three minutes.",
+       "keywords": [
+        "train",
+        "leaving"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "How did Kiah make the train stop?",
+       "model": "He drove the taxi off the road and stopped it in front of the train.",
+       "keywords": [
+        "taxi",
+        "in front of the train"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "According to Kiah, when will Earth die?",
+       "model": "In ten years.",
+       "keywords": [
+        "ten years"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "According to Zadak, what does Earth need?",
+       "model": "Earth needs rain.",
+       "keywords": [
+        "rain"
+       ]
+      }
+     ],
+     "fa": "به سوال‌ها جواب بده."
+    },
+    {
+     "id": "u12-er-b07",
+     "type": "heading",
+     "level": 2,
+     "text": "Thinking About the Story"
+    },
+    {
+     "type": "exercise",
+     "id": "u12-er-ex-ts",
+     "title": "Thinking About the Story",
+     "instruction": "Answer the questions.",
+     "ref": "u12-er-b05",
+     "items": [
+      {
+       "kind": "open",
+       "q": "Did you enjoy reading the extract? Do you want to read more about 2522 and the danger to the Earth?",
+       "model": "Yes, I enjoyed it. It was exciting when Kiah stopped the train. I want to know if they can save the Earth."
+      },
+      {
+       "kind": "open",
+       "q": "Do you think Kiah and Rilla will stop the Earth from being destroyed?",
+       "model": "Yes, I think so. They are brave and they don’t give up, so I think they will find a way to make Gog listen."
+      },
+      {
+       "kind": "open",
+       "q": "Do you think Earth will really be like this in the year 2522?",
+       "model": "Maybe. If we don’t protect the ozone layer and the climate, the Earth could get very hot and dry like in the story."
+      }
+     ],
+     "fa": "به سوال‌ها جواب بده."
+    },
+    {
+     "id": "u12-er-b08",
+     "type": "heading",
+     "level": 2,
+     "text": "Timed Repeated Reading"
+    },
+    {
+     "type": "exercise",
+     "id": "u12-er-ex-trr",
+     "title": "Timed Repeated Reading",
+     "instruction": "How many words can you read in one minute? Follow the instructions to practice increasing your reading speed.",
+     "ref": "u12-er-b05",
+     "items": [
+      {
+       "kind": "note",
+       "q": "Time yourself. Read the extract for one minute. When you stop, underline the last word you read and write “first” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Go back to the beginning of the extract. Read again for one minute. Try to read faster this time. When you stop, underline the last word you read and write “second” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Go back to the beginning of the extract. Read again for one minute. Try to read even faster this time. When you stop, underline the last word you read and write “third” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Count the number of words you read each time. Record the three numbers on the Timed Repeated Reading Chart on page 169."
+      }
+     ],
+     "fa": "در یک دقیقه چند کلمه می‌توانی بخوانی؟ طبق مراحل تمرین کن."
+    },
+    {
+     "id": "u12-er-b09",
+     "type": "chart",
+     "title": "Timed Repeated Reading Chart",
+     "note": "Record your three one-minute word counts on the chart on page 169."
+    }
+   ]
+  }
+ ]
+}

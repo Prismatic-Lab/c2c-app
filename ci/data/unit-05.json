@@ -1,0 +1,1625 @@
+{
+ "schema": 1,
+ "id": "unit-05",
+ "number": 5,
+ "title": "Culture",
+ "pages": [
+  57,
+  70
+ ],
+ "sections": [
+  {
+   "id": "u05-intro",
+   "title": "Unit 5: Culture",
+   "kind": "intro",
+   "blocks": [
+    {
+     "id": "u05-intro-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Unit 5: Culture"
+    },
+    {
+     "id": "u05-intro-ex-discuss",
+     "type": "exercise",
+     "title": "Discuss the questions.",
+     "instruction": "Discuss the questions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "1. If someone from another country came to study in your country, what would you tell them about your culture?",
+       "model": "I would tell them that people in Iran are very friendly and like to invite guests. I would also tell them about Nowruz, our New Year."
+      },
+      {
+       "kind": "open",
+       "q": "2. Have you ever had a teacher who was from another country? If so, was he or she very different from your other teachers?",
+       "model": "No, I haven’t. All my teachers were from my country. But I would like to have a foreign English teacher."
+      }
+     ],
+     "fa": "درباره‌ی این سؤال‌ها گفت‌وگو کن."
+    },
+    {
+     "id": "u05-intro-b02",
+     "type": "reading",
+     "title": "About This Unit",
+     "words": 75,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "This unit is about learning about different cultures.",
+        "In Part 1, you will read about someone who was a student in a different country.",
+        "In Part 2, you will read about someone who was a teacher in a different country.",
+        "The unit is followed by Extensive Reading 5, which is an extract from a book called Pocahontas.",
+        "It is about Englishmen moving to North America in the 1600s and finding a very different culture there."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u05-p1",
+   "title": "Part 1: Learning in America",
+   "kind": "part1",
+   "blocks": [
+    {
+     "id": "u05-p1-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Part 1: Learning in America"
+    },
+    {
+     "id": "u05-p1-b02",
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading"
+    },
+    {
+     "id": "u05-p1-ex-before",
+     "type": "exercise",
+     "title": "Before Reading",
+     "instruction": "Discuss the questions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "1. In your school, how are the teachers usually dressed?",
+       "model": "In my school, the teachers usually dress formally. The men wear shirts and trousers, and the women wear long coats."
+      },
+      {
+       "kind": "open",
+       "q": "2. Do you often ask your teacher questions in class?",
+       "model": "Not very often. I ask questions only when I really don’t understand something."
+      }
+     ],
+     "fa": "درباره‌ی این سؤال‌ها گفت‌وگو کن."
+    },
+    {
+     "id": "u05-p1-b03",
+     "type": "skill",
+     "title": "Comprehension Strategy: Recognizing Reference Words",
+     "text": "We use reference words instead of repeating the names of people, places, ideas, or other things. Look out for common reference words like it, them, this, that, etc. Look at sentences nearby to find what they refer to. They can refer to one word or a group of words."
+    },
+    {
+     "id": "u05-p1-ex-a",
+     "type": "exercise",
+     "title": "A. Reference Words",
+     "instruction": "Read the text. Use the strategy to find what these words refer to.",
+     "ref": "u05-p1-reading",
+     "items": [
+      {
+       "kind": "fill",
+       "q": "1. himself (par. 1) refers to ___ .",
+       "answer": [
+        "the professor"
+       ],
+       "alts": [
+        [
+         "professor",
+         "the American professor",
+         "the Psychology I professor"
+        ]
+       ],
+       "explain": "“He introduced himself and the course.” He = the professor."
+      },
+      {
+       "kind": "fill",
+       "q": "2. this (par. 2) refers to ___ .",
+       "answer": [
+        "the professor’s casual behavior"
+       ],
+       "alts": [
+        [
+         "everything the professor did",
+         "the professor's casual behavior",
+         "how the professor dressed and acted",
+         "the professor dressed casually, brought coffee and sat on the desk"
+        ]
+       ],
+       "explain": "“All of this” = the professor coming in casually dressed, with coffee, and sitting on the desk."
+      },
+      {
+       "kind": "fill",
+       "q": "3. it (par. 3) refers to ___ .",
+       "answer": [
+        "the question"
+       ],
+       "alts": [
+        [
+         "a question",
+         "each question",
+         "the student's question"
+        ]
+       ],
+       "explain": "“Each time a question was asked, he would answer it.”"
+      },
+      {
+       "kind": "fill",
+       "q": "4. this (par. 4) refers to ___ .",
+       "answer": [
+        "what a Korean professor would say"
+       ],
+       "alts": [
+        [
+         "“I just answered the same question a few minutes ago…”",
+         "the Korean professor's angry comment",
+         "I just answered the same question a few minutes ago"
+        ]
+       ],
+       "explain": "“Anything like this” = the comment a Korean professor would make: “I just answered the same question… pay more attention.”"
+      },
+      {
+       "kind": "fill",
+       "q": "5. they (par. 5) refers to ___ .",
+       "answer": [
+        "students in Korea"
+       ],
+       "alts": [
+        [
+         "Korean students",
+         "the students in Korea",
+         "the students"
+        ]
+       ],
+       "explain": "“In Korea, students wouldn’t interrupt… They would not want to be rude.”"
+      },
+      {
+       "kind": "fill",
+       "q": "6. each other (par. 6) refers to ___ .",
+       "answer": [
+        "the students"
+       ],
+       "alts": [
+        [
+         "students",
+         "other students",
+         "classmates",
+         "the students in the class"
+        ]
+       ],
+       "explain": "“Students are encouraged to learn from each other” = from other students."
+      }
+     ],
+     "fa": "متن را بخوان و مشخص کن هر کلمه‌ی ارجاعی به چه چیزی اشاره دارد."
+    },
+    {
+     "id": "u05-p1-b04",
+     "type": "instruction",
+     "text": "B. Read the text again and answer the questions that follow.",
+     "fa": "متن را دوباره بخوان و به سؤال‌های بعدی جواب بده."
+    },
+    {
+     "id": "u05-p1-reading",
+     "type": "reading",
+     "title": "Learning in America",
+     "words": 375,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "I still remember my first class in an American university, Psychology I.",
+        "The professor came into the room very casually dressed, with a cup of coffee in his hand, saying “Hello, everyone”.",
+        "Then he sat on the desk at the front of the room and crossed his legs.",
+        "He introduced himself and the course."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "All of this was new to me.",
+        "In my university in Korea, the professors would be dressed formally, in a suit and tie.",
+        "They would never bring any drinks into class, and would never sit on a desk!"
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "As days went by, I found more differences.",
+        "For example, I noticed that the students would often interrupt the professor to ask questions.",
+        "The professor did not seem frustrated by this.",
+        "Each time a question was asked, he would answer it patiently."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "One day a student asked the professor exactly the same question another student had asked a few minutes earlier.",
+        "In my university, if that happened, the professor would say, “I just answered the same question a few minutes ago.",
+        "Weren’t you listening?",
+        "I hope you’ll pay more attention to what is going on in class.”",
+        "However, the professor did not say anything like this.",
+        "To my surprise, he just answered the question."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "At first I was confused.",
+        "I was impressed by the patience of the professors.",
+        "But at the same time, I was frustrated by all the interruptions.",
+        "I felt that a lot of time was wasted.",
+        "The students should listen to the lecture more carefully, I thought.",
+        "In Korea, students wouldn’t interrupt the professor in the middle of a lecture.",
+        "They would not want to be rude."
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "However, as I spent more time there, I began to learn that in the United States, education is more interactive.",
+        "There is more room for discussion.",
+        "Students are encouraged to learn from each other as well as from the teachers.",
+        "While I missed the respect shown to the teachers in my university in Korea, I enjoyed the freedom and the interactions between professors and students in the American university."
+       ]
+      },
+      {
+       "n": 7,
+       "sentences": [
+        "All in all, during my stay at an American university, I got more than a degree.",
+        "I learned about differences in cultures and different ways to look at things, which greatly influenced my life."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u05-p1-b05",
+     "type": "heading",
+     "level": 2,
+     "text": "Checking Comprehension"
+    },
+    {
+     "id": "u05-p1-ex-cc",
+     "type": "exercise",
+     "title": "Checking Comprehension",
+     "instruction": "Complete the sentences.",
+     "ref": "u05-p1-reading",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "1. The author of this article is from ___ .",
+       "options": [
+        "a. the United States.",
+        "b. Canada.",
+        "c. Korea."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "The author compares the class with “my university in Korea”."
+      },
+      {
+       "kind": "mcq",
+       "q": "2. The author expected the American professor to be ___ when students interrupted him.",
+       "options": [
+        "a. casual",
+        "b. frustrated",
+        "c. patient"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "“The professor did not seem frustrated by this” – the author expected him to be frustrated, as a Korean professor would be."
+      },
+      {
+       "kind": "mcq",
+       "q": "3. The author was surprised that the American professor responded to students’ questions by ___ .",
+       "options": [
+        "a. answering them patiently.",
+        "b. answering them after class.",
+        "c. not answering them."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "“To my surprise, he just answered the question.” / “he would answer it patiently.”"
+      },
+      {
+       "kind": "mcq",
+       "q": "4. The author says students in Korea wouldn’t interrupt the professor with questions because they ___ .",
+       "options": [
+        "a. think it is rude.",
+        "b. listen more carefully than American students.",
+        "c. don’t want to waste class time."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "“They would not want to be rude.”"
+      },
+      {
+       "kind": "mcq",
+       "q": "5. The author feels that in the United States ___ .",
+       "options": [
+        "a. students don’t learn as much as they do in Korea.",
+        "b. students show more respect to their teachers than in Korea.",
+        "c. there is more discussion in class."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "“Education is more interactive. There is more room for discussion.”"
+      },
+      {
+       "kind": "mcq",
+       "q": "6. The author now feels ___ .",
+       "options": [
+        "a. the classes in the Korean university were better than in the United States.",
+        "b. the classes in the American university were better than in Korea.",
+        "c. there were good things about the classes in both universities."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "The author missed the respect in Korea but enjoyed the freedom in America."
+      }
+     ],
+     "fa": "جمله‌ها را با انتخاب گزینه‌ی درست کامل کن."
+    },
+    {
+     "id": "u05-p1-b06",
+     "type": "heading",
+     "level": 2,
+     "text": "Looking at Vocabulary in Context"
+    },
+    {
+     "id": "u05-p1-ex-voc-a",
+     "type": "exercise",
+     "title": "A. True or False?",
+     "instruction": "Find the words in bold in the text. Mark the statements true (T) or false (F).",
+     "ref": "u05-p1-reading",
+     "items": [
+      {
+       "kind": "tf",
+       "q": "1. If someone is casually (par. 1) dressed, they are probably wearing a suit and tie.",
+       "answer": false,
+       "explain": "Casual clothes are informal (e.g. jeans); a suit and tie is formal."
+      },
+      {
+       "kind": "tf",
+       "q": "2. If you interrupt (par. 3) someone, you stop them from what they are doing.",
+       "answer": true,
+       "explain": "To interrupt = to stop someone while they are speaking or doing something."
+      },
+      {
+       "kind": "tf",
+       "q": "3. A frustrated (par. 3) person is usually calm and patient.",
+       "answer": false,
+       "explain": "A frustrated person feels annoyed and impatient."
+      },
+      {
+       "kind": "tf",
+       "q": "4. If someone admires and respects you, they are probably impressed (par. 5) with you.",
+       "answer": true,
+       "explain": "Impressed = feeling admiration for someone."
+      },
+      {
+       "kind": "tf",
+       "q": "5. Interactive (par. 6) activities involve two-way communication.",
+       "answer": true,
+       "explain": "Interactive = people act and talk with each other."
+      },
+      {
+       "kind": "tf",
+       "q": "6. If something influenced (par. 7) you, it had no effect on you.",
+       "answer": false,
+       "explain": "Influenced = had an effect on you."
+      }
+     ],
+     "fa": "کلمه‌های پررنگ را در متن پیدا کن و درست/غلط بودن جمله‌ها را مشخص کن."
+    },
+    {
+     "id": "u05-p1-ex-voc-b",
+     "type": "exercise",
+     "title": "B. Fill in the Blanks",
+     "instruction": "Fill in the blanks with the words from A. Be sure to use the correct forms.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "fill",
+       "q": "1. I was really ___ with your performance. I didn’t realize you were so talented.",
+       "answer": [
+        "impressed"
+       ],
+       "bank": [
+        "casually",
+        "interrupt",
+        "frustrated",
+        "impressed",
+        "interactive",
+        "influenced"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "2. You can dress ___ here. It is fine to wear jeans and T-shirts.",
+       "answer": [
+        "casually"
+       ],
+       "bank": [
+        "casually",
+        "interrupt",
+        "frustrated",
+        "impressed",
+        "interactive",
+        "influenced"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "3. Picasso has really ___ my style of painting.",
+       "answer": [
+        "influenced"
+       ],
+       "bank": [
+        "casually",
+        "interrupt",
+        "frustrated",
+        "impressed",
+        "interactive",
+        "influenced"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "4. I could not finish watching the movie because my little brother ___ me.",
+       "answer": [
+        "interrupted"
+       ],
+       "alts": [
+        [
+         "kept interrupting"
+        ]
+       ],
+       "bank": [
+        "casually",
+        "interrupt",
+        "frustrated",
+        "impressed",
+        "interactive",
+        "influenced"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "5. I feel ___ when I have to wait in long lines at stores.",
+       "answer": [
+        "frustrated"
+       ],
+       "bank": [
+        "casually",
+        "interrupt",
+        "frustrated",
+        "impressed",
+        "interactive",
+        "influenced"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "6. The children enjoyed participating in the ___ games at the science museum.",
+       "answer": [
+        "interactive"
+       ],
+       "bank": [
+        "casually",
+        "interrupt",
+        "frustrated",
+        "impressed",
+        "interactive",
+        "influenced"
+       ]
+      }
+     ],
+     "fa": "جاهای خالی را با کلمه‌های تمرین A (با شکل درست) پر کن."
+    },
+    {
+     "id": "u05-p1-b07",
+     "type": "heading",
+     "level": 2,
+     "text": "What’s Your Opinion?"
+    },
+    {
+     "id": "u05-p1-ex-op-a",
+     "type": "exercise",
+     "title": "A. What’s Your Opinion?",
+     "instruction": "Answer the questions for yourself. Then ask a partner the same questions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "1. Do you think professors should dress formally?",
+       "model": "Not always. I think nice, clean clothes are enough. A suit and tie is not necessary."
+      },
+      {
+       "kind": "open",
+       "q": "2. Do you learn better in a quiet class?",
+       "model": "Yes, I do. When the class is quiet, I can focus on the lesson."
+      },
+      {
+       "kind": "open",
+       "q": "3. Do you think your culture is more polite than others?",
+       "model": "In some ways, yes. People in my country are very polite to guests and older people, but every culture is polite in its own way."
+      },
+      {
+       "kind": "open",
+       "q": "4. Do you think it’s OK to interrupt your teacher?",
+       "model": "I think it’s OK if you have an important question, but you should raise your hand first."
+      },
+      {
+       "kind": "open",
+       "q": "5. Do you learn from your classmates and your teachers?",
+       "model": "Yes. I learn the lesson from my teachers, and my classmates help me when we study together."
+      }
+     ],
+     "fa": "اول خودت جواب بده، بعد از هم‌گروهی‌ات بپرس."
+    },
+    {
+     "id": "u05-p1-ex-op-b",
+     "type": "exercise",
+     "title": "B. Discuss",
+     "instruction": "Ask a partner the same questions. Discuss your answers. Give reasons for your answers.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "Ask a partner the same questions and discuss your answers. Give reasons."
+      }
+     ],
+     "fa": "با هم‌گروهی‌ات گفت‌وگو کن و دلیل بیاور."
+    }
+   ]
+  },
+  {
+   "id": "u05-p2",
+   "title": "Part 2: A Team Player",
+   "kind": "part2",
+   "blocks": [
+    {
+     "id": "u05-p2-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Part 2: A Team Player"
+    },
+    {
+     "id": "u05-p2-b02",
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading"
+    },
+    {
+     "id": "u05-p2-ex-before",
+     "type": "exercise",
+     "title": "Before Reading",
+     "instruction": "Discuss the questions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "1. Do you prefer to make decisions on your own or as part of a team?",
+       "model": "I prefer to make decisions on my own, but for big decisions I like to talk to my family first."
+      },
+      {
+       "kind": "open",
+       "q": "2. Do you think your classes are the same as classes in other countries?",
+       "model": "No, I don’t. I think in other countries students talk more in class and do more group work."
+      }
+     ],
+     "fa": "درباره‌ی این سؤال‌ها گفت‌وگو کن."
+    },
+    {
+     "id": "u05-p2-b03",
+     "type": "skill",
+     "title": "Fluency Strategy: Skimming for the Main Idea",
+     "text": "Skimming is reading fast to understand the writer’s main idea, or message. Read the title, the first paragraph, and the first sentences in the other paragraphs. Then read the last paragraph. Read quickly; details are not important."
+    },
+    {
+     "id": "u05-p2-ex-a",
+     "type": "exercise",
+     "title": "A. Main Idea",
+     "instruction": "Use the strategy to skim the text. Circle the main idea.",
+     "ref": "u05-p2-reading",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "What is the main idea of the text?",
+       "options": [
+        "1. I taught English for a year in Japan.",
+        "2. Being a team player is very important in Japanese culture.",
+        "3. There are lots of differences between Australia and Japan."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Most of the text explains what being a team player means in Japan; the year in Japan is only the background."
+      }
+     ],
+     "fa": "متن را سریع بخوان (اسکیم کن) و ایده‌ی اصلی را انتخاب کن."
+    },
+    {
+     "id": "u05-p2-b04",
+     "type": "instruction",
+     "text": "B. Read the whole text quickly. Record your reading time in the chart below and on page 169.",
+     "fa": "متن را سریع بخوان و زمان خواندنت را ثبت کن."
+    },
+    {
+     "id": "u05-p2-b05",
+     "type": "chart",
+     "title": "Reading Rate Chart",
+     "note": "Record your start time, finish time and reading time for this text (book chart on page 169)."
+    },
+    {
+     "id": "u05-p2-reading",
+     "type": "reading",
+     "title": "A Team Player",
+     "words": 404,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "I am an Australian teacher at a high school in Sydney.",
+        "I teach English as a second language.",
+        "A couple of years ago, I went to Japan to teach English at a high school for one year.",
+        "I quickly realized that schools in the two countries are very different."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "In my first class, I put the students in groups, and asked them to discuss the question on the blackboard, “Who has more advantages in society: men or women?”",
+        "In my class in Australia, this topic would get everyone talking.",
+        "Even though the students would make lots of mistakes with English, each one wanted to say what they thought.",
+        "For me, this meant a successful lesson—everyone was speaking in English.",
+        "So, when I tried the same lesson with my Japanese students, I was confident that the same thing would happen."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "I was wrong.",
+        "Instead of a noisy debate with different viewpoints, there was almost silence.",
+        "The students whispered briefly and quietly within their groups.",
+        "Then a spokesperson gave one answer for the group.",
+        "Instead of each student expressing his or her individual opinion, they had reached agreement as a group."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "I was surprised at the time, but I now realize that the students were acting as a team.",
+        "In my year in Japan, I came to understand what being a team player means.",
+        "A team player thinks of others before she thinks of herself.",
+        "A good team player puts herself last, and puts her teammates first.",
+        "It is the group—the family, classmates, colleagues—before the individual.",
+        "Decisions are best made by the group, not the individual."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "Learning how to be a good team player in Japan begins at an early age.",
+        "In a class, children are often organized into groups and taught how to study or play together.",
+        "This emphasis on being a good team player continues in the work place and in all aspects of society."
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "This team playing idea is very different from Australian culture.",
+        "In Australia, it is the individual who is important, not the group.",
+        "I was taught from a very early age to make my own decisions, to become my own person.",
+        "At first, I did not really understand the Japanese way of thinking about team playing.",
+        "I felt that Australian culture was better.",
+        "But, after a year in Japan, I learned that cultures are different, and that it is not a question of which one is better."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u05-p2-b06",
+     "type": "heading",
+     "level": 2,
+     "text": "Checking Fluency and Comprehension"
+    },
+    {
+     "id": "u05-p2-ex-cf-a",
+     "type": "exercise",
+     "title": "A. Answer the Questions",
+     "instruction": "Answer the questions. Do not look back at the text.",
+     "ref": "u05-p2-reading",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "1. The author teaches English in ___ .",
+       "options": [
+        "a. Japan.",
+        "b. America.",
+        "c. Australia."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "“I am an Australian teacher at a high school in Sydney.” She taught in Japan for only one year."
+      },
+      {
+       "kind": "mcq",
+       "q": "2. A good team player thinks of the ___ first.",
+       "options": [
+        "a. individual",
+        "b. group",
+        "c. teacher"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "“It is the group… before the individual.”"
+      },
+      {
+       "kind": "mcq",
+       "q": "3. Japanese people start learning to be a team player ___ .",
+       "options": [
+        "a. in college",
+        "b. when they are very young",
+        "c. when they get a job"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "“Learning how to be a good team player in Japan begins at an early age.”"
+      },
+      {
+       "kind": "mcq",
+       "q": "4. In the author’s classes in Australia, students usually offer many different ___ .",
+       "options": [
+        "a. advantages.",
+        "b. topics.",
+        "c. opinions."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "“Each one wanted to say what they thought.”"
+      },
+      {
+       "kind": "mcq",
+       "q": "5. The author’s lesson in team playing taught her about ___ .",
+       "options": [
+        "a. cultural differences.",
+        "b. why Australia is better.",
+        "c. why Japan is better."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "“Cultures are different, and it is not a question of which one is better.”"
+      }
+     ],
+     "fa": "بدون نگاه کردن به متن جواب بده."
+    },
+    {
+     "id": "u05-p2-ex-cf-b",
+     "type": "exercise",
+     "title": "B. Check Your Score",
+     "instruction": "Check your answers with a partner. Record your score on page 169.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "Check your answers with a partner and record your score."
+      }
+     ],
+     "fa": "جواب‌ها را با هم‌گروهی چک کن و امتیازت را ثبت کن."
+    },
+    {
+     "id": "u05-p2-b07",
+     "type": "heading",
+     "level": 2,
+     "text": "Expanding Vocabulary"
+    },
+    {
+     "id": "u05-p2-b08",
+     "type": "instruction",
+     "text": "Compound nouns are words made from two words.",
+     "fa": "اسم‌های مرکب از دو کلمه ساخته می‌شوند."
+    },
+    {
+     "id": "u05-p2-ex-ev-a1",
+     "type": "exercise",
+     "title": "A. Complete the Compound Nouns",
+     "instruction": "The words in bold are each part of a compound noun. Find the complete compound nouns in the text and fill in the blanks.",
+     "ref": "u05-p2-reading",
+     "items": [
+      {
+       "kind": "fill",
+       "q": "1. ___ school (par. 1)",
+       "answer": [
+        "high"
+       ],
+       "explain": "high school"
+      },
+      {
+       "kind": "fill",
+       "q": "2. ___board (par. 2)",
+       "answer": [
+        "black"
+       ],
+       "explain": "blackboard"
+      },
+      {
+       "kind": "fill",
+       "q": "3. view___ (par. 3)",
+       "answer": [
+        "points"
+       ],
+       "explain": "viewpoints"
+      },
+      {
+       "kind": "fill",
+       "q": "4. team ___ (par. 4)",
+       "answer": [
+        "player"
+       ],
+       "explain": "team player"
+      },
+      {
+       "kind": "fill",
+       "q": "5. ___mates (par. 4)",
+       "answer": [
+        "team"
+       ],
+       "explain": "teammates"
+      },
+      {
+       "kind": "fill",
+       "q": "6. class___ (par. 4)",
+       "answer": [
+        "mates"
+       ],
+       "explain": "classmates"
+      }
+     ],
+     "fa": "اسم‌های مرکب را در متن پیدا کن و کاملشان کن."
+    },
+    {
+     "id": "u05-p2-ex-ev-a2",
+     "type": "exercise",
+     "title": "A. Match the Definitions",
+     "instruction": "Match the compound nouns with the definitions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "match",
+       "left": [
+        "1. high school",
+        "2. blackboard",
+        "3. viewpoints",
+        "4. team player",
+        "5. teammates",
+        "6. classmates"
+       ],
+       "right": [
+        "a. something a teacher writes on",
+        "b. the school you go to before college",
+        "c. people in the same class as you",
+        "d. someone who works well in a team",
+        "e. opinions",
+        "f. people on the same team as you"
+       ],
+       "answer": [
+        1,
+        0,
+        4,
+        3,
+        5,
+        2
+       ]
+      }
+     ],
+     "fa": "اسم‌های مرکب را به تعریفشان وصل کن."
+    },
+    {
+     "id": "u05-p2-ex-ev-b",
+     "type": "exercise",
+     "title": "B. Fill in the Blanks",
+     "instruction": "Fill in the blanks with the words from A.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "fill",
+       "q": "1. When David Beckham scored the winning goal, all his ___ ran over to congratulate him.",
+       "answer": [
+        "teammates"
+       ],
+       "bank": [
+        "high school",
+        "blackboard",
+        "viewpoints",
+        "team player",
+        "teammates",
+        "classmates"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "2. I know I need glasses because I can’t read the ___ .",
+       "answer": [
+        "blackboard"
+       ],
+       "bank": [
+        "high school",
+        "blackboard",
+        "viewpoints",
+        "team player",
+        "teammates",
+        "classmates"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "3. Students need to pass a test before they can graduate from ___ .",
+       "answer": [
+        "high school"
+       ],
+       "bank": [
+        "high school",
+        "blackboard",
+        "viewpoints",
+        "team player",
+        "teammates",
+        "classmates"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "4. At work, I prefer to do things on my own, so I’m not really a good ___ .",
+       "answer": [
+        "team player"
+       ],
+       "bank": [
+        "high school",
+        "blackboard",
+        "viewpoints",
+        "team player",
+        "teammates",
+        "classmates"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "5. All of my ___ are 16 or 17, so I am the youngest in the class.",
+       "answer": [
+        "classmates"
+       ],
+       "bank": [
+        "high school",
+        "blackboard",
+        "viewpoints",
+        "team player",
+        "teammates",
+        "classmates"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "6. I’ve told you all what I think, but I’m happy to hear some different ___ .",
+       "answer": [
+        "viewpoints"
+       ],
+       "bank": [
+        "high school",
+        "blackboard",
+        "viewpoints",
+        "team player",
+        "teammates",
+        "classmates"
+       ]
+      }
+     ],
+     "fa": "جاهای خالی را با کلمه‌های تمرین A پر کن."
+    },
+    {
+     "id": "u05-p2-b09",
+     "type": "heading",
+     "level": 2,
+     "text": "What’s Your Opinion?"
+    },
+    {
+     "id": "u05-p2-ex-op-a",
+     "type": "exercise",
+     "title": "A. Agree or Disagree?",
+     "instruction": "Do you agree or disagree with these statements? Check (✓) your answers.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "1. I think I can learn a lot from other cultures.",
+       "model": "I agree. Other cultures can teach me new ideas and new ways to live."
+      },
+      {
+       "kind": "open",
+       "q": "2. I think the individual is more important than the group.",
+       "model": "I disagree. I think the group is more important, but individuals need some freedom too."
+      },
+      {
+       "kind": "open",
+       "q": "3. I think my culture is better than other cultures.",
+       "model": "I disagree. My culture has good and bad things, like every culture."
+      },
+      {
+       "kind": "open",
+       "q": "4. I am a team player.",
+       "model": "I agree. I like working with others and I listen to their ideas."
+      },
+      {
+       "kind": "open",
+       "q": "5. I am sometimes surprised by the way people from other cultures act.",
+       "model": "I agree. For example, I was surprised that in some countries people don’t take off their shoes at home."
+      }
+     ],
+     "fa": "با این جمله‌ها موافقی یا مخالف؟"
+    },
+    {
+     "id": "u05-p2-ex-op-b",
+     "type": "exercise",
+     "title": "B. Discuss",
+     "instruction": "Discuss your answers with a partner. Give reasons for your answers.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "Discuss your answers with a partner. Give reasons."
+      }
+     ],
+     "fa": "با هم‌گروهی‌ات گفت‌وگو کن و دلیل بیاور."
+    },
+    {
+     "id": "u05-p2-b10",
+     "type": "heading",
+     "level": 2,
+     "text": "Increasing Fluency"
+    },
+    {
+     "id": "u05-p2-ex-fluency",
+     "type": "exercise",
+     "title": "Increasing Fluency",
+     "instruction": "Scan the line to find the word on the left. Words may appear more than once. Can you finish in 15 seconds?",
+     "ref": null,
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "team",
+       "options": [
+        "a. tea",
+        "b. team",
+        "c. beam",
+        "d. seem",
+        "e. teams"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "“team” appears in: b."
+      },
+      {
+       "kind": "mcq",
+       "q": "player",
+       "options": [
+        "a. player",
+        "b. players",
+        "c. player",
+        "d. play",
+        "e. prayer"
+       ],
+       "answer": [
+        0,
+        2
+       ],
+       "explain": "“player” appears in: a, c."
+      },
+      {
+       "kind": "mcq",
+       "q": "high",
+       "options": [
+        "a. high",
+        "b. sigh",
+        "c. right",
+        "d. thigh",
+        "e. high"
+       ],
+       "answer": [
+        0,
+        4
+       ],
+       "explain": "“high” appears in: a, e."
+      },
+      {
+       "kind": "mcq",
+       "q": "better",
+       "options": [
+        "a. setter",
+        "b. letter",
+        "c. better",
+        "d. netter",
+        "e. better"
+       ],
+       "answer": [
+        2,
+        4
+       ],
+       "explain": "“better” appears in: c, e."
+      },
+      {
+       "kind": "mcq",
+       "q": "same",
+       "options": [
+        "a. sane",
+        "b. fame",
+        "c. name",
+        "d. same",
+        "e. came"
+       ],
+       "answer": [
+        3
+       ],
+       "explain": "“same” appears in: d."
+      },
+      {
+       "kind": "mcq",
+       "q": "early",
+       "options": [
+        "a. yearly",
+        "b. easy",
+        "c. really",
+        "d. early",
+        "e. nearly"
+       ],
+       "answer": [
+        3
+       ],
+       "explain": "“early” appears in: d."
+      },
+      {
+       "kind": "mcq",
+       "q": "meant",
+       "options": [
+        "a. meant",
+        "b. neat",
+        "c. meat",
+        "d. mean",
+        "e. meant"
+       ],
+       "answer": [
+        0,
+        4
+       ],
+       "explain": "“meant” appears in: a, e."
+      },
+      {
+       "kind": "mcq",
+       "q": "begins",
+       "options": [
+        "a. benign",
+        "b. begin",
+        "c. begins",
+        "d. design",
+        "e. begun"
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "“begins” appears in: c."
+      }
+     ],
+     "fa": "در هر ردیف، کلمه‌ی سمت چپ را پیدا کن (ممکن است چند بار تکرار شده باشد). در ۱۵ ثانیه تمامش کن."
+    }
+   ]
+  },
+  {
+   "id": "u05-er",
+   "title": "Extensive Reading 5: Pocahontas",
+   "kind": "extensive",
+   "blocks": [
+    {
+     "id": "u05-er-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Extensive Reading 5: Pocahontas"
+    },
+    {
+     "id": "u05-er-b02",
+     "type": "reading",
+     "title": "Introduction",
+     "words": 80,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "This extract from an Oxford Bookworms reader gives you the opportunity to read more in English.",
+        "The more you read, the faster and more fluent you will become.",
+        "Pocahontas is set in North America in 1607.",
+        "The story is about Englishmen coming to Virginia, America, to start a new life.",
+        "The native Americans, the Algonquin Indians, are not happy about the Englishmen coming to their country.",
+        "The extract you will read starts with the Englishmen settling in their new home."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u05-er-b03",
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading"
+    },
+    {
+     "id": "u05-er-ex-before",
+     "type": "exercise",
+     "title": "A. Predict",
+     "instruction": "What do you think will happen in the extract? Check (✓) your answers. Then read to see what happens.",
+     "ref": "u05-er-reading",
+     "items": [
+      {
+       "kind": "tf",
+       "q": "1. The Indians try to make friends with the Englishmen.",
+       "answer": false,
+       "explain": "Some Indians were friendly, but many attacked Jamestown and nearly killed Wingfield."
+      },
+      {
+       "kind": "tf",
+       "q": "2. Many of the Englishmen die.",
+       "answer": true,
+       "explain": "Forty-six men died that summer, and only fifty were alive in winter."
+      },
+      {
+       "kind": "tf",
+       "q": "3. All of the Englishmen return to England.",
+       "answer": false,
+       "explain": "Only Newport went back; Smith stopped the others from leaving."
+      },
+      {
+       "kind": "tf",
+       "q": "4. The Englishmen build houses with the Indians.",
+       "answer": false,
+       "explain": "The Englishmen built houses and walls themselves, partly to protect the town from the Indians."
+      }
+     ],
+     "fa": "حدس بزن در داستان چه اتفاقی می‌افتد؛ بعد از خواندن جواب‌ها را چک کن."
+    },
+    {
+     "id": "u05-er-b04",
+     "type": "instruction",
+     "text": "B. Now read the extract to see what happens.",
+     "fa": "حالا داستان را بخوان تا ببینی چه می‌شود."
+    },
+    {
+     "id": "u05-er-reading",
+     "type": "reading",
+     "title": "Pocahontas",
+     "words": 692,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "The Englishmen began to build a little town.",
+        "They called it Jamestown because the King of England was called James.",
+        "They called the river James River, too."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "The leaders of the Englishmen were Christopher Newport, Edward Wingfield, and John Smith.",
+        "They wanted to learn more about Virginia, so Smith and Newport took twenty men and went up the river in a small boat."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "The other men stayed in Jamestown with Wingfield.",
+        "They began to build houses, and to make gardens and fields outside the town."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "“The fields are more important than the houses,” said Wingfield.",
+        "“And we must work quickly because it’s nearly summer now.",
+        "We must have corn and vegetables for the winter.”"
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "But it was not easy.",
+        "The weather was hot, and the men were tired after four months at sea.",
+        "Some men worked hard, but many sat in the sun, and did nothing.",
+        "The Indians watched and waited."
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "Smith and Newport went a hundred kilometers up the river.",
+        "They visited Indian villages and talked to a lot of Indians.",
+        "Some of the Indians were friendly, and some were not.",
+        "When Smith and Newport came back to Jamestown, Wingfield was very pleased to see them."
+       ]
+      },
+      {
+       "n": 7,
+       "sentences": [
+        "“I was afraid for you,” he said.",
+        "“But you’re not dead!”"
+       ]
+      },
+      {
+       "n": 8,
+       "sentences": [
+        "“No, of course not,” said Smith.",
+        "“What’s the matter?”"
+       ]
+      },
+      {
+       "n": 9,
+       "sentences": [
+        "“It’s the Indians,” Wingfield said.",
+        "“They’re trying to kill us.",
+        "Yesterday, they nearly killed me!”"
+       ]
+      },
+      {
+       "n": 10,
+       "sentences": [
+        "“Well, what did you do?” Smith asked.",
+        "“Our men have guns, and the Indians are very afraid of guns.”"
+       ]
+      },
+      {
+       "n": 11,
+       "sentences": [
+        "“But there were hundreds of Indians,” said Wingfield, “and...we weren’t ready.",
+        "Our guns were on the ships.”"
+       ]
+      },
+      {
+       "n": 12,
+       "sentences": [
+        "“Why?” asked Smith angrily.",
+        "“The men must always be ready; they must carry their guns with them.",
+        "The Indians tried to kill you because they weren’t afraid of you.”"
+       ]
+      },
+      {
+       "n": 13,
+       "sentences": [
+        "“Yes, but—we must be nice to them,” said Wingfield."
+       ]
+      },
+      {
+       "n": 14,
+       "sentences": [
+        "“We can be friendly, but we must be careful first,” said Smith.",
+        "“We must build good walls around the town, and put the big guns from the ships on them.",
+        "Then the Indians can’t kill us.”"
+       ]
+      },
+      {
+       "n": 15,
+       "sentences": [
+        "For a month everyone worked hard.",
+        "They built walls around the town and moved the big guns from the ships.",
+        "But the men were afraid to work in the fields because of the Indians.",
+        "And the sun got hotter and hotter."
+       ]
+      },
+      {
+       "n": 16,
+       "sentences": [
+        "In June Newport went back to England with two of the ships.",
+        "A hundred and five men stayed in Jamestown.",
+        "They had very little food.",
+        "The corn from England was now bad, and the new corn in the fields was not ready.",
+        "The river water was bad too, and soon many of the men were sick with a fever.",
+        "Forty-six men died that summer."
+       ]
+      },
+      {
+       "n": 17,
+       "sentences": [
+        "Some of the men tried to leave Jamestown and go home in the ship, but Smith stopped them.",
+        "“We’re here to work and to build a new town,” he said.",
+        "“But first, we must find food.",
+        "There are birds in the sky, fish in the river, animals in the forest—we must kill them and eat them.",
+        "And we must get corn from the Indians, too.",
+        "I can do that.”"
+       ]
+      },
+      {
+       "n": 18,
+       "sentences": [
+        "Smith wasn’t afraid of the Indians, but he was always very careful.",
+        "He carried his gun all the time.",
+        "Most of the Indians were afraid of Smith, but they liked him too.",
+        "He was friendly, and he loved their beautiful country.",
+        "And he learned their language because he wanted to talk to them and understand them.",
+        "Often, he gave the Indians little things from England, and they gave him food."
+       ]
+      },
+      {
+       "n": 19,
+       "sentences": [
+        "But when winter came, there were only fifty men alive in Jamestown.",
+        "They had some food, but they needed more.",
+        "The Virginian winter is long and cold, and fifty men need a lot of food."
+       ]
+      },
+      {
+       "n": 20,
+       "sentences": [
+        "In December Smith went up the river in a boat with nine men.",
+        "Two of the friendly Indians went with them.",
+        "It was very cold, and the Englishmen were hungry.",
+        "But Smith was happy and excited."
+       ]
+      },
+      {
+       "n": 21,
+       "sentences": [
+        "“I’m going to find food for Christmas,” he said to the men in Jamestown.",
+        "“Wait for me here, and work hard!",
+        "This is a beautiful country, and we’re going to stay here!”"
+       ]
+      }
+     ],
+     "source": "Extract from Pocahontas, retold by Tim Vicary for the Oxford Bookworms Library, Oxford University Press."
+    },
+    {
+     "id": "u05-er-b05",
+     "type": "heading",
+     "level": 2,
+     "text": "After Reading"
+    },
+    {
+     "id": "u05-er-ex-after",
+     "type": "exercise",
+     "title": "After Reading",
+     "instruction": "Answer the questions.",
+     "ref": "u05-er-reading",
+     "items": [
+      {
+       "kind": "open",
+       "q": "1. Why did the Englishmen call their town Jamestown?",
+       "model": "Because the King of England was called James.",
+       "keywords": [
+        "king",
+        "James"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "2. What did Smith say the men must always carry with them?",
+       "model": "He said they must always carry their guns with them.",
+       "keywords": [
+        "guns"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "3. Why did the Indians like Smith?",
+       "model": "Because he was friendly, he loved their beautiful country, and he learned their language. He also gave them little things from England.",
+       "keywords": [
+        "friendly",
+        "country",
+        "language"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "4. What did the Englishmen need in the winter?",
+       "model": "They needed more food, because the winter was long and cold.",
+       "keywords": [
+        "food"
+       ]
+      }
+     ],
+     "fa": "به سؤال‌ها جواب بده."
+    },
+    {
+     "id": "u05-er-b06",
+     "type": "heading",
+     "level": 2,
+     "text": "Thinking About the Story"
+    },
+    {
+     "id": "u05-er-ex-thinking",
+     "type": "exercise",
+     "title": "Thinking About the Story",
+     "instruction": "Answer the questions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "1. Did you enjoy reading the extract? Do you want to read more about John Smith and the Indians in North America?",
+       "model": "Yes, I enjoyed it. I want to know if Smith finds food and what happens with Pocahontas."
+      },
+      {
+       "kind": "open",
+       "q": "2. Do you think Smith and his men will stay in Jamestown?",
+       "model": "Yes, I think they will stay, because Smith is strong and he loves the country."
+      },
+      {
+       "kind": "open",
+       "q": "3. Do you think the Englishmen and the Indians will live peacefully together?",
+       "model": "I don’t think so. The Indians don’t want the Englishmen in their country, so there may be more fighting."
+      }
+     ],
+     "fa": "به سؤال‌ها جواب بده (جواب شخصی)."
+    },
+    {
+     "id": "u05-er-b07",
+     "type": "heading",
+     "level": 2,
+     "text": "Timed Repeated Reading"
+    },
+    {
+     "id": "u05-er-b08",
+     "type": "instruction",
+     "text": "How many words can you read in one minute? Follow the instructions to practice increasing your reading speed.",
+     "fa": "در یک دقیقه چند کلمه می‌توانی بخوانی؟ طبق دستور تمرین کن تا سرعتت بیشتر شود."
+    },
+    {
+     "id": "u05-er-ex-timed",
+     "type": "exercise",
+     "title": "Timed Repeated Reading",
+     "instruction": "Follow the steps.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "1. Time yourself. Read the extract for one minute. When you stop, underline the last word you read and write “first” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "2. Go back to the beginning of the extract. Read again for one minute. Try to read faster this time. When you stop, underline the last word you read and write “second” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "3. Go back to the beginning of the extract. Read again for one minute. Try to read even faster this time. When you stop, underline the last word you read and write “third” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "4. Count the number of words you read each time. Record the three numbers on the Timed Repeated Reading Chart on page 169."
+      }
+     ],
+     "fa": "سه بار، هر بار یک دقیقه بخوان و تعداد کلمه‌ها را ثبت کن."
+    },
+    {
+     "id": "u05-er-b09",
+     "type": "chart",
+     "title": "Timed Repeated Reading Chart",
+     "note": "Record your three word counts (first, second, third) for this extract."
+    }
+   ]
+  }
+ ]
+}

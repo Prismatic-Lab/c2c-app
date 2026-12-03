@@ -1,0 +1,1590 @@
+{
+ "schema": 1,
+ "id": "unit-11",
+ "number": 11,
+ "title": "Challenges",
+ "pages": [
+  141,
+  154
+ ],
+ "sections": [
+  {
+   "id": "u11-intro",
+   "title": "Unit 11: Challenges",
+   "kind": "intro",
+   "blocks": [
+    {
+     "id": "u11-intro-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Unit 11: Challenges"
+    },
+    {
+     "type": "exercise",
+     "id": "u11-intro-ex-a",
+     "title": "Getting Started",
+     "instruction": "Discuss the questions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "What is the most challenging job you can think of?",
+       "model": "I think being a firefighter is the most challenging job. It is dangerous, and they have to work very hard to save people."
+      },
+      {
+       "kind": "open",
+       "q": "What challenges have you faced in your life?",
+       "model": "Passing the university entrance exam was a big challenge for me. I had to study for many hours every day."
+      }
+     ],
+     "fa": "درباره‌ی سوال‌ها بحث کن."
+    },
+    {
+     "id": "u11-intro-b02",
+     "type": "skill",
+     "title": "About This Unit",
+     "text": "This unit is about people who have faced challenges—they have managed to do difficult things. In Part 1, you will read about a university student’s experience in a summer job. In Part 2, you will read about a successful athlete. The unit is followed by Extensive Reading 11, which is an extract from a book called The Little Princess. It is about a little girl who has to face the challenge of a new life in a foreign country."
+    }
+   ]
+  },
+  {
+   "id": "u11-p1",
+   "title": "Part 1: A Lesson Learned",
+   "kind": "part1",
+   "blocks": [
+    {
+     "id": "u11-p1-b01",
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading"
+    },
+    {
+     "type": "exercise",
+     "id": "u11-p1-ex-pre",
+     "title": "Before Reading",
+     "instruction": "Discuss the questions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Have you ever had a summer job?",
+       "model": "Yes, I have. Last summer I worked in my uncle’s shop for two months."
+      },
+      {
+       "kind": "open",
+       "q": "What did you learn from it?",
+       "model": "I learned to be patient with customers. I also learned that earning money is not easy."
+      }
+     ],
+     "fa": "درباره‌ی سوال‌ها بحث کن."
+    },
+    {
+     "id": "u11-p1-b02",
+     "type": "skill",
+     "title": "Comprehension Strategy: Recognizing Points of View",
+     "text": "A point of view is an opinion. In some texts, the writer expresses his or her own opinion. In others, the writer summarizes other people’s points of view instead. Look for words like according to, says, believes, and thinks."
+    },
+    {
+     "type": "exercise",
+     "id": "u11-p1-ex-a",
+     "title": "A. Points of View",
+     "instruction": "Read the text. Match the people with the points of view.",
+     "ref": "u11-p1-b04",
+     "items": [
+      {
+       "kind": "match",
+       "left": [
+        "Rob Walker",
+        "Rob’s parents"
+       ],
+       "right": [
+        "Rob helped the residents.",
+        "The residents helped Rob learn a lesson."
+       ],
+       "answer": [
+        1,
+        0
+       ],
+       "explain": "Rob says the residents helped him learn a valuable lesson (par. 7); his parents felt he was helping people who needed help (par. 7)."
+      }
+     ],
+     "fa": "متن را بخوان و هر شخص را به نظرش وصل کن."
+    },
+    {
+     "id": "u11-p1-b03",
+     "type": "instruction",
+     "text": "B. Read the whole text and answer the questions that follow.",
+     "fa": "کل متن را بخوان و به سوال‌های بعدی جواب بده."
+    },
+    {
+     "id": "u11-p1-b04",
+     "type": "reading",
+     "title": "A Lesson Learned",
+     "words": 412,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "I was at home for summer vacation after my second year of college.",
+        "I hadn’t worked during the school year, so I needed money.",
+        "I was also bored at home.",
+        "I missed my friends, and I kept getting into arguments with my parents.",
+        "I decided to get a job.",
+        "I applied for the job of care assistant, working at a residence for disabled people.",
+        "The salary was good, and the job didn’t sound too difficult."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "I got the job and met the director.",
+        "She introduced me to the people I was going to work with.",
+        "They welcomed me warmly.",
+        "A young woman, Hanna, came up to me.",
+        "She smiled and said something.",
+        "I couldn’t understand what she said.",
+        "“What?” I asked.",
+        "She repeated herself.",
+        "I still didn’t understand.",
+        "I realized she had a speech disability.",
+        "I felt embarrassed, so I pretended that I knew what she was saying.",
+        "I just said, “Yes” to her.",
+        "She seemed to think my answer was very funny."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "Ken was another resident.",
+        "He was my age, but he looked a lot older.",
+        "He was in a wheelchair, but he seemed to have no problems getting around.",
+        "He showed me around the place and told me what I needed to do.",
+        "At first, I felt a bit uncomfortable.",
+        "I wasn’t used to dealing with people with disabilities.",
+        "The job seemed more challenging than I first thought."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "After I had worked there for a while, I got to know some of the residents really well.",
+        "I also found out why Hanna had laughed at me when I started.",
+        "The question she had asked me was, “What is your name?”",
+        "I had replied, “Yes” because I hadn’t understood the question.",
+        "She called me “Mr. Yes” after that as a joke."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "Helping at meals was my most difficult task.",
+        "I needed to be very patient.",
+        "Most of the residents had trouble eating.",
+        "But whatever their physical challenges were, they rarely complained."
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "I couldn’t help comparing their behavior with mine.",
+        "I thought of all the times I argued with my parents and complained about things like tidying my room.",
+        "Now I realize I don’t really have much to complain about.",
+        "I should be grateful for what I have."
+       ]
+      },
+      {
+       "n": 7,
+       "sentences": [
+        "I worked at the residence for three months.",
+        "My parents were pleased.",
+        "They felt I was helping people who needed help.",
+        "But actually, the residents were the ones who helped me.",
+        "They helped me learn one of the most valuable lessons of my life."
+       ]
+      }
+     ],
+     "source": "By Rob Walker. CD 2 Track 14"
+    },
+    {
+     "id": "u11-p1-b05",
+     "type": "heading",
+     "level": 2,
+     "text": "Checking Comprehension"
+    },
+    {
+     "type": "exercise",
+     "id": "u11-p1-ex-cc-a",
+     "title": "A. Complete the Sentences",
+     "instruction": "Complete the sentences.",
+     "ref": "u11-p1-b04",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "The author wrote this because …",
+       "options": [
+        "he wanted to explain how to become a care assistant.",
+        "he wanted to explain how he learned a lesson.",
+        "he wanted to show he was good at his job."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "The text ends with the valuable lesson the residents taught him (par. 6–7)."
+      },
+      {
+       "kind": "mcq",
+       "q": "Rob took the job of care assistant mainly …",
+       "options": [
+        "because he wanted a challenge.",
+        "because he wanted to help people.",
+        "because he needed money."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "“I hadn’t worked during the school year, so I needed money” (par. 1). He also chose it because the salary was good."
+      },
+      {
+       "kind": "mcq",
+       "q": "When Hanna asked Rob what his name was, …",
+       "options": [
+        "he replied, “Yes” because he was joking.",
+        "he replied, “Yes” because he couldn’t understand what she said.",
+        "he replied, “Rob.”"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "“I had replied, ‘Yes’ because I hadn’t understood the question” (par. 4)."
+      },
+      {
+       "kind": "mcq",
+       "q": "Hanna called Rob “Mr. Yes” because …",
+       "options": [
+        "she thought “Mr. Yes” was his name.",
+        "she couldn’t pronounce his name.",
+        "she was joking with him."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "“She called me ‘Mr. Yes’ after that as a joke” (par. 4)."
+      },
+      {
+       "kind": "mcq",
+       "q": "Rob’s parents were pleased because …",
+       "options": [
+        "they thought he learned a valuable lesson.",
+        "they felt he was helping people.",
+        "he stopped complaining about everything."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "“My parents were pleased. They felt I was helping people who needed help” (par. 7)."
+      },
+      {
+       "kind": "mcq",
+       "q": "The valuable lesson Rob learned was that …",
+       "options": [
+        "he should be grateful for what he had.",
+        "the residents didn’t often complain about things.",
+        "the job was more difficult than he first thought."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "“I should be grateful for what I have” (par. 6)."
+      }
+     ],
+     "fa": "جمله‌ها را با گزینه‌ی درست کامل کن."
+    },
+    {
+     "id": "u11-p1-b06",
+     "type": "heading",
+     "level": 2,
+     "text": "Looking at Vocabulary in Context"
+    },
+    {
+     "type": "exercise",
+     "id": "u11-p1-ex-v-a",
+     "title": "A. Definitions",
+     "instruction": "Find the words in bold in the text. Circle the correct definitions.",
+     "ref": "u11-p1-b04",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "A residence (par. 1) means …",
+       "options": [
+        "a place where people live",
+        "a workplace"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "A residence for disabled people is where they live."
+      },
+      {
+       "kind": "mcq",
+       "q": "Someone who is disabled (par. 1) is …",
+       "options": [
+        "not able to use part of their body properly",
+        "not able to work"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Disabled people cannot use part of their body or mind properly, e.g. Ken uses a wheelchair."
+      },
+      {
+       "kind": "mcq",
+       "q": "If you feel embarrassed (par. 2), you feel …",
+       "options": [
+        "confident and happy",
+        "worried and uncomfortable"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Rob felt embarrassed because he couldn’t understand Hanna."
+      },
+      {
+       "kind": "mcq",
+       "q": "If you pretended (par. 2) to do something, you …",
+       "options": [
+        "told the truth",
+        "lied"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "He pretended he understood, but he didn’t — he wasn’t honest."
+      },
+      {
+       "kind": "mcq",
+       "q": "If you complained (par. 5) about something, you said you were …",
+       "options": [
+        "happy about it",
+        "unhappy about it"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "To complain is to say you are unhappy about something."
+      },
+      {
+       "kind": "mcq",
+       "q": "Something that is valuable (par. 7) is …",
+       "options": [
+        "important and worth a lot",
+        "unimportant and not worth much"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "“One of the most valuable lessons of my life” — a very important lesson."
+      }
+     ],
+     "fa": "معنی درست کلمه‌های پررنگ را انتخاب کن."
+    },
+    {
+     "type": "exercise",
+     "id": "u11-p1-ex-v-b",
+     "title": "B. Fill in the Blanks",
+     "instruction": "Fill in the blanks with the words in bold from A. Use the correct forms.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "fill",
+       "q": "I was really ___ when I sneezed loudly in a quiet room.",
+       "answer": [
+        "embarrassed"
+       ],
+       "bank": [
+        "residence",
+        "disabled",
+        "embarrassed",
+        "pretend",
+        "complain",
+        "valuable"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "The White House is the official ___ of the American president.",
+       "answer": [
+        "residence"
+       ],
+       "bank": [
+        "residence",
+        "disabled",
+        "embarrassed",
+        "pretend",
+        "complain",
+        "valuable"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "You should keep ___ jewelry in a safe place.",
+       "answer": [
+        "valuable"
+       ],
+       "bank": [
+        "residence",
+        "disabled",
+        "embarrassed",
+        "pretend",
+        "complain",
+        "valuable"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "If your soup is cold, you should ___ to the waiter.",
+       "answer": [
+        "complain"
+       ],
+       "bank": [
+        "residence",
+        "disabled",
+        "embarrassed",
+        "pretend",
+        "complain",
+        "valuable"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "My friends all ___ to forget my birthday, but they were really planning a surprise party for me.",
+       "answer": [
+        "pretended"
+       ],
+       "bank": [
+        "residence",
+        "disabled",
+        "embarrassed",
+        "pretend",
+        "complain",
+        "valuable"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "The new train doors are designed so that ___ people can get on and get off more easily.",
+       "answer": [
+        "disabled"
+       ],
+       "bank": [
+        "residence",
+        "disabled",
+        "embarrassed",
+        "pretend",
+        "complain",
+        "valuable"
+       ]
+      }
+     ],
+     "fa": "جاهای خالی را با کلمه‌های پررنگ تمرین A (با شکل درست) پر کن."
+    },
+    {
+     "id": "u11-p1-b07",
+     "type": "heading",
+     "level": 2,
+     "text": "What’s Your Opinion?"
+    },
+    {
+     "type": "exercise",
+     "id": "u11-p1-ex-op-a",
+     "title": "A. Your Opinion",
+     "instruction": "Answer the questions for yourself.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Do you think Rob seems like a nice person at the beginning of the story?",
+       "model": "Not really. He was bored, he argued with his parents, and he only wanted the job for money."
+      },
+      {
+       "kind": "open",
+       "q": "Do you think Rob seems like a nice person at the end of the story?",
+       "model": "Yes, I do. He learned to be patient and grateful, and he worked hard for three months."
+      },
+      {
+       "kind": "open",
+       "q": "Do you think Rob helped the people at the residence?",
+       "model": "Yes, I think so. He helped them at meals and he was patient with them."
+      },
+      {
+       "kind": "open",
+       "q": "Do you think Rob will work at the residence again next summer?",
+       "model": "Yes, I think he will. He got to know the residents well, and he learned a lot there."
+      },
+      {
+       "kind": "open",
+       "q": "Do you think Rob will do a different job next summer?",
+       "model": "I don’t think so. He liked the residents, so I think he will go back to the same job."
+      }
+     ],
+     "fa": "به سوال‌ها برای خودت جواب بده."
+    },
+    {
+     "type": "exercise",
+     "id": "u11-p1-ex-op-b",
+     "title": "B. Discussion",
+     "instruction": "Ask a partner the same questions. Discuss your answers. Give reasons for your answers.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Ask your partner the questions in A. Do you have the same answers? Why or why not?",
+       "model": "My partner thinks Rob will do a different job next summer, but I think he will go back to the residence, because he learned so much there."
+      }
+     ],
+     "fa": "همین سوال‌ها را از هم‌کلاسی‌ات بپرس و دلیل بیاور."
+    }
+   ]
+  },
+  {
+   "id": "u11-p2",
+   "title": "Part 2: An Amazing Athlete",
+   "kind": "part2",
+   "blocks": [
+    {
+     "id": "u11-p2-b01",
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading"
+    },
+    {
+     "type": "exercise",
+     "id": "u11-p2-ex-pre",
+     "title": "Before Reading",
+     "instruction": "Discuss the questions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Who is the most famous athlete in your country?",
+       "model": "In Iran, I think Ali Daei is very famous. He was a great soccer player and scored many goals for the national team."
+      },
+      {
+       "kind": "open",
+       "q": "Do you know what the Paralympics are?",
+       "model": "Yes. The Paralympics are like the Olympics, but for disabled athletes. They take place every four years."
+      }
+     ],
+     "fa": "درباره‌ی سوال‌ها بحث کن."
+    },
+    {
+     "id": "u11-p2-b02",
+     "type": "skill",
+     "title": "Fluency Strategy: Ignoring Unknown Words",
+     "text": "To understand what the writer is saying, you don’t need to know the meaning of every word. Put your dictionary away. When you come to words you don’t know, ignore them. Keep reading. Think about what you can understand, not what you can’t."
+    },
+    {
+     "type": "exercise",
+     "id": "u11-p2-ex-a",
+     "title": "A. Complete the Information",
+     "instruction": "Use the strategy to read the text. Complete the information.",
+     "ref": "u11-p2-b03",
+     "items": [
+      {
+       "kind": "fill",
+       "q": "Name: ___",
+       "answer": [
+        "Chantal Petitclerc"
+       ],
+       "alts": [
+        [
+         "Petitclerc"
+        ]
+       ],
+       "explain": "Given in the book as the example (par. 1)."
+      },
+      {
+       "kind": "fill",
+       "q": "Occupation: ___",
+       "answer": [
+        "athlete"
+       ],
+       "alts": [
+        [
+         "wheelchair racer"
+        ],
+        [
+         "wheelchair racing specialist"
+        ],
+        [
+         "wheelchair athlete"
+        ]
+       ],
+       "explain": "She is a wheelchair racing specialist (par. 2)."
+      },
+      {
+       "kind": "fill",
+       "q": "Nationality: ___",
+       "answer": [
+        "Canadian"
+       ],
+       "explain": "“Canadian Chantal Petitclerc” (par. 1)."
+      },
+      {
+       "kind": "fill",
+       "q": "Number of world records: ___",
+       "answer": [
+        "three"
+       ],
+       "alts": [
+        [
+         "3"
+        ]
+       ],
+       "explain": "She has “set three world records” (par. 3)."
+      }
+     ],
+     "fa": "با استفاده از راهبرد، اطلاعات را کامل کن."
+    },
+    {
+     "type": "exercise",
+     "id": "u11-p2-ex-b",
+     "title": "B. Timed Reading",
+     "instruction": "Read the whole text quickly. Record your reading time below and in the chart on page 169.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "Start: ___  Finish: ___  Reading Time: ___"
+      }
+     ],
+     "fa": "کل متن را سریع بخوان و زمانت را ثبت کن."
+    },
+    {
+     "id": "u11-p2-b03",
+     "type": "reading",
+     "title": "An Amazing Athlete",
+     "words": 396,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "One of the best female athletes in the world is Canadian Chantal Petitclerc.",
+        "She holds world records and has won many gold medals.",
+        "Chantal has had amazing success even though she cannot walk."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "Chantal is a wheelchair racing specialist.",
+        "When she was 13 years old, she lost the use of both legs in an accident.",
+        "Chantal was not very athletic as a child.",
+        "However, after her accident she decided to find a physical activity to stay in shape, so she took up swimming.",
+        "She started wheelchair racing in 1987.",
+        "In her first wheelchair race, at the age of 18, she finished last.",
+        "This did not stop her.",
+        "Instead, Chantal fell in love with the sport and started training."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "Five years later, Chantal took part in the Paralympic Games.",
+        "In the Paralympics, the best disabled athletes around the world compete against each other.",
+        "Like the Olympics, the Games take place every four years.",
+        "At her first Paralympics, in Spain, Chantal won two bronze medals.",
+        "She has also taken part in the 1996, 2000, and 2004 Paralympic Games.",
+        "So far, Chantal has won 11 Paralympic medals and set three world records."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "Chantal’s achievements have made her famous in Canada.",
+        "In 2004, a Canadian magazine named her “Canadian of the Year.”",
+        "Despite her fame and success, Chantal seems to have a very normal life.",
+        "She is serious about training, but she doesn’t let it take over her life.",
+        "She never trains after six o’clock at night.",
+        "Her favorite activities include reading and watching movies.",
+        "She also likes having quiet dinners with friends.",
+        "She lives in an apartment in Montreal, Canada, with her boyfriend.",
+        "She says they are both very independent.",
+        "They share household chores, like cooking, fifty-fifty.",
+        "She says she learned most household jobs in a wheelchair.",
+        "She can’t even imagine what it’s like to take out the trash or to go shopping standing up."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "Chantal was at the University of Alberta when she first decided to start training for the Paralympics.",
+        "She was studying for a history degree.",
+        "She wanted to finish her studies, but she had to make a choice between staying at the university and training for the Paralympics.",
+        "Chantal is happy with her choice, but she would like to finish her degree some day.",
+        "Given what she has done with her life so far, it should be easy for her to take on another challenge."
+       ]
+      }
+     ],
+     "source": "CD 2 Track 15"
+    },
+    {
+     "id": "u11-p2-b04",
+     "type": "heading",
+     "level": 2,
+     "text": "Checking Fluency and Comprehension"
+    },
+    {
+     "type": "exercise",
+     "id": "u11-p2-ex-cf-a",
+     "title": "A. Complete the Sentences",
+     "instruction": "Complete the sentences. Do not look back at the text.",
+     "ref": "u11-p2-b03",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "Chantal Petitclerc has been interested in sports …",
+       "options": [
+        "since she was a small child.",
+        "since she had an accident."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "She was not very athletic as a child; after her accident she took up swimming (par. 2)."
+      },
+      {
+       "kind": "mcq",
+       "q": "Chantal started wheelchair racing …",
+       "options": [
+        "to stay in shape.",
+        "to make money."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "She wanted a physical activity “to stay in shape” (par. 2)."
+      },
+      {
+       "kind": "mcq",
+       "q": "In her first wheelchair race, …",
+       "options": [
+        "she won a medal.",
+        "she came in last."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "“In her first wheelchair race, at the age of 18, she finished last” (par. 2)."
+      },
+      {
+       "kind": "mcq",
+       "q": "Chantal has won …",
+       "options": [
+        "11 Paralympic medals.",
+        "two Olympic medals."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "“So far, Chantal has won 11 Paralympic medals” (par. 3)."
+      },
+      {
+       "kind": "mcq",
+       "q": "Chantal didn’t finish her degree because she was …",
+       "options": [
+        "training for the Paralympics.",
+        "bored with studying."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "She had to choose between the university and training for the Paralympics (par. 5)."
+      }
+     ],
+     "fa": "بدون نگاه کردن به متن، جمله‌ها را کامل کن."
+    },
+    {
+     "type": "exercise",
+     "id": "u11-p2-ex-cf-b",
+     "title": "B. Score",
+     "instruction": "Check your answers with a partner. Record your score on page 169.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "Record your score in the chart on page 169."
+      }
+     ],
+     "fa": "جواب‌هایت را با هم‌کلاسی‌ات چک کن و نمره‌ات را ثبت کن."
+    },
+    {
+     "id": "u11-p2-b05",
+     "type": "heading",
+     "level": 2,
+     "text": "Expanding Vocabulary"
+    },
+    {
+     "type": "exercise",
+     "id": "u11-p2-ex-ev-a",
+     "title": "A. Phrasal Verbs",
+     "instruction": "Verbs with two or more parts are called phrasal verbs. Find the phrasal verbs in bold in the text. Then match the halves of the definitions.",
+     "ref": "u11-p2-b03",
+     "items": [
+      {
+       "kind": "match",
+       "left": [
+        "If you took something up (par. 2),",
+        "If events take place (par. 3),",
+        "If you took part in an activity (par. 3),",
+        "If something starts to take over (par. 4),",
+        "If you take something out (par. 4),",
+        "If you take something on (par. 5),"
+       ],
+       "right": [
+        "you participated in it with other people.",
+        "you remove it.",
+        "you started a new sport or hobby.",
+        "it is in control.",
+        "they happen.",
+        "you decide to do something difficult."
+       ],
+       "answer": [
+        2,
+        4,
+        0,
+        3,
+        1,
+        5
+       ]
+      }
+     ],
+     "fa": "فعل‌های دوکلمه‌ای (phrasal verbs) را در متن پیدا کن و دو نیمه‌ی تعریف‌ها را به هم وصل کن."
+    },
+    {
+     "type": "exercise",
+     "id": "u11-p2-ex-ev-b",
+     "title": "B. Fill in the Blanks",
+     "instruction": "Fill in the blanks with the phrasal verbs from A. Use the correct forms.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "fill",
+       "q": "The concert will ___ in the park on Saturday.",
+       "answer": [
+        "take place"
+       ],
+       "bank": [
+        "take up",
+        "take place",
+        "take part in",
+        "take over",
+        "take out",
+        "take on"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "I’d like to ___ snowboarding, as I’m already a good skier.",
+       "answer": [
+        "take up"
+       ],
+       "bank": [
+        "take up",
+        "take place",
+        "take part in",
+        "take over",
+        "take out",
+        "take on"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "The head of the company just left, and no one knows who will ___ as the new director.",
+       "answer": [
+        "take over"
+       ],
+       "bank": [
+        "take up",
+        "take place",
+        "take part in",
+        "take over",
+        "take out",
+        "take on"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "My brother cleaned the kitchen, and I ___ the bathroom.",
+       "answer": [
+        "took on"
+       ],
+       "bank": [
+        "take up",
+        "take place",
+        "take part in",
+        "take over",
+        "take out",
+        "take on"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "We’re having the chicken tonight, so I must ___ it ___ of the freezer.",
+       "answer": [
+        "take",
+        "out"
+       ],
+       "bank": [
+        "take up",
+        "take place",
+        "take part in",
+        "take over",
+        "take out",
+        "take on"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "I hurt my leg playing basketball last week, so I can’t ___ the game today.",
+       "answer": [
+        "take part in"
+       ],
+       "bank": [
+        "take up",
+        "take place",
+        "take part in",
+        "take over",
+        "take out",
+        "take on"
+       ]
+      }
+     ],
+     "fa": "جاهای خالی را با فعل‌های دوکلمه‌ای تمرین A (با شکل درست) پر کن."
+    },
+    {
+     "id": "u11-p2-b06",
+     "type": "heading",
+     "level": 2,
+     "text": "What’s Your Opinion?"
+    },
+    {
+     "type": "exercise",
+     "id": "u11-p2-ex-op-a",
+     "title": "A. Agree or Disagree",
+     "instruction": "Do you agree or disagree with the statements? Check (✔) your answers.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "I enjoy doing things that are challenging and difficult. (Agree / Disagree / Not Sure)",
+       "model": "Agree. I like difficult things, like climbing high mountains."
+      },
+      {
+       "kind": "open",
+       "q": "I prefer to do things that I already know how to do. (Agree / Disagree / Not Sure)",
+       "model": "Disagree. Doing the same things all the time is boring for me."
+      },
+      {
+       "kind": "open",
+       "q": "I enjoy doing things that are new and different. (Agree / Disagree / Not Sure)",
+       "model": "Agree. I love trying new sports and visiting new places."
+      },
+      {
+       "kind": "open",
+       "q": "If I don’t succeed in something the first time, I usually don’t try again. (Agree / Disagree / Not Sure)",
+       "model": "Disagree. Like Chantal, I don’t stop after one bad result."
+      },
+      {
+       "kind": "open",
+       "q": "If I don’t succeed in something the first time, I keep trying until I improve. (Agree / Disagree / Not Sure)",
+       "model": "Agree. I keep practicing until I get better."
+      }
+     ],
+     "fa": "با هر جمله موافقی، مخالفی یا مطمئن نیستی؟"
+    },
+    {
+     "type": "exercise",
+     "id": "u11-p2-ex-op-b",
+     "title": "B. Discussion",
+     "instruction": "Discuss your answers with a partner. Give reasons for your answers.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Compare your answers with your partner. Give reasons.",
+       "model": "My partner prefers to do things she already knows, but I enjoy new and difficult things because they help me learn."
+      }
+     ],
+     "fa": "جواب‌هایت را با هم‌کلاسی‌ات مقایسه کن و دلیل بیاور."
+    },
+    {
+     "id": "u11-p2-b07",
+     "type": "heading",
+     "level": 2,
+     "text": "Increasing Fluency"
+    },
+    {
+     "type": "exercise",
+     "id": "u11-p2-ex-if",
+     "title": "Increasing Fluency",
+     "instruction": "Scan the line to find the word on the left. Words may appear more than once. Can you finish in 15 seconds?",
+     "ref": null,
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "sport",
+       "options": [
+        "sprout",
+        "sports",
+        "sport",
+        "spot",
+        "sport"
+       ],
+       "answer": [
+        2,
+        4
+       ],
+       "explain": "“sport” appears in column(s) c, e."
+      },
+      {
+       "kind": "mcq",
+       "q": "racing",
+       "options": [
+        "racing",
+        "lacing",
+        "raking",
+        "raring",
+        "racing"
+       ],
+       "answer": [
+        0,
+        4
+       ],
+       "explain": "“racing” appears in column(s) a, e."
+      },
+      {
+       "kind": "mcq",
+       "q": "quiet",
+       "options": [
+        "quite",
+        "greet",
+        "quiet",
+        "quiet",
+        "quell"
+       ],
+       "answer": [
+        2,
+        3
+       ],
+       "explain": "“quiet” appears in column(s) c, d."
+      },
+      {
+       "kind": "mcq",
+       "q": "split",
+       "options": [
+        "split",
+        "spill",
+        "spilt",
+        "split",
+        "sprint"
+       ],
+       "answer": [
+        0,
+        3
+       ],
+       "explain": "“split” appears in column(s) a, d."
+      },
+      {
+       "kind": "mcq",
+       "q": "choice",
+       "options": [
+        "choose",
+        "choice",
+        "chose",
+        "voice",
+        "choice"
+       ],
+       "answer": [
+        1,
+        4
+       ],
+       "explain": "“choice” appears in column(s) b, e."
+      },
+      {
+       "kind": "mcq",
+       "q": "trash",
+       "options": [
+        "trash",
+        "thrash",
+        "brash",
+        "trash",
+        "flash"
+       ],
+       "answer": [
+        0,
+        3
+       ],
+       "explain": "“trash” appears in column(s) a, d."
+      },
+      {
+       "kind": "mcq",
+       "q": "shape",
+       "options": [
+        "scrape",
+        "share",
+        "shape",
+        "shade",
+        "shale"
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "“shape” appears in column(s) c."
+      },
+      {
+       "kind": "mcq",
+       "q": "trains",
+       "options": [
+        "plains",
+        "train",
+        "slain",
+        "trains",
+        "trains"
+       ],
+       "answer": [
+        3,
+        4
+       ],
+       "explain": "“trains” appears in column(s) d, e."
+      }
+     ],
+     "fa": "کلمه‌ی سمت چپ را در هر ردیف سریع پیدا کن (ممکن است بیش از یک بار باشد)."
+    }
+   ]
+  },
+  {
+   "id": "u11-er",
+   "title": "Extensive Reading 11: A Little Princess",
+   "kind": "extensive",
+   "blocks": [
+    {
+     "id": "u11-er-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Extensive Reading 11: A Little Princess"
+    },
+    {
+     "id": "u11-er-b02",
+     "type": "skill",
+     "title": "Introduction",
+     "text": "This extract from an Oxford Bookworms reader gives you the opportunity to read more in English. The more you read, the faster and more fluent you will become. A Little Princess is set in England in the 19th century. The story is about a little girl named Sara Crewe. She was born in India. Her father decides she should go to Miss Minchin’s school in England. Sara is sad when her father goes back to India to work. One girl at the school, Lavinia, is not very nice to her, but Sara has some good friends like Ermengarde. The extract you will read starts with Sara getting a letter from her father."
+    },
+    {
+     "id": "u11-er-b03",
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading"
+    },
+    {
+     "type": "exercise",
+     "id": "u11-er-ex-pre-a",
+     "title": "A. Predict",
+     "instruction": "What do you think will happen in the extract? Check (✔) your answers.",
+     "ref": "u11-er-b05",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "What does Mr. Crewe’s letter say? (Make your prediction, then check after reading.)",
+       "options": [
+        "Mr. Crewe’s letter asks Sara to return to India.",
+        "Mr. Crewe’s letter tells Sara that she will be very rich.",
+        "Mr. Crewe’s letter tells Sara that he has lost all his money.",
+        "Mr. Crewe’s letter tells Sara he is coming to live in England."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "The letter says “one day you and I are going to be very rich.” Later the lawyer—not the letter—says the money is lost."
+      }
+     ],
+     "fa": "حدس بزن در این بخش چه اتفاقی می‌افتد."
+    },
+    {
+     "id": "u11-er-b04",
+     "type": "instruction",
+     "text": "B. Now read the extract to see what happens.",
+     "fa": "حالا متن را بخوان تا ببینی چه اتفاقی می‌افتد."
+    },
+    {
+     "id": "u11-er-b05",
+     "type": "reading",
+     "title": "A Little Princess",
+     "words": 792,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "One day a very exciting letter arrived.",
+        "Everybody in the school talked about it for days."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "“My friend,” wrote Mr. Crewe, “has some mines in northern India, and a month ago his workers found diamonds there.",
+        "There are thousands of diamonds in these mines, but it is expensive work to get them out.",
+        "My friend needs my help.",
+        "So, Little Missus” (this was Mr. Crewe’s special name for Sara), “I am putting all my money into my friend’s diamond mines, and one day you and I are going to be very rich…”"
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "Sara was not interested in money, but a story about diamond mines in India was exciting.",
+        "Nearly everybody was very pleased for Sara, but not Lavinia, of course."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "“Huh!” she said.",
+        "“My mother has a diamond.",
+        "Lots of people have diamonds.",
+        "What’s so interesting about diamond mines?”"
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "“But there are thousands of diamonds in these mines,” said Ermengarde.",
+        "“Perhaps millions of them!”"
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "Lavinia laughed.",
+        "“Is Sara going to wear diamonds in her hair at breakfast, then?",
+        "Or is it ‘Princess Sara’ now?”"
+       ]
+      },
+      {
+       "n": 7,
+       "sentences": [
+        "Sara’s face went red.",
+        "She looked at Lavinia angrily, but said quietly, “Some people call me ‘princess.’",
+        "I know that.",
+        "But princesses don’t get angry or say unkind things, so I’m not going to say anything to you, Lavinia.”"
+       ]
+      },
+      {
+       "n": 8,
+       "sentences": [
+        "“To me, you are a princess,” Ermengarde said to Sara later.",
+        "“And you always look like a princess, in your beautiful dresses.”"
+       ]
+      },
+      {
+       "n": 9,
+       "sentences": [
+        "Sara was a princess to another girl, too.",
+        "This was Becky.",
+        "She was a servant in Miss Minchin’s school, and she was only fourteen years old, but she worked all day and sometimes half the night.",
+        "She carried things upstairs and downstairs, she cleaned the floors, she made the fires, and she was always tired and hungry and dirty.",
+        "She and Sara had very different lives."
+       ]
+      },
+      {
+       "n": 10,
+       "sentences": [
+        "But one day Sara came into her bedroom, and there was Becky, sleeping in a chair."
+       ]
+      },
+      {
+       "n": 11,
+       "sentences": [
+        "“Oh, you poor thing!” Sara said."
+       ]
+      },
+      {
+       "n": 12,
+       "sentences": [
+        "Then Becky opened her eyes and saw Sara.",
+        "She got up at once.",
+        "“Oh, Miss!” she said.",
+        "“I’m very sorry, Miss!",
+        "I just sat down for a minute and—”"
+       ]
+      },
+      {
+       "n": 13,
+       "sentences": [
+        "“Don’t be afraid,” said Sara.",
+        "She gave Becky a friendly smile.",
+        "“You were tired.",
+        "That’s all.”"
+       ]
+      },
+      {
+       "n": 14,
+       "sentences": [
+        "“Are you—are you going to tell Miss Minchin?” asked Becky.",
+        "She began to move to the door."
+       ]
+      },
+      {
+       "n": 15,
+       "sentences": [
+        "“Of course not,” said Sara.",
+        "“Please don’t run away.",
+        "Sit down again for a minute.",
+        "You look so tired.”"
+       ]
+      },
+      {
+       "n": 16,
+       "sentences": [
+        "“Oh, Miss, I can’t!” Becky said.",
+        "“You’re very kind, Miss, but Miss Minchin—”"
+       ]
+      },
+      {
+       "n": 17,
+       "sentences": [
+        "“Please,” said Sara.",
+        "She took Becky’s hand.",
+        "“You’re only a little girl, like me.",
+        "Let’s be friends.”"
+       ]
+      },
+      {
+       "n": 18,
+       "sentences": [
+        "And so Becky sat down again, and soon she and Sara were friends.",
+        "Nobody knew about this, of course.",
+        "Rich little girls at Miss Minchin’s school did not make friends with servant-girls, and it was a wonderful thing for Becky.",
+        "Nearly every day she and Sara met in Sara’s bedroom, just for five or ten minutes.",
+        "Becky was always hungry, and Sara often bought nice things for her to eat.",
+        "They sat and talked, and sometimes Sara told Becky some of her stories.",
+        "Becky loved that."
+       ]
+      },
+      {
+       "n": 19,
+       "sentences": [
+        "“Oh, Miss,” she said.",
+        "“You tell them so beautifully!",
+        "Sometimes I like your stories better than things to eat.”"
+       ]
+      },
+      {
+       "n": 20,
+       "sentences": [
+        "And after those visits to Sara’s room, Becky always felt better—not so tired, and not so hungry."
+       ]
+      },
+      {
+       "n": 21,
+       "sentences": [
+        "Some months later Sara had her eleventh birthday.",
+        "Lessons stopped for the afternoon and there was a big party for all the girls in the school."
+       ]
+      },
+      {
+       "n": 22,
+       "sentences": [
+        "“This party is expensive for us,” Miss Minchin said to her sister Amelia.",
+        "“But it looks good for the school.”"
+       ]
+      },
+      {
+       "n": 23,
+       "sentences": [
+        "That afternoon there was a visitor to the school—Miss Minchin’s lawyer.",
+        "He went with Miss Minchin into her office and they closed the door.",
+        "In the schoolroom next door there was a lot of noise from Sara’s party.",
+        "Everybody in there was very happy."
+       ]
+      },
+      {
+       "n": 24,
+       "sentences": [
+        "But in the office Miss Minchin was not happy.",
+        "She looked at the lawyer angrily.",
+        "“What are you saying?",
+        "Mr. Crewe has no money?",
+        "What about the diamond mines?”"
+       ]
+      },
+      {
+       "n": 25,
+       "sentences": [
+        "“There are no diamond mines,” said the lawyer.",
+        "“Well, there are mines, but there are no diamonds in them.”"
+       ]
+      },
+      {
+       "n": 26,
+       "sentences": [
+        "“But Mr. Crewe’s good friend—” began Miss Minchin."
+       ]
+      },
+      {
+       "n": 27,
+       "sentences": [
+        "“Mr. Crewe’s good friend,” said the lawyer, “ran away with all Mr. Crewe’s money.",
+        "Ralph Crewe was ill with a fever, and when he heard about this, he got worse.",
+        "A week later he was dead.”"
+       ]
+      },
+      {
+       "n": 28,
+       "sentences": [
+        "“Dead!” cried Miss Minchin.",
+        "“But what about his daughter Sara?",
+        "And this expensive birthday party?”"
+       ]
+      },
+      {
+       "n": 29,
+       "sentences": [
+        "“Sara Crewe has no money,” said the lawyer.",
+        "“Not a penny in the world, Miss Minchin.",
+        "Not a penny.”"
+       ]
+      },
+      {
+       "n": 30,
+       "sentences": [
+        "“She must leave my school at once,” Miss Minchin said angrily.",
+        "“She must go this afternoon!”"
+       ]
+      }
+     ],
+     "source": "Extract from A Little Princess, by Frances Hodgson Burnett, retold by Jennifer Bassett for the Oxford Bookworms Library, Oxford University Press. CD 2 Track 16."
+    },
+    {
+     "id": "u11-er-b06",
+     "type": "heading",
+     "level": 2,
+     "text": "After Reading"
+    },
+    {
+     "type": "exercise",
+     "id": "u11-er-ex-ar",
+     "title": "After Reading",
+     "instruction": "Answer the questions.",
+     "ref": "u11-er-b05",
+     "items": [
+      {
+       "kind": "open",
+       "q": "According to Mr. Crewe’s letter, what will make them very rich?",
+       "model": "His friend’s diamond mines in northern India. Mr. Crewe is putting all his money into them.",
+       "keywords": [
+        "diamond",
+        "mines"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "Who is Becky?",
+       "model": "Becky is a fourteen-year-old servant at Miss Minchin’s school. She becomes Sara’s friend.",
+       "keywords": [
+        "servant"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "Why did the school have a party?",
+       "model": "Because it was Sara’s eleventh birthday.",
+       "keywords": [
+        "birthday"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "What happened to Mr. Crewe?",
+       "model": "His friend ran away with all his money. He was ill with a fever, he got worse, and a week later he died.",
+       "keywords": [
+        "money",
+        "fever",
+        "dead",
+        "died"
+       ]
+      }
+     ],
+     "fa": "به سوال‌ها جواب بده."
+    },
+    {
+     "id": "u11-er-b07",
+     "type": "heading",
+     "level": 2,
+     "text": "Thinking About the Story"
+    },
+    {
+     "type": "exercise",
+     "id": "u11-er-ex-ts",
+     "title": "Thinking About the Story",
+     "instruction": "Answer the questions.",
+     "ref": "u11-er-b05",
+     "items": [
+      {
+       "kind": "open",
+       "q": "Did you enjoy reading the extract? Do you want to read more about Sara?",
+       "model": "Yes, I enjoyed it. I want to read more because I want to know what happens to Sara now."
+      },
+      {
+       "kind": "open",
+       "q": "Do you like Miss Minchin? Why or why not?",
+       "model": "No, I don’t. She only cares about money. When Sara loses her father and her money, she wants Sara to leave at once."
+      },
+      {
+       "kind": "open",
+       "q": "What do you think will happen to Sara?",
+       "model": "I think Miss Minchin will make her a servant, like Becky. But Becky will be her friend and help her."
+      }
+     ],
+     "fa": "به سوال‌ها جواب بده."
+    },
+    {
+     "id": "u11-er-b08",
+     "type": "heading",
+     "level": 2,
+     "text": "Timed Repeated Reading"
+    },
+    {
+     "type": "exercise",
+     "id": "u11-er-ex-trr",
+     "title": "Timed Repeated Reading",
+     "instruction": "How many words can you read in one minute? Follow the instructions to practice increasing your reading speed.",
+     "ref": "u11-er-b05",
+     "items": [
+      {
+       "kind": "note",
+       "q": "Time yourself. Read the extract for one minute. When you stop, underline the last word you read and write “first” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Go back to the beginning of the extract. Read again for one minute. Try to read faster this time. When you stop, underline the last word you read and write “second” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Go back to the beginning of the extract. Read again for one minute. Try to read even faster this time. When you stop, underline the last word you read and write “third” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Count the number of words you read each time. Record the three numbers on the Timed Repeated Reading Chart on page 169."
+      }
+     ],
+     "fa": "در یک دقیقه چند کلمه می‌توانی بخوانی؟ طبق مراحل تمرین کن."
+    },
+    {
+     "id": "u11-er-b09",
+     "type": "chart",
+     "title": "Timed Repeated Reading Chart",
+     "note": "Record your three one-minute word counts on the chart on page 169."
+    }
+   ]
+  }
+ ]
+}

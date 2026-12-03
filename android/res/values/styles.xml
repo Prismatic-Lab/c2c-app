@@ -1,5 +1,0 @@
-<resources>
-  <style name="Theme.C2C" parent="Base.C2C"/>
-  <style name="ThemeOverlay.C2C.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog"/>
-  <style name="ThemeOverlay.C2C.BottomSheet" parent="ThemeOverlay.Material3.BottomSheetDialog"/>
-</resources>

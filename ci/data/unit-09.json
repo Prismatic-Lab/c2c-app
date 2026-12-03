@@ -1,0 +1,1590 @@
+{
+ "schema": 1,
+ "id": "unit-09",
+ "number": 9,
+ "title": "Personality",
+ "pages": [
+  113,
+  126
+ ],
+ "sections": [
+  {
+   "id": "u09-in",
+   "title": "Unit 9: Personality",
+   "kind": "intro",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 1,
+     "text": "Personality",
+     "id": "u09-in-b01"
+    },
+    {
+     "type": "exercise",
+     "id": "u09-in-ex-a",
+     "title": "Discuss the questions.",
+     "instruction": "Discuss the questions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Is your personality similar to either of your parents’?",
+       "model": "Yes, I think I am similar to my father. We are both quiet, but we love adventure."
+      },
+      {
+       "kind": "open",
+       "q": "Do you think you are generally a happy person?",
+       "model": "Yes, I think I am generally happy, especially when I am in the mountains with my friends."
+      }
+     ],
+     "instruction_fa": "درباره سوال‌ها گفتگو کن."
+    },
+    {
+     "type": "instruction",
+     "text": "This unit is about what makes us the way we are. In Part 1, you will read about what makes people’s personalities different from one another. In Part 2, you will read about what makes people happy. The unit is followed by Extensive Reading 9, which is an extract from a book called Aladdin and the Enchanted Lamp. It is about a boy and his uncle, whose personality may not be what it seems.",
+     "fa": "معرفی درس: شخصیت و آنچه ما را خوشحال می‌کند.",
+     "id": "u09-in-b02"
+    }
+   ]
+  },
+  {
+   "id": "u09-p1",
+   "title": "Part 1: Understanding Ourselves",
+   "kind": "part1",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 1,
+     "text": "Understanding Ourselves",
+     "id": "u09-p1-b01"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading",
+     "id": "u09-p1-b02"
+    },
+    {
+     "type": "exercise",
+     "id": "u09-p1-ex-br",
+     "title": "Before Reading",
+     "instruction": "Look up the meaning of the words you do not know. Circle the ones that best describe your personality.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Which words describe your personality? rebellious, active, quiet, reserved, unfriendly, fun-loving, responsible, dependable",
+       "model": "I am active, fun-loving, and dependable. My friends know they can always call me for help."
+      }
+     ],
+     "instruction_fa": "معنی کلمه‌هایی را که نمی‌دانی پیدا کن و آن‌هایی را که شخصیت تو را توصیف می‌کنند انتخاب کن.",
+     "choices": [
+      "rebellious",
+      "active",
+      "quiet",
+      "reserved",
+      "unfriendly",
+      "fun-loving",
+      "responsible",
+      "dependable"
+     ]
+    },
+    {
+     "type": "skill",
+     "title": "Comprehension Strategy: Recognizing Reference Words",
+     "text": "We use reference words instead of repeating the names of people, places, ideas, or other things. Look out for common reference words like it, them, this, that, etc. Look at sentences nearby to find what they refer to. They, can refer to one word or a group of words.",
+     "id": "u09-p1-b03"
+    },
+    {
+     "type": "exercise",
+     "id": "u09-p1-ex-a",
+     "title": "A. Recognizing Reference Words",
+     "instruction": "Read the text. Use the strategy to find what these words refer to.",
+     "ref": "u09-p1-read",
+     "items": [
+      {
+       "kind": "open",
+       "q": "their (par. 5)",
+       "model": "Fei, Meilan, and Lihua’s (the three sisters’)",
+       "keywords": [
+        "Fei",
+        "Meilan",
+        "Lihua",
+        "sisters"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "it (par. 6)",
+       "model": "our personality",
+       "keywords": [
+        "personality"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "others (par. 6)",
+       "model": "other scientists",
+       "keywords": [
+        "scientists"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "one of these (par. 7)",
+       "model": "one of the many other popular theories about what makes us the way we are",
+       "keywords": [
+        "theories"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "this (par. 8)",
+       "model": "our position in the family—whether we are the oldest or youngest child",
+       "keywords": [
+        "position in the family",
+        "oldest",
+        "youngest"
+       ]
+      }
+     ],
+     "instruction_fa": "متن را بخوان و مشخص کن این کلمه‌ها به چه چیزی اشاره دارند."
+    },
+    {
+     "type": "instruction",
+     "text": "B. Read the text again and answer the questions that follow.",
+     "fa": "متن را دوباره بخوان و به سوال‌های بعدی جواب بده.",
+     "id": "u09-p1-b04"
+    },
+    {
+     "type": "reading",
+     "title": "Understanding Ourselves",
+     "words": 446,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "Fei, Meilan, and Lihua Lin are sisters.",
+        "They live in the same city, and they are studying to be doctors at the same university.",
+        "But they are very different in their behavior and personality."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "Fei is friendly and outgoing; she likes to be around other people.",
+        "Fei is rebellious.",
+        "She doesn’t like to follow rules, and she likes to do things her own way.",
+        "She is very active, and she enjoys going to restaurants, parties, and music concerts."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "Meilan is a happy person, but, unlike Fei, she prefers to be alone.",
+        "She has two good friends whom she sees two or three times a month.",
+        "Meilan likes structure, and she doesn’t like change.",
+        "She is happiest when she stays at home and reads a book or watches a movie."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "Lihua is quiet and reserved.",
+        "She doesn’t smile or laugh very often.",
+        "Some people who don’t know her very well think she is unfriendly.",
+        "But her best friend says she can depend on Lihua and that other people just don’t understand her."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "What makes their personalities so different?",
+        "There are many theories about where personality and behavior come from."
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "Most scientists agree that our personalities are influenced by both our genes and our environment.",
+        "However, there is much debate about which of these is the most important.",
+        "Some scientists believe that a person’s personality is mainly inherited.",
+        "The idea is that genes from our parents make us the way we are.",
+        "This suggests that our personality is decided by nature, so we cannot easily change it.",
+        "Others say that our environment is the most important influence on our personality and behavior.",
+        "As we grow up, our personalities are influenced by our surroundings and the way our parents raise us.",
+        "This is often called the “nurture” theory."
+       ]
+      },
+      {
+       "n": 7,
+       "sentences": [
+        "There are many other popular theories about what makes us the way we are.",
+        "One of these is that personality is defined by blood type—A, B, O, or AB.",
+        "People with type A blood like to follow rules.",
+        "People with type O blood are the opposite—they dislike rules and structure."
+       ]
+      },
+      {
+       "n": 8,
+       "sentences": [
+        "Other people think our position in the family, compared with our brothers and sisters, is important.",
+        "They point to whether we are the oldest or youngest child, for example.",
+        "They say that this has a big influence on our personalities as adults.",
+        "For example, they say the youngest child often grows up to be fun-loving and rebellious.",
+        "The oldest child is more likely to be responsible and dependable."
+       ]
+      },
+      {
+       "n": 9,
+       "sentences": [
+        "Fei, Meilan, and Lihua don’t know what makes each of them the way they are.",
+        "Perhaps the most important thing is that they get along with each other despite their differences."
+       ]
+      }
+     ],
+     "audio": "CD 2 Track 8",
+     "bold": [
+      "outgoing",
+      "rebellious",
+      "reserved",
+      "environment",
+      "inherited",
+      "dependable"
+     ],
+     "id": "u09-p1-read"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Checking Comprehension",
+     "id": "u09-p1-b06"
+    },
+    {
+     "type": "exercise",
+     "id": "u09-p1-ex-cc-a",
+     "title": "Checking Comprehension",
+     "instruction": "Answer the questions.",
+     "ref": "u09-p1-read",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "What is the main idea of this article?",
+       "options": [
+        "Fei, Meilan, and Lihua don’t know what makes each of them the way they are.",
+        "Our personalities are influenced by our genes and the way we grew up.",
+        "There are many explanations about what makes people’s personalities different."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "The article describes several theories (genes, nurture, blood type, family position). a and b are only details."
+      },
+      {
+       "kind": "mcq",
+       "q": "In what way are Fei, Meilan, and Lihua similar?",
+       "options": [
+        "their personality",
+        "their position in the family compared with their brothers and sisters",
+        "the environment in which they grew up"
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "They are sisters from the same family, so they grew up in the same environment; their personalities and family positions are different."
+      },
+      {
+       "kind": "mcq",
+       "q": "According to the nurture theory, what is the most important influence on our personalities?",
+       "options": [
+        "our blood type",
+        "the environment in which we grow up",
+        "genes from our parents"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Paragraph 6: the idea that our environment and the way our parents raise us is most important “is often called the ‘nurture’ theory.”"
+      },
+      {
+       "kind": "mcq",
+       "q": "Which factors do scientists believe can explain our personalities?",
+       "options": [
+        "genes from our parents and our environment when we were young",
+        "genes from our parents and our blood type",
+        "our environment when we were young and our blood type"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Paragraph 6: most scientists agree that personality is influenced by both our genes and our environment. Blood type is only a “popular theory”."
+      },
+      {
+       "kind": "mcq",
+       "q": "What might people who believe the blood type theory say about Meilan?",
+       "options": [
+        "Meilan’s blood type is probably type A.",
+        "Meilan’s blood type is probably type O.",
+        "Meilan is probably the oldest sister."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Meilan likes structure and doesn’t like change; people with type A blood like to follow rules."
+      },
+      {
+       "kind": "mcq",
+       "q": "What might people who believe the family order theory say about Fei?",
+       "options": [
+        "Fei’s blood type is probably type O.",
+        "Fei is probably the oldest sister.",
+        "Fei is probably the youngest sister."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "Fei is fun-loving and rebellious, and the theory says the youngest child often grows up to be fun-loving and rebellious."
+      }
+     ],
+     "instruction_fa": "به سوال‌ها جواب بده."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Looking at Vocabulary in Context",
+     "id": "u09-p1-b07"
+    },
+    {
+     "type": "exercise",
+     "id": "u09-p1-ex-v-a",
+     "title": "A. Vocabulary in Context",
+     "instruction": "Find the words in bold in the text. Circle the word or phrase with the closest meaning.",
+     "ref": "u09-p1-read",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "outgoing (par. 2)",
+       "options": [
+        "likes to be with people",
+        "enjoys music"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Fei is outgoing; she likes to be around other people."
+      },
+      {
+       "kind": "mcq",
+       "q": "rebellious (par. 2)",
+       "options": [
+        "unfriendly",
+        "not willing to follow rules"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Fei is rebellious. She doesn’t like to follow rules."
+      },
+      {
+       "kind": "mcq",
+       "q": "reserved (par. 4)",
+       "options": [
+        "talkative",
+        "shy"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Lihua is quiet and reserved; she doesn’t smile or laugh very often."
+      },
+      {
+       "kind": "mcq",
+       "q": "environment (par. 6)",
+       "options": [
+        "human biology",
+        "surroundings"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Our environment = our surroundings and the way our parents raise us."
+      },
+      {
+       "kind": "mcq",
+       "q": "inherited (par. 6)",
+       "options": [
+        "present at birth",
+        "formed while growing up"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Inherited personality comes from our parents’ genes, so it is there from birth."
+      },
+      {
+       "kind": "mcq",
+       "q": "dependable (par. 8)",
+       "options": [
+        "reliable",
+        "can’t be trusted"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Dependable means you can depend on someone: reliable."
+      }
+     ],
+     "instruction_fa": "کلمات پررنگ را در متن پیدا کن و نزدیک‌ترین معنی را انتخاب کن."
+    },
+    {
+     "type": "exercise",
+     "id": "u09-p1-ex-v-b",
+     "title": "B. Vocabulary in Context",
+     "instruction": "Fill in the blanks with the words in bold from A.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "fill",
+       "q": "People say that building a new airport will damage the ___ .",
+       "answer": [
+        "environment"
+       ],
+       "bank": [
+        "outgoing",
+        "rebellious",
+        "reserved",
+        "environment",
+        "inherited",
+        "dependable"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "I often got into trouble with my teachers because I was so ___ .",
+       "answer": [
+        "rebellious"
+       ],
+       "bank": [
+        "outgoing",
+        "rebellious",
+        "reserved",
+        "environment",
+        "inherited",
+        "dependable"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "You need to be very ___ to become a sales representative, because you meet new people all the time.",
+       "answer": [
+        "outgoing"
+       ],
+       "bank": [
+        "outgoing",
+        "rebellious",
+        "reserved",
+        "environment",
+        "inherited",
+        "dependable"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "My boss is very ___ so she hates giving speeches.",
+       "answer": [
+        "reserved"
+       ],
+       "bank": [
+        "outgoing",
+        "rebellious",
+        "reserved",
+        "environment",
+        "inherited",
+        "dependable"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "People say I ___ my looks from my mother.",
+       "answer": [
+        "inherited"
+       ],
+       "bank": [
+        "outgoing",
+        "rebellious",
+        "reserved",
+        "environment",
+        "inherited",
+        "dependable"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "It’s strange that Max is late because he’s usually so ___ .",
+       "answer": [
+        "dependable"
+       ],
+       "bank": [
+        "outgoing",
+        "rebellious",
+        "reserved",
+        "environment",
+        "inherited",
+        "dependable"
+       ]
+      }
+     ],
+     "instruction_fa": "جاهای خالی را با کلمات پررنگ بخش A پر کن."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What’s Your Opinion?",
+     "id": "u09-p1-b08"
+    },
+    {
+     "type": "exercise",
+     "id": "u09-p1-ex-op-a",
+     "title": "A. What’s Your Opinion?",
+     "instruction": "What effect do you think these things have on your personality? Check (✔) your answers: Big Effect / Some Effect / No Effect.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "The environment you grew up in",
+       "model": "Big effect. My family and my city taught me how to live and what is important."
+      },
+      {
+       "kind": "open",
+       "q": "Your position in the family (oldest/youngest/middle child)",
+       "model": "Some effect. I am the oldest child, so I feel responsible for my brother."
+      },
+      {
+       "kind": "open",
+       "q": "Your blood type",
+       "model": "No effect. I don’t think blood has anything to do with personality."
+      },
+      {
+       "kind": "open",
+       "q": "Your genes",
+       "model": "Some effect. I look like my father, and I have his quiet personality too."
+      },
+      {
+       "kind": "open",
+       "q": "The month you were born in",
+       "model": "No effect. I think that is just a popular idea, not science."
+      }
+     ],
+     "instruction_fa": "به نظرت این عوامل چه تأثیری بر شخصیتت دارند؟ علامت بزن.",
+     "choices": [
+      "Big Effect",
+      "Some Effect",
+      "No Effect"
+     ]
+    },
+    {
+     "type": "exercise",
+     "id": "u09-p1-ex-op-b",
+     "title": "B. Discuss",
+     "instruction": "Discuss your answers with a partner. Give reasons for your answers.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "Discuss your answers with a partner. Give reasons for your answers."
+      }
+     ],
+     "instruction_fa": "جواب‌هایت را با هم‌گروهی‌ات بررسی کن و دلیل بیاور."
+    }
+   ]
+  },
+  {
+   "id": "u09-p2",
+   "title": "Part 2: Happy People",
+   "kind": "part2",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 1,
+     "text": "Happy People",
+     "id": "u09-p2-b01"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading",
+     "id": "u09-p2-b02"
+    },
+    {
+     "type": "exercise",
+     "id": "u09-p2-ex-br",
+     "title": "Before Reading",
+     "instruction": "Which of these things would make you happy? Number them from 1 (most important) to 6 (least important).",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Number these from 1 (most important) to 6 (least important): winning the lottery, having lots of friends, having a successful career, doing hobbies you enjoy, having good health, having nice things.",
+       "model": "1 having good health, 2 having lots of friends, 3 doing hobbies you enjoy, 4 having a successful career, 5 winning the lottery, 6 having nice things. Without health, nothing else matters."
+      }
+     ],
+     "instruction_fa": "کدام‌ها تو را خوشحال می‌کنند؟ از ۱ (مهم‌ترین) تا ۶ شماره بزن."
+    },
+    {
+     "type": "skill",
+     "title": "Fluency Strategy: Skimming for the Main Idea",
+     "text": "Skimming is reading fast to understand the writer’s main idea, or message. Read the title, the first paragraph, and the first sentences in the other paragraphs. Then read the last paragraph. Read quickly; details are not important.",
+     "id": "u09-p2-b03"
+    },
+    {
+     "type": "exercise",
+     "id": "u09-p2-ex-a",
+     "title": "A. Skimming for the Main Idea",
+     "instruction": "Use the strategy to skim the text. Circle the main idea.",
+     "ref": "u09-p2-read",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "What is the main idea?",
+       "options": [
+        "Some people are happy and others are unhappy.",
+        "It is difficult to be happy.",
+        "The things that make us happy are often not the things we expect."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "Paragraph 1: “what makes us happy is often not what we expect,” and the last paragraph says we are not good at predicting what will make us happy."
+      }
+     ],
+     "instruction_fa": "با این راهبرد متن را سریع بخوان و ایده اصلی را انتخاب کن."
+    },
+    {
+     "type": "instruction",
+     "text": "B. Read the whole text quickly. Record your reading time below and in the chart on page 169.",
+     "fa": "متن را سریع بخوان و زمان خواندنت را ثبت کن.",
+     "id": "u09-p2-b04"
+    },
+    {
+     "type": "reading",
+     "title": "Happy People",
+     "words": 404,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "Why do some people seem to be happier than others?",
+        "Researchers interviewed thousands of people to try to find the answer.",
+        "They discovered that what makes us happy is often not what we expect."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "One important factor, say the researchers, is people’s attitude toward life.",
+        "Many people seem to be happy with their lives even when they don’t seem to have very much to be happy about.",
+        "People with a positive attitude may still be happy even after bad events.",
+        "In contrast, many people who seem to have all the good things in life—health, money, family—are still unhappy.",
+        "Someone who has a negative attitude toward life may still be unhappy even if good things happen to them.",
+        "For example, one study found that lottery winners don’t end up any happier than other people."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "Another factor is the activities we do.",
+        "Happy people spend most of their time doing satisfying activities.",
+        "People are most satisfied when they do work or hobbies they enjoy and feel they are good at.",
+        "This doesn’t mean people have to be very successful by society’s standards.",
+        "For example, a successful company director may not be happy.",
+        "She might secretly wish she could just work on her garden all day."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "Unhappy people are more likely to judge themselves against other people, say researchers.",
+        "People who are not happy feel that they don’t have enough of the good things in life.",
+        "In contrast, happy people don’t judge themselves by what other people have.",
+        "Happy people set their own goals.",
+        "They decide what they think is important in life."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "A further factor is the time we spend with other people.",
+        "The researchers found that happy people are sociable people.",
+        "They spend a lot of their time with other people in social situations.",
+        "They live a busy and full social life.",
+        "They spend time with people at work, in school, in clubs, with their friends and family members.",
+        "In contrast, people who spend a lot of time alone are more likely to be unhappy."
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "A good relationship with a partner is also an important factor.",
+        "The better that relationship is, the happier a person is."
+       ]
+      },
+      {
+       "n": 7,
+       "sentences": [
+        "The research shows many of us are not good at predicting what will make us happy.",
+        "We might think that winning the lottery is the answer.",
+        "In fact, the real answer lies closer to home—in our own attitude, our friends and family, and our everyday activities."
+       ]
+      }
+     ],
+     "audio": "CD 2 Track 9",
+     "timed": true,
+     "id": "u09-p2-read"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Checking Fluency and Comprehension",
+     "id": "u09-p2-b06"
+    },
+    {
+     "type": "exercise",
+     "id": "u09-p2-ex-cf-a",
+     "title": "A. Checking Fluency and Comprehension",
+     "instruction": "Answer the questions. Do not look back at the text.",
+     "ref": "u09-p2-read",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "According to the researchers, what has the biggest influence on happiness?",
+       "options": [
+        "Money.",
+        "Health.",
+        "Attitude."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "Paragraph 2: people with a positive attitude can be happy even after bad events, while people with health and money can still be unhappy."
+      },
+      {
+       "kind": "mcq",
+       "q": "According to the researchers, who is likely to be happier?",
+       "options": [
+        "People who are active.",
+        "People who don’t have much to do.",
+        "Neither of the above."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Paragraph 3: happy people spend most of their time doing satisfying activities."
+      },
+      {
+       "kind": "mcq",
+       "q": "Why does the text mention a successful company director?",
+       "options": [
+        "To give an example of a happy, active person.",
+        "To show that success at work doesn’t always make you happy.",
+        "To give an example of someone doing a hobby they enjoy."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Paragraph 3: a successful company director may not be happy and might wish she could work on her garden."
+      },
+      {
+       "kind": "mcq",
+       "q": "According to the researchers, who is likely to be happier?",
+       "options": [
+        "People who spend time with friends.",
+        "People who spend time alone.",
+        "Neither of the above."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Paragraph 5: happy people are sociable; people who spend a lot of time alone are more likely to be unhappy."
+      },
+      {
+       "kind": "mcq",
+       "q": "Why does the text mention winning the lottery?",
+       "options": [
+        "To show winning the lottery makes people happy.",
+        "To show winning the lottery makes people unhappy.",
+        "To show winning the lottery doesn’t have much affect on happiness."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "Paragraph 2: lottery winners don’t end up any happier than other people; paragraph 7: the real answer is closer to home."
+      }
+     ],
+     "instruction_fa": "بدون نگاه کردن به متن جواب بده."
+    },
+    {
+     "type": "instruction",
+     "text": "B. Check your answers with a partner. Record your score on page 169.",
+     "fa": "جواب‌ها را با هم‌گروهی‌ات چک کن و نمره‌ات را ثبت کن.",
+     "id": "u09-p2-b07"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Expanding Vocabulary",
+     "id": "u09-p2-b08"
+    },
+    {
+     "type": "exercise",
+     "id": "u09-p2-ex-ev-a",
+     "title": "A. Expanding Vocabulary",
+     "instruction": "Find the verb forms of these nouns in the text.",
+     "ref": "u09-p2-read",
+     "items": [
+      {
+       "kind": "fill",
+       "q": "expectation (par. 1) → ___",
+       "answer": [
+        "expect"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "satisfaction (par. 3) → ___",
+       "answer": [
+        "satisfy"
+       ],
+       "alts": [
+        [
+         "satisfied"
+        ]
+       ],
+       "explain": "The text uses the form “satisfied” (People are most satisfied…); the base verb is satisfy."
+      },
+      {
+       "kind": "fill",
+       "q": "enjoyment (par. 3) → ___",
+       "answer": [
+        "enjoy"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "judgment (par. 4) → ___",
+       "answer": [
+        "judge"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "decision (par. 4) → ___",
+       "answer": [
+        "decide"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "prediction (par. 7) → ___",
+       "answer": [
+        "predict"
+       ],
+       "alts": [
+        [
+         "predicting"
+        ]
+       ],
+       "explain": "The text uses “predicting”; the base verb is predict."
+      }
+     ],
+     "instruction_fa": "شکل فعلی این اسم‌ها را در متن پیدا کن."
+    },
+    {
+     "type": "exercise",
+     "id": "u09-p2-ex-ev-b",
+     "title": "B. Expanding Vocabulary",
+     "instruction": "Fill in the blanks with the correct form of the words from A.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "fill",
+       "q": "I hope you don’t regret your ___ to go to a school that is so far from home.",
+       "answer": [
+        "decision"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "Are you ___ with your job, or are you looking for a career change?",
+       "answer": [
+        "satisfied"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "I’m not psychic, but many of the ___ I’ve made have come true.",
+       "answer": [
+        "predictions"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "Alice did not ___ any visitors, so she turned out the lights and went to bed.",
+       "answer": [
+        "expect"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "Joe really ___ watching the baseball game with his friend yesterday.",
+       "answer": [
+        "enjoyed"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "You shouldn’t make any harsh ___ about your new teacher before you’ve met her.",
+       "answer": [
+        "judgments"
+       ],
+       "alts": [
+        [
+         "judgements"
+        ]
+       ]
+      }
+     ],
+     "instruction_fa": "جاهای خالی را با شکل درست کلمات بخش A پر کن."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What’s Your Opinion?",
+     "id": "u09-p2-b09"
+    },
+    {
+     "type": "exercise",
+     "id": "u09-p2-ex-op-a",
+     "title": "A. What’s Your Opinion?",
+     "instruction": "How often do you do these things? Check (✔) your answers: Often / Sometimes / Not Often.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "I spend time doing things I enjoy.",
+       "model": "Often. I go hiking almost every weekend."
+      },
+      {
+       "kind": "open",
+       "q": "I spend time doing things I don’t really enjoy.",
+       "model": "Sometimes. I have to study subjects I don’t like for my exams."
+      },
+      {
+       "kind": "open",
+       "q": "I spend time with friends.",
+       "model": "Often. We meet after class and talk or play games."
+      },
+      {
+       "kind": "open",
+       "q": "I spend time on my own.",
+       "model": "Sometimes. I like to read or listen to music alone in the evening."
+      },
+      {
+       "kind": "open",
+       "q": "I think about winning the lottery.",
+       "model": "Not often. I prefer to save money and work for my goals."
+      }
+     ],
+     "instruction_fa": "این کارها را چقدر انجام می‌دهی؟ علامت بزن.",
+     "choices": [
+      "Often",
+      "Sometimes",
+      "Not Often"
+     ]
+    },
+    {
+     "type": "exercise",
+     "id": "u09-p2-ex-op-b",
+     "title": "B. Discuss",
+     "instruction": "Discuss your answers with a partner. Give reasons for your answers.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "Discuss your answers with a partner. Give reasons for your answers."
+      }
+     ],
+     "instruction_fa": "جواب‌هایت را با هم‌گروهی‌ات بررسی کن و دلیل بیاور."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Increasing Fluency",
+     "id": "u09-p2-b10"
+    },
+    {
+     "type": "exercise",
+     "id": "u09-p2-ex-if",
+     "title": "Increasing Fluency",
+     "instruction": "Scan the line to find the word on the left. Words may appear more than once. Can you finish in 15 seconds?",
+     "ref": null,
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "full",
+       "options": [
+        "fill",
+        "full",
+        "fall",
+        "fell",
+        "full"
+       ],
+       "answer": [
+        1,
+        4
+       ],
+       "explain": "“full” appears in column b, e.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "happy",
+       "options": [
+        "nappy",
+        "happy",
+        "happy",
+        "sappy",
+        "pappy"
+       ],
+       "answer": [
+        1,
+        2
+       ],
+       "explain": "“happy” appears in column b, c.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "spend",
+       "options": [
+        "spend",
+        "spent",
+        "spell",
+        "spurn",
+        "spend"
+       ],
+       "answer": [
+        0,
+        4
+       ],
+       "explain": "“spend” appears in column a, e.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "than",
+       "options": [
+        "thin",
+        "then",
+        "than",
+        "them",
+        "than"
+       ],
+       "answer": [
+        2,
+        4
+       ],
+       "explain": "“than” appears in column c, e.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "time",
+       "options": [
+        "time",
+        "time",
+        "dime",
+        "lime",
+        "tine"
+       ],
+       "answer": [
+        0,
+        1
+       ],
+       "explain": "“time” appears in column a, b.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "work",
+       "options": [
+        "work",
+        "word",
+        "worm",
+        "wok",
+        "work"
+       ],
+       "answer": [
+        0,
+        4
+       ],
+       "explain": "“work” appears in column a, e.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "still",
+       "options": [
+        "sill",
+        "spill",
+        "still",
+        "sill",
+        "skill"
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "“still” appears in column c.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "health",
+       "options": [
+        "health",
+        "heath",
+        "healed",
+        "health",
+        "stealth"
+       ],
+       "answer": [
+        0,
+        3
+       ],
+       "explain": "“health” appears in column a, d.",
+       "multi": true
+      }
+     ],
+     "instruction_fa": "در هر ردیف کلمه سمت چپ را پیدا کن (ممکن است بیش از یک بار بیاید). ۱۵ ثانیه وقت داری.",
+     "time_limit": 15,
+     "columns": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u09-er",
+   "title": "Extensive Reading 9: Aladdin and the Enchanted Lamp",
+   "kind": "extensive",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 1,
+     "text": "Aladdin and the Enchanted Lamp",
+     "id": "u09-er-b01"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Introduction",
+     "id": "u09-er-b02"
+    },
+    {
+     "type": "instruction",
+     "text": "This extract from an Oxford Bookworms reader gives you the opportunity to read more in English. The more you read, the faster and more fluent you will become. Aladdin and the Enchanted Lamp is set many years ago in a city in Arabia. The story is about a boy named Aladdin. Aladdin and his mother are very poor. One day Aladdin meets a man named Abanazar who says he is his uncle. Abanazar seems very friendly and says he wants to help them. The extract you will read begins with Abanazar asking Aladdin to go with him on a trip outside the city. Is Abanazar really as friendly as he seems?",
+     "fa": "معرفی داستان علاءالدین و چراغ جادو: ابنازار ادعا می‌کند عموی علاءالدین است.",
+     "id": "u09-er-b03"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading",
+     "id": "u09-er-b04"
+    },
+    {
+     "type": "exercise",
+     "id": "u09-er-ex-br-a",
+     "title": "A. Before Reading",
+     "instruction": "What do you think will happen in the extract? Check (✔) your answers.",
+     "ref": "u09-er-read",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "Which things happen in the extract? (Check all that happen.)",
+       "options": [
+        "Abanazar and Aladdin become good friends.",
+        "Abanazar makes Aladdin find something for him.",
+        "Abanazar shuts Aladdin in a dark place in the ground.",
+        "Abanazar gives Aladdin something that will make him rich."
+       ],
+       "answer": [
+        1,
+        2
+       ],
+       "explain": "Abanazar sends Aladdin under the ground to find the lamp, and when Aladdin won’t give it to him, he closes the stone over him. The ring he gives Aladdin is to protect him, not to make him rich."
+      }
+     ],
+     "instruction_fa": "فکر می‌کنی در این بخش چه اتفاقی می‌افتد؟ علامت بزن."
+    },
+    {
+     "type": "instruction",
+     "text": "B. Now read the extract to see what happens.",
+     "fa": "حالا متن را بخوان تا ببینی چه می‌شود.",
+     "id": "u09-er-b05"
+    },
+    {
+     "type": "reading",
+     "title": "Aladdin and the Enchanted Lamp",
+     "words": 765,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "“You are very good to me, Uncle,” Aladdin said."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "Abanazar smiled.",
+        "“But of course,” he said.",
+        "“You are my brother’s son.",
+        "Now, let us leave the city and go up into the hills.",
+        "There is something wonderful there, and you must see it.”"
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "They left the gardens, walked past the Sultan’s palace, and out of the city up into the hills.",
+        "They walked for a long time, and Aladdin began to feel tired."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "“It’s not far now,” said Abanazar.",
+        "“We’re going to see a beautiful garden—more beautiful than the garden of the Sultan’s palace.”"
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "At last Abanazar stopped.",
+        "“Here we are,” he said."
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "Aladdin looked, but he could see no gardens on the hills.",
+        "“Where is this garden, Uncle?” he said."
+       ]
+      },
+      {
+       "n": 7,
+       "sentences": [
+        "“First we must make a fire,” said Abanazar."
+       ]
+      },
+      {
+       "n": 8,
+       "sentences": [
+        "Aladdin did not understand, but he made a fire for his uncle on the ground.",
+        "Then Abanazar took some powder out of a small box, and put it on the fire.",
+        "He closed his eyes and said, “Abracadabra!”"
+       ]
+      },
+      {
+       "n": 9,
+       "sentences": [
+        "At once, the sky went dark.",
+        "Black smoke came from the fire, and the ground under the fire began to open.",
+        "Then the smoke went away, and in the ground there was now a big white stone with a ring in it."
+       ]
+      },
+      {
+       "n": 10,
+       "sentences": [
+        "Aladdin was very afraid.",
+        "He began to run away, but Abanazar took his arm and hit him on the head."
+       ]
+      },
+      {
+       "n": 11,
+       "sentences": [
+        "For a minute or two Aladdin could not speak or move.",
+        "Then he cried, “Why did you do that, Uncle?”"
+       ]
+      },
+      {
+       "n": 12,
+       "sentences": [
+        "“You must be a man now, not a child,” said Abanazar.",
+        "“I am your father’s brother, and you must obey me.",
+        "Don’t be afraid.",
+        "In a short time you’re going to be a rich man.",
+        "Now, listen carefully.”",
+        "He took Aladdin’s hand.",
+        "“Only you can move this stone.",
+        "Put your hand on the ring and say your name and your father’s name.”"
+       ]
+      },
+      {
+       "n": 13,
+       "sentences": [
+        "Very afraid, Aladdin put his hand on the ring.",
+        "It was not hot, but very cold.",
+        "“I am Aladdin, son of Mustafa,” he said.",
+        "The stone moved easily, and now Aladdin could see stairs under the ground."
+       ]
+      },
+      {
+       "n": 14,
+       "sentences": [
+        "“Go down those stairs,” Abanazar said, “and then through four big rooms.",
+        "In the last room there is a door into a garden, and under one of the trees there is a lamp.",
+        "You can take some fruit from the trees, but first you must find the lamp.",
+        "Bring the lamp to me.”"
+       ]
+      },
+      {
+       "n": 15,
+       "sentences": [
+        "“Please come with me, Uncle!” Aladdin said."
+       ]
+      },
+      {
+       "n": 16,
+       "sentences": [
+        "“No.",
+        "Only you can do this, my boy.”",
+        "Abanazar took a gold ring off his finger and gave it to Aladdin.",
+        "“This ring is magic and can protect you,” he said.",
+        "“Be careful, and bring me the lamp quickly!”"
+       ]
+      },
+      {
+       "n": 17,
+       "sentences": [
+        "Aladdin put the ring on the little finger of his left hand and began to go down the stairs.",
+        "It was dark and he was afraid, but he was more afraid of Abanazar."
+       ]
+      },
+      {
+       "n": 18,
+       "sentences": [
+        "And Aladdin was right to be afraid, because Abanazar was not his uncle.",
+        "He was a magician from Morocco, and he wanted this lamp very much.",
+        "It was a magic lamp, and only a poor boy from the city could get it for him—a boy named Aladdin."
+       ]
+      },
+      {
+       "n": 19,
+       "sentences": [
+        "Aladdin went down a hundred stairs and into the first room.",
+        "Down here, it was not dark and he went quickly through the rooms to the door into the garden.",
+        "There were trees in the garden with beautiful fruit of different colors—white, red, green, and yellow."
+       ]
+      },
+      {
+       "n": 20,
+       "sentences": [
+        "He soon found the lamp, under one of the trees.",
+        "“Why does my uncle want this dirty old lamp?” he thought.",
+        "He put it in his pocket.",
+        "Then he began to take fruit from the trees, and to put it in every pocket of his coat.",
+        "After that he went back to the stairs and began to go up.",
+        "Soon he could see Abanazar and the blue sky."
+       ]
+      },
+      {
+       "n": 21,
+       "sentences": [
+        "“Give the lamp to me,” Abanazar said, and put out his hand.",
+        "“Quickly, boy, the lamp!”"
+       ]
+      },
+      {
+       "n": 22,
+       "sentences": [
+        "Aladdin could not get the lamp out of his pocket because it was under the fruit.",
+        "He looked at Abanazar’s angry face and was afraid."
+       ]
+      },
+      {
+       "n": 23,
+       "sentences": [
+        "“First help me out, then you can have the lamp,” he said.",
+        "“Please, Uncle!”"
+       ]
+      },
+      {
+       "n": 24,
+       "sentences": [
+        "“First the lamp,” cried Abanazar.",
+        "“Give me the lamp!”"
+       ]
+      },
+      {
+       "n": 25,
+       "sentences": [
+        "“No!” Aladdin said."
+       ]
+      },
+      {
+       "n": 26,
+       "sentences": [
+        "“You good-for-nothing!",
+        "You dog!",
+        "You and the lamp can stay down there!”",
+        "Angrily, Abanazar ran to the fire and put more powder on it.",
+        "“Abracadabra!” he called."
+       ]
+      },
+      {
+       "n": 27,
+       "sentences": [
+        "The big white stone moved again, and now Aladdin could not see the sky.",
+        "He was in the dark, under the ground, and could not get out."
+       ]
+      }
+     ],
+     "numbered": false,
+     "source": "Extract from Aladdin and the Enchanted Lamp, retold by Judith Dean, for the Oxford Bookworms Library, Oxford University Press.",
+     "audio": "CD 2 Track 10",
+     "id": "u09-er-read"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "After Reading",
+     "id": "u09-er-b07"
+    },
+    {
+     "type": "exercise",
+     "id": "u09-er-ex-ar",
+     "title": "After Reading",
+     "instruction": "Answer the questions.",
+     "ref": "u09-er-read",
+     "items": [
+      {
+       "kind": "open",
+       "q": "Who is Abanazar?",
+       "model": "He is a magician from Morocco. He says he is Aladdin’s uncle, but he is not.",
+       "keywords": [
+        "magician",
+        "Morocco",
+        "not his uncle"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "What did Abanazar put on the fire?",
+       "model": "He put some powder from a small box on the fire.",
+       "keywords": [
+        "powder"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "What did Aladdin see in the garden?",
+       "model": "He saw trees with beautiful fruit of different colors—white, red, green, and yellow—and he found the lamp under one of the trees.",
+       "keywords": [
+        "trees",
+        "fruit",
+        "lamp"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "Did Aladdin give Abanazar the lamp?",
+       "model": "No, he didn’t. The lamp was under the fruit in his pocket, and he wanted Abanazar to help him out first.",
+       "keywords": [
+        "no"
+       ]
+      }
+     ],
+     "instruction_fa": "به سوال‌ها جواب بده."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Thinking About the Story",
+     "id": "u09-er-b08"
+    },
+    {
+     "type": "exercise",
+     "id": "u09-er-ex-ts",
+     "title": "Thinking About the Story",
+     "instruction": "Answer the questions.",
+     "ref": "u09-er-read",
+     "items": [
+      {
+       "kind": "open",
+       "q": "Did you enjoy reading the extract? Do you want to read more about Aladdin?",
+       "model": "Yes, I enjoyed it. I want to read more because I want to know what the magic lamp can do."
+      },
+      {
+       "kind": "open",
+       "q": "Do you like Abanazar? Why or why not?",
+       "model": "No, I don’t. He lies to Aladdin, he hits him, and then he leaves him under the ground."
+      },
+      {
+       "kind": "open",
+       "q": "Do you think Aladdin will get out of the cave?",
+       "model": "Yes, I think he will. He has the magic ring and the magic lamp, so maybe they will help him."
+      }
+     ],
+     "instruction_fa": "به سوال‌ها جواب بده."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Timed Repeated Reading",
+     "id": "u09-er-b09"
+    },
+    {
+     "type": "exercise",
+     "id": "u09-er-ex-trr",
+     "title": "Timed Repeated Reading",
+     "instruction": "How many words can you read in one minute? Follow the instructions to practice increasing your reading speed.",
+     "ref": "u09-er-read",
+     "items": [
+      {
+       "kind": "note",
+       "q": "Time yourself. Read the extract for one minute. When you stop, underline the last word you read and write “first” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Go back to the beginning of the extract. Read again for one minute. Try to read faster this time. When you stop, underline the last word you read and write “second” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Go back to the beginning of the extract. Read again for one minute. Try to read even faster this time. When you stop, underline the last word you read and write “third” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Count the number of words you read each time. Record the three numbers on the Timed Repeated Reading Chart on page 169."
+      }
+     ],
+     "instruction_fa": "در یک دقیقه چند کلمه می‌توانی بخوانی؟ طبق دستور تمرین کن."
+    },
+    {
+     "type": "chart",
+     "title": "Timed Repeated Reading Chart",
+     "note": "Record your three reading counts on the chart on page 169.",
+     "id": "u09-er-b10"
+    }
+   ]
+  }
+ ],
+ "pdf_pages": [
+  119,
+  132
+ ]
+}

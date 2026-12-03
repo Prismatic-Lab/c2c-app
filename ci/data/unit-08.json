@@ -1,0 +1,1652 @@
+{
+ "schema": 1,
+ "id": "unit-08",
+ "number": 8,
+ "title": "Looking Good",
+ "pages": [
+  99,
+  112
+ ],
+ "sections": [
+  {
+   "id": "u08-in",
+   "title": "Unit 8: Looking Good",
+   "kind": "intro",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 1,
+     "text": "Looking Good",
+     "id": "u08-in-b01"
+    },
+    {
+     "type": "skill",
+     "title": "Reading Strategies",
+     "text": "Comprehension: Recognizing Points of View\nFluency: Scanning",
+     "id": "u08-in-b02"
+    },
+    {
+     "type": "exercise",
+     "id": "u08-in-ex-a",
+     "title": "Discuss the questions.",
+     "instruction": "Discuss the questions. (Look at the photograph of different people.)",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Which person in the photograph do you think is most attractive?",
+       "model": "I think the woman with the big smile is the most attractive. She looks happy and friendly."
+      },
+      {
+       "kind": "open",
+       "q": "Which person do you think is least attractive?",
+       "model": "It is hard to say. Everyone looks nice in a different way, so I don’t want to choose one."
+      }
+     ],
+     "instruction_fa": "درباره سوال‌ها گفتگو کن."
+    },
+    {
+     "type": "instruction",
+     "text": "This unit is about what “looking good” means to people. In Part 1 you will read about one idea of beauty. In Part 2 you will read letters in a magazine advice column. The unit is followed by Extensive Reading 8, which is an extract from a book called The Elephant Man. It is about a man who has a difficult life because of the way he looks.",
+     "fa": "معرفی درس: «خوب به نظر رسیدن» و زیبایی.",
+     "id": "u08-in-b03"
+    }
+   ]
+  },
+  {
+   "id": "u08-p1",
+   "title": "Part 1: The Thin Line Between Beauty and Health",
+   "kind": "part1",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 1,
+     "text": "The Thin Line Between Beauty and Health",
+     "id": "u08-p1-b01"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading",
+     "id": "u08-p1-b02"
+    },
+    {
+     "type": "exercise",
+     "id": "u08-p1-ex-br",
+     "title": "Before Reading",
+     "instruction": "Read these opinions. Check (✔) any you agree with.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "You have to be thin to be beautiful.",
+       "model": "I don’t agree. People can be beautiful at many different sizes."
+      },
+      {
+       "kind": "open",
+       "q": "Being very thin is unhealthy.",
+       "model": "I agree. If you are too thin, your body doesn’t get enough food and energy."
+      },
+      {
+       "kind": "open",
+       "q": "Plump women are beautiful.",
+       "model": "I agree. Some plump women are very beautiful. Beauty is not about weight."
+      }
+     ],
+     "instruction_fa": "این نظرها را بخوان و هر کدام را که قبول داری علامت بزن.",
+     "choices": [
+      "Agree"
+     ]
+    },
+    {
+     "type": "skill",
+     "title": "Comprehension Strategy: Recognizing Points of View",
+     "text": "A point of view is an opinion. In some texts, the writer expresses his or her own opinion. In others, the writer summarizes other people’s points of view instead. Look for words like according to, says, believes, and thinks.",
+     "id": "u08-p1-b03"
+    },
+    {
+     "type": "exercise",
+     "id": "u08-p1-ex-a",
+     "title": "A. Recognizing Points of View",
+     "instruction": "Read the text. Use the strategy to match the people with the opinions 1–3 above. There is one extra person.",
+     "ref": "u08-p1-read",
+     "items": [
+      {
+       "kind": "match",
+       "left": [
+        "a. doctors",
+        "b. the author of the article",
+        "c. people who make advertisements",
+        "d. people in some African cultures"
+       ],
+       "right": [
+        "1. You have to be thin to be beautiful.",
+        "2. Being very thin is unhealthy.",
+        "3. Plump women are beautiful.",
+        "— (extra person: no opinion from 1–3)"
+       ],
+       "answer": [
+        1,
+        3,
+        0,
+        2
+       ],
+       "q": "Match each person with an opinion. One person is extra."
+      }
+     ],
+     "instruction_fa": "متن را بخوان و هر گروه را به یکی از نظرهای ۱ تا ۳ وصل کن. یک مورد اضافه است.",
+     "explain": "Doctors say people who diet a lot have poor health (opinion 2). Advertisements show thin models and sell the idea “to be thin is to be beautiful” (opinion 1). In many African countries people see plump women as beautiful (opinion 3). The author mostly reports other people’s views, so the author is the extra person."
+    },
+    {
+     "type": "instruction",
+     "text": "B. Read the text again and answer the questions that follow.",
+     "fa": "متن را دوباره بخوان و به سوال‌های بعدی جواب بده.",
+     "id": "u08-p1-b04"
+    },
+    {
+     "type": "reading",
+     "title": "The Thin Line Between Beauty and Health",
+     "words": 421,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "They look nothing like ordinary people, and yet their images are everywhere.",
+        "“They” are fashion models.",
+        "They are on the covers of magazines and on TV.",
+        "They are on advertising posters and in newspapers.",
+        "They may be selling anything from cell phones to cosmetics.",
+        "However, they are also selling something else.",
+        "They are selling one particular idea of beauty, the idea that “to be thin is to be beautiful”."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "In the West, female models are now thinner than ever before.",
+        "In the United States, fashion models now weigh 23 percent less than the average woman.",
+        "Twenty years ago, this figure was just eight percent.",
+        "In Asia, too, there is a trend toward thin models.",
+        "One newspaper looked at the winners of a Korean beauty contest since 1975.",
+        "It found that each year, the winner was taller and thinner than the year before.",
+        "This idea of beauty is a big change from the past.",
+        "Until the 1970s in Korea, plump women were seen as healthy and attractive."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "The idea that thin is beautiful used to be mainly connected with wealthy, Western societies.",
+        "In the last 50 years, the international media has spread this idea around the world.",
+        "From New York to Tokyo, magazines and advertisements show photos of thin models.",
+        "These images seem to be having a big impact on how women see themselves.",
+        "One recent survey looked at women from 10 different countries.",
+        "They included Brazil, Argentina, Japan, and the United States.",
+        "A third of the women were not happy with their weight.",
+        "Even women of a healthy weight wanted to be thinner.",
+        "In 1994, a study found that 90 percent of Korean high school girls of normal weight thought they were too fat."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "Many women of normal weight are on diets to be thinner.",
+        "Doctors worry that they are harming their health.",
+        "They say people who diet a lot are more likely to have poor health and be depressed.",
+        "The look that they are aiming for is unhealthy.",
+        "Photos in magazines are often altered to make the models look even thinner than they are.",
+        "No one in real life—not even the models—can look like the magazine images."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "Not all cultures think thin is beautiful.",
+        "In many African countries, people traditionally see plump women as beautiful.",
+        "In some parts of Nigeria, women go to special houses before they get married.",
+        "There, they eat more to put on weight for their wedding day.",
+        "But how long will it be before even in these areas, women start wanting to be thin?"
+       ]
+      }
+     ],
+     "audio": "CD 2 Track 5",
+     "bold": [
+      "images",
+      "cosmetics",
+      "particular",
+      "plump",
+      "depressed",
+      "altered"
+     ],
+     "id": "u08-p1-read"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Checking Comprehension",
+     "id": "u08-p1-b06"
+    },
+    {
+     "type": "exercise",
+     "id": "u08-p1-ex-cc-a",
+     "title": "A. Checking Comprehension",
+     "instruction": "Complete the sentences.",
+     "ref": "u08-p1-read",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "In the last 50 years, ___",
+       "options": [
+        "Western societies have changed their idea of beauty.",
+        "a growing number of cultures see plump women as beautiful.",
+        "a growing number of cultures share the same idea about beauty."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "Paragraph 3: in the last 50 years the international media has spread the idea that thin is beautiful around the world."
+      },
+      {
+       "kind": "mcq",
+       "q": "Twenty years ago, fashion models in the United States ___",
+       "options": [
+        "weighed the same amount as the average woman.",
+        "weren’t as thin as they are today.",
+        "weighed the same amount as they do today."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Paragraph 2: models now weigh 23 percent less than the average woman; twenty years ago it was just eight percent less."
+      },
+      {
+       "kind": "mcq",
+       "q": "Many women of normal weight go on diets to lose weight ___",
+       "options": [
+        "because they are influenced by pictures in the media.",
+        "because they want to become models.",
+        "for health reasons."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Paragraph 3: images of thin models in magazines and advertisements have a big impact on how women see themselves."
+      },
+      {
+       "kind": "mcq",
+       "q": "Doctors say that going on diets to lose weight ___",
+       "options": [
+        "is healthy.",
+        "is unhealthy.",
+        "is unhealthy for people who are normal weight."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "Paragraph 4: doctors worry that women of normal weight who diet are harming their health."
+      },
+      {
+       "kind": "mcq",
+       "q": "Many photos in magazines ___",
+       "options": [
+        "show what normal women really look like.",
+        "show what models really look like.",
+        "don’t show what models really look like."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "Paragraph 4: photos are altered to make models look even thinner; not even the models look like the images."
+      },
+      {
+       "kind": "mcq",
+       "q": "Cultures that see plump women as beautiful include ___",
+       "options": [
+        "some parts of Nigeria.",
+        "Western countries.",
+        "Brazil."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Paragraph 5: in some parts of Nigeria women eat more to put on weight before their wedding."
+      }
+     ],
+     "instruction_fa": "جمله‌ها را کامل کن."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Looking at Vocabulary in Context",
+     "id": "u08-p1-b07"
+    },
+    {
+     "type": "exercise",
+     "id": "u08-p1-ex-v-a",
+     "title": "A. Vocabulary in Context",
+     "instruction": "Find the words in bold in the text. For each line, circle the word that does not belong.",
+     "ref": "u08-p1-read",
+     "items": [
+      {
+       "kind": "odd",
+       "q": "images (par. 1)",
+       "options": [
+        "pictures",
+        "photos",
+        "ideas"
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "Images are pictures or photos, not ideas."
+      },
+      {
+       "kind": "odd",
+       "q": "cosmetics (par. 1)",
+       "options": [
+        "makeup",
+        "clothes",
+        "toiletries"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Cosmetics are makeup and toiletries, not clothes."
+      },
+      {
+       "kind": "odd",
+       "q": "particular (par. 1)",
+       "options": [
+        "specific",
+        "exact",
+        "general"
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "Particular means specific or exact; general is the opposite."
+      },
+      {
+       "kind": "odd",
+       "q": "plump (par. 2)",
+       "options": [
+        "slim",
+        "fat",
+        "heavy"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Plump means a little fat or heavy; slim is the opposite."
+      },
+      {
+       "kind": "odd",
+       "q": "depressed (par. 4)",
+       "options": [
+        "unhappy",
+        "happy",
+        "sad"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Depressed means unhappy or sad."
+      },
+      {
+       "kind": "odd",
+       "q": "altered (par. 4)",
+       "options": [
+        "changed",
+        "affected",
+        "unchanged"
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "Altered means changed; unchanged is the opposite."
+      }
+     ],
+     "instruction_fa": "کلمات پررنگ را در متن پیدا کن؛ در هر ردیف کلمه‌ای را که جور نیست انتخاب کن."
+    },
+    {
+     "type": "exercise",
+     "id": "u08-p1-ex-v-b",
+     "title": "B. Vocabulary in Context",
+     "instruction": "Fill in the blanks with the words in bold from A. Be sure to use the correct forms.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "fill",
+       "q": "I don’t watch movies with sad endings because they make me feel ___ .",
+       "answer": [
+        "depressed"
+       ],
+       "bank": [
+        "images",
+        "cosmetics",
+        "particular",
+        "plump",
+        "depressed",
+        "altered"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "The ___ on flat screen TVs are clearer than on older TVs.",
+       "answer": [
+        "images"
+       ],
+       "bank": [
+        "images",
+        "cosmetics",
+        "particular",
+        "plump",
+        "depressed",
+        "altered"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "The police say the man tried to ___ his appearance by dying his hair.",
+       "answer": [
+        "alter"
+       ],
+       "bank": [
+        "images",
+        "cosmetics",
+        "particular",
+        "plump",
+        "depressed",
+        "altered"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "I won’t use ___ that have been tested on animals.",
+       "answer": [
+        "cosmetics"
+       ],
+       "bank": [
+        "images",
+        "cosmetics",
+        "particular",
+        "plump",
+        "depressed",
+        "altered"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "When I was a child I was quite ___ , but my brother was really thin.",
+       "answer": [
+        "plump"
+       ],
+       "bank": [
+        "images",
+        "cosmetics",
+        "particular",
+        "plump",
+        "depressed",
+        "altered"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "I like most of Paul Auster’s novels, but I didn’t enjoy that ___ one.",
+       "answer": [
+        "particular"
+       ],
+       "bank": [
+        "images",
+        "cosmetics",
+        "particular",
+        "plump",
+        "depressed",
+        "altered"
+       ]
+      }
+     ],
+     "instruction_fa": "جاهای خالی را با کلمات پررنگ بخش A پر کن؛ شکل درست را به کار ببر."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What’s Your Opinion?",
+     "id": "u08-p1-b08"
+    },
+    {
+     "type": "exercise",
+     "id": "u08-p1-ex-op-a",
+     "title": "A. What’s Your Opinion?",
+     "instruction": "Do you agree or disagree with the statements? Check (✔) your answers: Agree / Disagree / Not Sure.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "I think images in the media have some effect on me.",
+       "model": "Agree. When I see fit people on Instagram, I want to go to the gym more."
+      },
+      {
+       "kind": "open",
+       "q": "I don’t think images in the media have any effect on me.",
+       "model": "Disagree. I think everyone is a little affected by what they see every day."
+      },
+      {
+       "kind": "open",
+       "q": "I think it’s OK for advertisements to use pictures of thin models.",
+       "model": "Not sure. It’s OK sometimes, but not if the photos are changed to make them look too thin."
+      },
+      {
+       "kind": "open",
+       "q": "I think more advertisements should use pictures of normal women.",
+       "model": "Agree. Normal people would feel better about themselves."
+      },
+      {
+       "kind": "open",
+       "q": "I know lots of people who are on diets to lose weight.",
+       "model": "Agree. Many of my friends and my sister are always on a diet."
+      }
+     ],
+     "instruction_fa": "با جمله‌ها موافقی یا مخالف؟ علامت بزن.",
+     "choices": [
+      "Agree",
+      "Disagree",
+      "Not Sure"
+     ]
+    },
+    {
+     "type": "exercise",
+     "id": "u08-p1-ex-op-b",
+     "title": "B. Discuss",
+     "instruction": "Discuss your answers with a partner. Give reasons for your answers.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "Discuss your answers with a partner. Give reasons for your answers."
+      }
+     ],
+     "instruction_fa": "جواب‌هایت را با هم‌گروهی‌ات بررسی کن و دلیل بیاور."
+    }
+   ]
+  },
+  {
+   "id": "u08-p2",
+   "title": "Part 2: Just Ask!",
+   "kind": "part2",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 1,
+     "text": "Just Ask!",
+     "id": "u08-p2-b01"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading",
+     "id": "u08-p2-b02"
+    },
+    {
+     "type": "exercise",
+     "id": "u08-p2-ex-br",
+     "title": "Before Reading",
+     "instruction": "Which of these things is most important in a partner? Number them from 1 (most important) to 4 (least important).",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Number these from 1 (most important) to 4 (least important): good looks, an outgoing personality, a sense of humor, being a good listener.",
+       "model": "1 being a good listener, 2 a sense of humor, 3 an outgoing personality, 4 good looks. I think a good listener makes a relationship strong."
+      }
+     ],
+     "instruction_fa": "کدام ویژگی در یک شریک زندگی مهم‌تر است؟ از ۱ تا ۴ شماره بزن."
+    },
+    {
+     "type": "skill",
+     "title": "Fluency Strategy: Scanning",
+     "text": "Scanning is searching very fast for specific information—a fact, a number, a word, a phrase. Make a clear picture in your mind of the information you are looking for. Move your eyes quickly across the text. Don’t read every word. When you find the information, stop and read the sentence.",
+     "id": "u08-p2-b03"
+    },
+    {
+     "type": "exercise",
+     "id": "u08-p2-ex-a",
+     "title": "A. Scanning",
+     "instruction": "Read the statements and guess whether they are made by Jon (J) or Ms. Hope (H). Then scan the text to check.",
+     "ref": "u08-p2-read",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "I need your help.",
+       "options": [
+        "Jon (J)",
+        "Ms. Hope (H)"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Jon writes in paragraph 1: “I am a 19-year-old university student, and I need your help.”"
+      },
+      {
+       "kind": "mcq",
+       "q": "Lots of people don’t care about movie star looks.",
+       "options": [
+        "Jon (J)",
+        "Ms. Hope (H)"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Ms. Hope says this in her answer (paragraph 5)."
+      },
+      {
+       "kind": "mcq",
+       "q": "Girls like boys who are confident and good-looking.",
+       "options": [
+        "Jon (J)",
+        "Ms. Hope (H)"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Jon says this about his best friend (paragraph 3)."
+      },
+      {
+       "kind": "mcq",
+       "q": "It’s important to be a good listener.",
+       "options": [
+        "Jon (J)",
+        "Ms. Hope (H)"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Ms. Hope says this in paragraph 6."
+      }
+     ],
+     "instruction_fa": "حدس بزن هر جمله را جان (J) گفته یا خانم هوپ (H)؛ بعد متن را سریع نگاه کن."
+    },
+    {
+     "type": "instruction",
+     "text": "B. Read the whole text quickly. Record your reading time below and in the chart on page 169.",
+     "fa": "متن را سریع بخوان و زمان خواندنت را ثبت کن.",
+     "id": "u08-p2-b04"
+    },
+    {
+     "type": "reading",
+     "title": "Just Ask!",
+     "words": 430,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "Dear Ms. Hope,",
+        "I am a 19-year-old university student, and I need your help.",
+        "I have been going out with girl for two months.",
+        "We have a great relationship.",
+        "We share the same sense of humor and have a lot in common.",
+        "She seems to like me, and I’m crazy about her.",
+        "There is only one problem.",
+        "She thinks it is strange that I still haven’t introduced her to my best friend."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "The trouble is, I am worried that when she meets him, she will like him better than me.",
+        "I know it sounds ridiculous, but all the girls try to catch his eye.",
+        "He is tall and very good-looking.",
+        "People say he looks like a movie star.",
+        "He’s also funny and much more outgoing than I am.",
+        "I know he would never try to steal my friend or anything, I’m just worried that she’ll prefer him, and she’ll lose interest in me."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "I’m not very good-looking.",
+        "For one thing, my skin hasn’t been too good recently, so I don’t feel very confident about my appearance.",
+        "Also, I’m pretty short, and I wear glasses.",
+        "I’m quite shy and quiet in social situations.",
+        "In the past, when my friend and I have been out together, he is the one who does all the talking.",
+        "Girls like boys who are confident and good-looking, so they all really like him."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "I don’t know what to do.",
+        "I really like this girl, and I don’t want her to break up with me.",
+        "Can you help?",
+        "— Jon"
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "Dear Jon,",
+        "It sounds like you and your friend are made for each other.",
+        "What you need is some self-confidence.",
+        "You say this girl likes you and that you have a good relationship.",
+        "She is obviously happy with you the way you are.",
+        "Lots of people don’t care about movie star looks.",
+        "Not everyone agrees on the definition of what makes a man good-looking.",
+        "Some people prefer short men.",
+        "And by the way, what’s wrong with glasses?",
+        "Many people say glasses make you look intelligent."
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "In any case, looks certainly aren’t everything.",
+        "I’m sure there are many things about you that your friend finds attractive.",
+        "She might like the fact that you are shy.",
+        "Not everyone wants someone who talks all the time.",
+        "It’s important to be a good listener to others—it sounds like you’re good at that."
+       ]
+      },
+      {
+       "n": 7,
+       "sentences": [
+        "It’s time to introduce your friend to each other.",
+        "So go ahead.",
+        "Get in touch with your friend and plan a meeting.",
+        "Who knows, your friend may like you even more after she meets your talkative friend!",
+        "— Ms. Hope"
+       ]
+      }
+     ],
+     "audio": "CD 2 Track 6",
+     "timed": true,
+     "subtitle": "Ms. Hope answers all of your questions on life and love",
+     "bold": [
+      "going out",
+      "crazy about",
+      "catch his eye",
+      "break up",
+      "made for each other",
+      "get in touch"
+     ],
+     "note": "Text kept as printed in this edition (e.g. “going out with girl”, “your friend” for girlfriend).",
+     "id": "u08-p2-read"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Checking Fluency and Comprehension",
+     "id": "u08-p2-b06"
+    },
+    {
+     "type": "exercise",
+     "id": "u08-p2-ex-cf-a",
+     "title": "A. Checking Fluency and Comprehension",
+     "instruction": "Complete the sentences. Do not look back at the text.",
+     "ref": "u08-p2-read",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "Jon wrote the letter because ___",
+       "options": [
+        "he wants advice.",
+        "he wants to meet Ms. Hope."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "He writes to an advice column and asks “Can you help?”"
+      },
+      {
+       "kind": "mcq",
+       "q": "Jon is not very happy about his ___",
+       "options": [
+        "relationship with his friend.",
+        "appearance."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "He says he has a great relationship, but he doesn’t feel confident about his appearance (skin, height, glasses)."
+      },
+      {
+       "kind": "mcq",
+       "q": "Ms. Hope tells Jon he should ___",
+       "options": [
+        "change his appearance.",
+        "introduce his friend to each other"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Paragraph 7: “It’s time to introduce your friend to each other… plan a meeting.”"
+      },
+      {
+       "kind": "mcq",
+       "q": "Ms. Hope thinks Jon should be more ___",
+       "options": [
+        "self-confident.",
+        "talkative and outgoing."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Paragraph 5: “What you need is some self-confidence.” She says being shy and a good listener is fine."
+      }
+     ],
+     "instruction_fa": "بدون نگاه کردن به متن جمله‌ها را کامل کن."
+    },
+    {
+     "type": "instruction",
+     "text": "B. Check your answers with a partner. Record your score on page 169.",
+     "fa": "جواب‌ها را با هم‌گروهی‌ات چک کن و نمره‌ات را ثبت کن.",
+     "id": "u08-p2-b07"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Expanding Vocabulary",
+     "id": "u08-p2-b08"
+    },
+    {
+     "type": "skill",
+     "title": "Idioms",
+     "text": "When certain words are used together in a phrase, they take on a new meaning. These phrases are called idioms.",
+     "id": "u08-p2-b09"
+    },
+    {
+     "type": "exercise",
+     "id": "u08-p2-ex-ev-a",
+     "title": "A. Expanding Vocabulary: Idioms",
+     "instruction": "Find the idioms in bold in the text. Then match the halves of the definitions.",
+     "ref": "u08-p2-read",
+     "items": [
+      {
+       "kind": "match",
+       "left": [
+        "1. If you are going out with someone (par. 1),",
+        "2. If you are crazy about someone (par. 1),",
+        "3. If you catch someone’s eye (par. 2),",
+        "4. If you break up with someone (par. 4),",
+        "5. If you are made for each other (par. 5),",
+        "6. If you get in touch with someone (par. 7),"
+       ],
+       "right": [
+        "a. you contact them by phone or email.",
+        "b. you love them very much.",
+        "c. you attract someone’s attention.",
+        "d. you are a well-matched couple.",
+        "e. you stop having a relationship with them.",
+        "f. you have a relationship with them as girlfriend or boyfriend."
+       ],
+       "answer": [
+        5,
+        1,
+        2,
+        4,
+        3,
+        0
+       ]
+      }
+     ],
+     "instruction_fa": "اصطلاح‌های پررنگ را در متن پیدا کن و دو نیمه تعریف‌ها را به هم وصل کن."
+    },
+    {
+     "type": "exercise",
+     "id": "u08-p2-ex-ev-b",
+     "title": "B. Expanding Vocabulary",
+     "instruction": "Fill in the blanks with the words in bold from A. Use the correct forms.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "fill",
+       "q": "The first time I saw Tom, he was waiting at the bus stop. He (1) ___ my ___ because he looked so happy.",
+       "answer": [
+        "caught",
+        "eye"
+       ],
+       "bank": [
+        "catch someone’s eye",
+        "get in touch",
+        "go out",
+        "be crazy about",
+        "be made for",
+        "break up"
+       ],
+       "explain": "This one is done as an example in the book."
+      },
+      {
+       "kind": "fill",
+       "q": "I asked him the time, we started chatting, and after a while we exchanged phone numbers. He (2) ___ with me the next day, and we arranged to meet.",
+       "answer": [
+        "got in touch"
+       ],
+       "bank": [
+        "catch someone’s eye",
+        "get in touch",
+        "go out",
+        "be crazy about",
+        "be made for",
+        "break up"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "Soon we started (3) ___ with each other.",
+       "answer": [
+        "going out"
+       ],
+       "bank": [
+        "catch someone’s eye",
+        "get in touch",
+        "go out",
+        "be crazy about",
+        "be made for",
+        "break up"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "I was completely in love with him, and he said he was (4) ___ me.",
+       "answer": [
+        "crazy about"
+       ],
+       "bank": [
+        "catch someone’s eye",
+        "get in touch",
+        "go out",
+        "be crazy about",
+        "be made for",
+        "break up"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "All my friends said we were (5) ___ each other.",
+       "answer": [
+        "made for"
+       ],
+       "bank": [
+        "catch someone’s eye",
+        "get in touch",
+        "go out",
+        "be crazy about",
+        "be made for",
+        "break up"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "One day he told me he wanted to ask me something important. For some reason I was suddenly scared he was going to (6) ___ with me, but he asked me to marry him!",
+       "answer": [
+        "break up"
+       ],
+       "bank": [
+        "catch someone’s eye",
+        "get in touch",
+        "go out",
+        "be crazy about",
+        "be made for",
+        "break up"
+       ]
+      }
+     ],
+     "instruction_fa": "جاهای خالی را با اصطلاح‌های بخش A پر کن؛ شکل درست را به کار ببر."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "What’s Your Opinion?",
+     "id": "u08-p2-b10"
+    },
+    {
+     "type": "exercise",
+     "id": "u08-p2-ex-op-a",
+     "title": "A. What’s Your Opinion?",
+     "instruction": "Do you agree or disagree with the statements? Check (✔) your answers: Agree / Disagree / Not Sure.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "I don’t think Jon should worry so much about his looks.",
+       "model": "Agree. His girlfriend already likes him the way he is."
+      },
+      {
+       "kind": "open",
+       "q": "I think Jon should try wearing contact lenses instead of glasses.",
+       "model": "Disagree. Glasses are fine, and they can make you look intelligent."
+      },
+      {
+       "kind": "open",
+       "q": "I think Jon should try to be more talkative.",
+       "model": "Not sure. He can talk a little more, but being a good listener is also good."
+      },
+      {
+       "kind": "open",
+       "q": "I think Jon should talk to his friend about his feelings.",
+       "model": "Agree. A best friend will understand and help him feel better."
+      },
+      {
+       "kind": "open",
+       "q": "I think Ms. Hope gave good advice to Jon.",
+       "model": "Agree. She told him to be more confident and to stop hiding his girlfriend."
+      }
+     ],
+     "instruction_fa": "با جمله‌ها موافقی یا مخالف؟ علامت بزن.",
+     "choices": [
+      "Agree",
+      "Disagree",
+      "Not Sure"
+     ]
+    },
+    {
+     "type": "exercise",
+     "id": "u08-p2-ex-op-b",
+     "title": "B. Discuss",
+     "instruction": "Discuss your answers with a partner. Give reasons for your answers.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "Discuss your answers with a partner. Give reasons for your answers."
+      }
+     ],
+     "instruction_fa": "جواب‌هایت را با هم‌گروهی‌ات بررسی کن و دلیل بیاور."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Increasing Fluency",
+     "id": "u08-p2-b11"
+    },
+    {
+     "type": "exercise",
+     "id": "u08-p2-ex-if",
+     "title": "Increasing Fluency",
+     "instruction": "Scan the line to find the word on the left. Words may appear more than once. Can you finish in 15 seconds?",
+     "ref": null,
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "funny",
+       "options": [
+        "sunny",
+        "bunny",
+        "funny",
+        "furry",
+        "fussy"
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "“funny” appears in column c.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "short",
+       "options": [
+        "short",
+        "snort",
+        "sharp",
+        "short",
+        "start"
+       ],
+       "answer": [
+        0,
+        3
+       ],
+       "explain": "“short” appears in column a, d.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "share",
+       "options": [
+        "snare",
+        "share",
+        "stare",
+        "flare",
+        "scare"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "“share” appears in column b.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "shy",
+       "options": [
+        "sty",
+        "sly",
+        "shy",
+        "cry",
+        "shy"
+       ],
+       "answer": [
+        2,
+        4
+       ],
+       "explain": "“shy” appears in column c, e.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "meets",
+       "options": [
+        "meats",
+        "meet",
+        "teams",
+        "meets",
+        "seem"
+       ],
+       "answer": [
+        3
+       ],
+       "explain": "“meets” appears in column d.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "lose",
+       "options": [
+        "lose",
+        "loose",
+        "loss",
+        "rose",
+        "close"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "“lose” appears in column a.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "fact",
+       "options": [
+        "act",
+        "fact",
+        "pact",
+        "fast",
+        "fact"
+       ],
+       "answer": [
+        1,
+        4
+       ],
+       "explain": "“fact” appears in column b, e.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "other",
+       "options": [
+        "mother",
+        "otter",
+        "other",
+        "offer",
+        "outer"
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "“other” appears in column c.",
+       "multi": true
+      }
+     ],
+     "instruction_fa": "در هر ردیف کلمه سمت چپ را پیدا کن (ممکن است بیش از یک بار بیاید). ۱۵ ثانیه وقت داری.",
+     "time_limit": 15,
+     "columns": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u08-er",
+   "title": "Extensive Reading 8: The Elephant Man",
+   "kind": "extensive",
+   "blocks": [
+    {
+     "type": "heading",
+     "level": 1,
+     "text": "The Elephant Man",
+     "id": "u08-er-b01"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Introduction",
+     "id": "u08-er-b02"
+    },
+    {
+     "type": "instruction",
+     "text": "This extract from an Oxford Bookworms reader gives you the opportunity to read more in English. The more you read, the faster and more fluent you will become. The Elephant Man is set in London, England, in 1884. It is a true story about a poor, very ugly man named Joseph Merrick. People pay money to look at him like an animal at the zoo. One day, a doctor named Frederick Treves pays money to see Merrick. He wants to take him to the hospital to study him. The extract you will read starts when Dr. Treves picks Merrick up to take him to the hospital.",
+     "fa": "معرفی داستان مرد فیل‌نما: دکتر تریوز، جوزف مریک را به بیمارستان می‌برد.",
+     "id": "u08-er-b03"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading",
+     "id": "u08-er-b04"
+    },
+    {
+     "type": "exercise",
+     "id": "u08-er-ex-br-a",
+     "title": "A. Before Reading",
+     "instruction": "What do you think will happen in the extract? Check (✔) your answers.",
+     "ref": "u08-er-read",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "Which things happen in the extract? (Check all that happen.)",
+       "options": [
+        "Boys laugh at Merrick because he looks strange.",
+        "Dr. Treves does surgery on Merrick to make him look better.",
+        "Merrick refuses to go to the hospital.",
+        "Dr. Treves examines Merrick carefully at the hospital."
+       ],
+       "answer": [
+        0,
+        3
+       ],
+       "explain": "Boys laugh at the “fat lady in a black coat”, and at the hospital Dr. Treves looks at Merrick’s head, arms, legs, and body very carefully. There is no surgery, and Merrick goes to the hospital in the cab."
+      }
+     ],
+     "instruction_fa": "فکر می‌کنی در این بخش چه اتفاقی می‌افتد؟ علامت بزن."
+    },
+    {
+     "type": "instruction",
+     "text": "B. Now read the extract to see what happens.",
+     "fa": "حالا متن را بخوان تا ببینی چه می‌شود.",
+     "id": "u08-er-b05"
+    },
+    {
+     "type": "reading",
+     "title": "The Elephant Man",
+     "words": 670,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "I could not see his face or his body.",
+        "He had an enormous black hat on his head, like a big box.",
+        "A grey cloth came down from the hat, in front of his face.",
+        "There was a hole in the cloth in front of his eyes.",
+        "He could see out of the hole but I could not see in.",
+        "He wore a long black coat, too.",
+        "The coat began at his neck, and ended at his feet, so I could not see his arms, his body, or his legs.",
+        "On his feet he wore big shoes, like old bags."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "He had a stick in his left hand, and he walked very slowly.",
+        "I opened the door of the cab, and got out."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "“Good morning, Mr. Merrick,” I said.",
+        "“Can you get in?”"
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "“Elpmyupasteps,” he said."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "“I’m sorry,” I said.",
+        "“I don’t understand.”"
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "For a minute he stood by the door of the cab and said nothing.",
+        "Then he hit the cab with his stick."
+       ]
+      },
+      {
+       "n": 7,
+       "sentences": [
+        "“STEPS!” he said loudly.",
+        "“Help me up the steps!”"
+       ]
+      },
+      {
+       "n": 8,
+       "sentences": [
+        "Then I understood.",
+        "There were three steps up into the cab, and he could not get up them."
+       ]
+      },
+      {
+       "n": 9,
+       "sentences": [
+        "“Yes, I see. I’m sorry,” I said.",
+        "“Let me help you.”"
+       ]
+      },
+      {
+       "n": 10,
+       "sentences": [
+        "I took his left hand and began to help him.",
+        "My right hand was behind his back.",
+        "I felt very strange.",
+        "His left hand was like a young woman’s, but his back, under the coat, was horrible.",
+        "I could feel the bags of old skin on his back under the coat."
+       ]
+      },
+      {
+       "n": 11,
+       "sentences": [
+        "He put one enormous foot on the first step, and then he stopped.",
+        "After a minute, he moved his second foot slowly.",
+        "Then he stopped and waited again."
+       ]
+      },
+      {
+       "n": 12,
+       "sentences": [
+        "“Hello, sir.",
+        "Can I help you?”"
+       ]
+      },
+      {
+       "n": 13,
+       "sentences": [
+        "I looked behind me.",
+        "It was the postman.",
+        "And behind him, I could see three young boys.",
+        "One of the boys laughed."
+       ]
+      },
+      {
+       "n": 14,
+       "sentences": [
+        "The postman smiled.",
+        "“Is the gentleman sick?” he asked."
+       ]
+      },
+      {
+       "n": 15,
+       "sentences": [
+        "I thought quickly.",
+        "“Yes.",
+        "But this is a lady, not a gentleman.",
+        "I’m a doctor, and she’s ill.",
+        "Take her hand, so I can help her better.”"
+       ]
+      },
+      {
+       "n": 16,
+       "sentences": [
+        "The postman took Merrick’s left hand, and I helped him with two hands from behind.",
+        "Slowly, very slowly, Merrick went up the steps and into the cab."
+       ]
+      },
+      {
+       "n": 17,
+       "sentences": [
+        "One boy was very near the cab.",
+        "He called to his friends."
+       ]
+      },
+      {
+       "n": 18,
+       "sentences": [
+        "“Come and see this, boys!",
+        "A fat lady in a black coat!",
+        "And look at that enormous hat!”"
+       ]
+      },
+      {
+       "n": 19,
+       "sentences": [
+        "The boys laughed.",
+        "They were very near the cab too, now.",
+        "I closed the door quickly."
+       ]
+      },
+      {
+       "n": 20,
+       "sentences": [
+        "“Thank you,” I said to the postman."
+       ]
+      },
+      {
+       "n": 21,
+       "sentences": [
+        "“That’s all right, sir,” he said.",
+        "“She’s a strange lady, sir, isn’t she?”"
+       ]
+      },
+      {
+       "n": 22,
+       "sentences": [
+        "“She’s sick, that’s all,” I said quickly.",
+        "“We’re going to the hospital.",
+        "Goodbye, and thank you.”"
+       ]
+      },
+      {
+       "n": 23,
+       "sentences": [
+        "The cab drove down the road to the hospital.",
+        "I looked at Merrick.",
+        "“That was difficult, wasn’t it?” I said."
+       ]
+      },
+      {
+       "n": 24,
+       "sentences": [
+        "At first he said nothing, but then he spoke.",
+        "His voice was very strange, but I listened to him carefully, and I could understand him."
+       ]
+      },
+      {
+       "n": 25,
+       "sentences": [
+        "“The steps were very difficult,” he said.",
+        "“But most things are difficult for me.”"
+       ]
+      },
+      {
+       "n": 26,
+       "sentences": [
+        "“Yes,” I said.",
+        "“Nothing is easy for you, is it?”"
+       ]
+      },
+      {
+       "n": 27,
+       "sentences": [
+        "“No,” he said.",
+        "He was very quiet for a minute.",
+        "Then he said, “Who are you, sir?”"
+       ]
+      },
+      {
+       "n": 28,
+       "sentences": [
+        "“Who am I?",
+        "Oh, I’m sorry.",
+        "My name is Dr. Treves.",
+        "Here, this is my card.”"
+       ]
+      },
+      {
+       "n": 29,
+       "sentences": [
+        "I gave him a card with my name on.",
+        "Then I thought, “That was no good.",
+        "This man can’t read.”",
+        "But Merrick took the card and looked at it very carefully.",
+        "Then he put it in his pocket."
+       ]
+      },
+      {
+       "n": 30,
+       "sentences": [
+        "I did not talk to him very much at the hospital.",
+        "I looked at his head and arms and legs and body very carefully.",
+        "Then I wrote the important things about him in a little book.",
+        "A nurse helped me.",
+        "Merrick looked at her sometimes, but she did not smile at him or talk to him.",
+        "I think she was afraid of him.",
+        "I think Merrick was afraid too, because he was very quiet."
+       ]
+      }
+     ],
+     "numbered": false,
+     "source": "Extract from The Elephant Man, by Tim Vicary, in the Oxford Bookworms Library, Oxford University Press.",
+     "audio": "CD 2 Track 7",
+     "id": "u08-er-read"
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "After Reading",
+     "id": "u08-er-b07"
+    },
+    {
+     "type": "exercise",
+     "id": "u08-er-ex-ar",
+     "title": "After Reading",
+     "instruction": "Answer the questions.",
+     "ref": "u08-er-read",
+     "items": [
+      {
+       "kind": "open",
+       "q": "What was Merrick wearing?",
+       "model": "He was wearing an enormous black hat with a grey cloth in front of his face, a long black coat from his neck to his feet, and big shoes like old bags.",
+       "keywords": [
+        "hat",
+        "grey cloth",
+        "black coat",
+        "shoes"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "What did Merrick ask Dr. Treves to do?",
+       "model": "He asked Dr. Treves to help him up the steps into the cab.",
+       "keywords": [
+        "help",
+        "steps"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "What did Dr. Treves give Merrick in the cab?",
+       "model": "He gave Merrick his card with his name on it.",
+       "keywords": [
+        "card"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "What happened at the hospital?",
+       "model": "Dr. Treves looked at Merrick’s head, arms, legs, and body very carefully and wrote notes in a little book. A nurse helped him, but she was afraid of Merrick, and Merrick was very quiet.",
+       "keywords": [
+        "looked",
+        "carefully",
+        "wrote",
+        "nurse"
+       ]
+      }
+     ],
+     "instruction_fa": "به سوال‌ها جواب بده."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Thinking About the Story",
+     "id": "u08-er-b08"
+    },
+    {
+     "type": "exercise",
+     "id": "u08-er-ex-ts",
+     "title": "Thinking About the Story",
+     "instruction": "Answer the questions.",
+     "ref": "u08-er-read",
+     "items": [
+      {
+       "kind": "open",
+       "q": "Did you enjoy reading the extract? Do you want to read more about Merrick and Dr. Treves?",
+       "model": "Yes, I enjoyed it, but it was a little sad. I want to read more because I want to know about Merrick’s life in the hospital."
+      },
+      {
+       "kind": "open",
+       "q": "Have you ever laughed at someone because they looked very different?",
+       "model": "When I was a child, I laughed at a boy with big ears once. Now I know it was wrong, and I feel bad about it."
+      },
+      {
+       "kind": "open",
+       "q": "Do you think Dr. Treves will help Merrick?",
+       "model": "Yes, I think he will help him. He was kind to Merrick in the cab and he listened to him carefully."
+      }
+     ],
+     "instruction_fa": "به سوال‌ها جواب بده."
+    },
+    {
+     "type": "heading",
+     "level": 2,
+     "text": "Timed Repeated Reading",
+     "id": "u08-er-b09"
+    },
+    {
+     "type": "exercise",
+     "id": "u08-er-ex-trr",
+     "title": "Timed Repeated Reading",
+     "instruction": "How many words can you read in one minute? Follow the instructions to practice increasing your reading speed.",
+     "ref": "u08-er-read",
+     "items": [
+      {
+       "kind": "note",
+       "q": "Time yourself. Read the extract for one minute. When you stop, underline the last word you read and write “first” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Go back to the beginning of the extract. Read again for one minute. Try to read faster this time. When you stop, underline the last word you read and write “second” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Go back to the beginning of the extract. Read again for one minute. Try to read even faster this time. When you stop, underline the last word you read and write “third” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Count the number of words you read each time. Record the three numbers on the Timed Repeated Reading Chart on page 169."
+      }
+     ],
+     "instruction_fa": "در یک دقیقه چند کلمه می‌توانی بخوانی؟ طبق دستور تمرین کن."
+    },
+    {
+     "type": "chart",
+     "title": "Timed Repeated Reading Chart",
+     "note": "Record your three reading counts on the chart on page 169.",
+     "id": "u08-er-b10"
+    }
+   ]
+  }
+ ],
+ "pdf_pages": [
+  105,
+  118
+ ]
+}

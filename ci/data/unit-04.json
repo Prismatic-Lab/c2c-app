@@ -1,0 +1,1685 @@
+{
+ "schema": 1,
+ "id": "unit-04",
+ "number": 4,
+ "title": "Online",
+ "pages": [
+  43,
+  56
+ ],
+ "sections": [
+  {
+   "id": "u04-intro",
+   "title": "Unit 4: Online",
+   "kind": "intro",
+   "blocks": [
+    {
+     "id": "u04-intro-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Unit 4: Online"
+    },
+    {
+     "id": "u04-intro-ex-discuss",
+     "type": "exercise",
+     "title": "Discuss the questions.",
+     "instruction": "Discuss the questions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "1. How much time do you spend each day on a computer?",
+       "model": "I spend about two hours a day on a computer. I use it for homework and for watching videos."
+      },
+      {
+       "kind": "open",
+       "q": "2. What do you usually use the Internet for?",
+       "model": "I usually use the Internet to chat with my friends, read the news, and look up information for school."
+      }
+     ],
+     "fa": "درباره‌ی این سؤال‌ها گفت‌وگو کن."
+    },
+    {
+     "id": "u04-intro-b02",
+     "type": "reading",
+     "title": "About This Unit",
+     "words": 65,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "This unit is about the Internet.",
+        "In Part 1, you will read about online games.",
+        "In Part 2, you will read about different ways people use the Internet.",
+        "The unit is followed by Extensive Reading 4, which is an extract from a book called The Adventures of Tom Sawyer.",
+        "It is about a boy who found ways to have fun before online games were invented."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u04-p1",
+   "title": "Part 1: Not All Fun and Games?",
+   "kind": "part1",
+   "blocks": [
+    {
+     "id": "u04-p1-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Part 1: Not All Fun and Games?"
+    },
+    {
+     "id": "u04-p1-b02",
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading"
+    },
+    {
+     "id": "u04-p1-ex-before",
+     "type": "exercise",
+     "title": "Before Reading",
+     "instruction": "Read the statements. Check (✓) any you agree with.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "1. Playing online games is fun.",
+       "model": "I agree. Online games are fun, and I play them with my friends at the weekend."
+      },
+      {
+       "kind": "open",
+       "q": "2. Playing online games is dangerous.",
+       "model": "I don't really agree. They are only dangerous if you play too much and stop doing other things."
+      },
+      {
+       "kind": "open",
+       "q": "3. It is easier to feel successful playing online games than it is in real life.",
+       "model": "I agree. In a game you can win quickly, but in real life success takes a long time."
+      }
+     ],
+     "fa": "جمله‌ها را بخوان و هر کدام را که قبول داری علامت بزن."
+    },
+    {
+     "id": "u04-p1-b03",
+     "type": "skill",
+     "title": "Comprehension Strategy: Recognizing Points of View",
+     "text": "A point of view is an opinion. In some texts, the writer expresses his or her own opinion. In others, the writer summarizes other people’s points of view instead. Look for words like according to, says, believes, and thinks."
+    },
+    {
+     "id": "u04-p1-ex-a",
+     "type": "exercise",
+     "title": "A. Points of View",
+     "instruction": "Read the text. Use the strategy to match the people with the points of view 1–3 above. There is one extra person.",
+     "ref": "u04-p1-reading",
+     "items": [
+      {
+       "kind": "match",
+       "left": [
+        "a. Jane Abbott",
+        "b. Jeong-Suk Kim",
+        "c. Dr. James Brown",
+        "d. experts in the gaming industry"
+       ],
+       "right": [
+        "1. Playing online games is fun.",
+        "2. Playing online games is dangerous.",
+        "3. It is easier to feel successful playing online games than it is in real life.",
+        "— (extra person: no point of view)"
+       ],
+       "answer": [
+        1,
+        0,
+        2,
+        3
+       ]
+      }
+     ],
+     "fa": "متن را بخوان و هر شخص را به یکی از دیدگاه‌های ۱ تا ۳ وصل کن. یک نفر اضافه است."
+    },
+    {
+     "id": "u04-p1-b04",
+     "type": "instruction",
+     "text": "B. Read the text again and answer the questions that follow.",
+     "fa": "متن را دوباره بخوان و به سؤال‌های بعدی جواب بده."
+    },
+    {
+     "id": "u04-p1-reading",
+     "type": "reading",
+     "title": "Not All Fun and Games?",
+     "words": 412,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "The number of people playing online games could soon reach 100 million people worldwide, according to a new report by experts in the industry.",
+        "That is a huge increase from just a few years ago.",
+        "As the number of people playing online games increases, there are growing concerns about the impact of this trend."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "Jane Abbott is the mother of two teenage gamers who have skipped school to go to Internet cafes and play online.",
+        "“I think online games should be banned,” she says.",
+        "“They are dangerous, and are hurting an entire generation of young people.”",
+        "Abbott has told her 17- and 14-year-old sons to stop playing.",
+        "She tried grounding them.",
+        "But they still sneak out to an Internet cafe to play the games."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "According to Jeong-Suk Kim, a skillful gamer, online games are harmless fun.",
+        "She and her brother often play games online.",
+        "She says she is able to keep a balance between gaming and other parts of her life.",
+        "When she was studying for university entrance examinations, she only played once a week.",
+        "She has since been accepted by one of the top universities.",
+        "Now she is back online, playing three or four hours each day."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "Felipe Gomez found it harder to resist the world of online gaming.",
+        "“I ended up giving up everything in the real world,” he explains.",
+        "“I spent 20 hours online every day.",
+        "I entered the unreal world.",
+        "I didn’t want to go out.",
+        "I stopped eating properly.",
+        "I just ate junk food in front of the computer.",
+        "I stopped hanging out with my friends.",
+        "I played through the night.",
+        "My girlfriend got tired of it, and we split up.",
+        "I was so focused on the unreal world that my real life became empty.”"
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "There may be many reasons why young people become addicted to online games.",
+        "Dr. James Brown, who studies the issue, believes that the games give people a chance to prove themselves.",
+        "He says that doing well in these games gives players a real sense of achievement.",
+        "They can become the center of their virtual universe.",
+        "This feeling of success may be harder to find in the real world, where many teenagers face exam stress and other problems."
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "Jeong-Suk Kim gives another reason for the attraction of gaming.",
+        "“Gaming helps me relax at the end of a hard day.",
+        "In the end it’s no different from reading a book or watching TV to relax or hanging out with your friends at the mall.”"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u04-p1-b05",
+     "type": "heading",
+     "level": 2,
+     "text": "Checking Comprehension"
+    },
+    {
+     "id": "u04-p1-ex-cc-a",
+     "type": "exercise",
+     "title": "A. Correcting False Sentences",
+     "instruction": "These sentences are false. Complete the new sentences with correct information.",
+     "ref": "u04-p1-reading",
+     "items": [
+      {
+       "kind": "fill",
+       "q": "1. More than 100 million people could soon be addicted to online games. → More than 100 million people ___ .",
+       "answer": [
+        "could soon be playing online games"
+       ],
+       "alts": [
+        [
+         "could soon play online games",
+         "could soon be playing",
+         "could soon be online gamers"
+        ]
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "2. Jane Abbott’s sons don’t play online games any more. → Jane Abbott’s sons ___ .",
+       "answer": [
+        "still sneak out to an Internet cafe to play"
+       ],
+       "alts": [
+        [
+         "still play online games",
+         "still play",
+         "still sneak out to play online games"
+        ]
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "3. Jeong-Suk Kim failed her university examinations. → Jeong-Suk Kim ___ .",
+       "answer": [
+        "has been accepted by one of the top universities"
+       ],
+       "alts": [
+        [
+         "passed her university examinations",
+         "was accepted by a top university",
+         "has been accepted by a top university"
+        ]
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "4. Some reasons why people are addicted to gaming are given in Paragraph 4. → Some reasons why people are addicted to gaming are given in ___ .",
+       "answer": [
+        "Paragraph 5"
+       ],
+       "alts": [
+        [
+         "paragraph 5",
+         "par. 5",
+         "5"
+        ]
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "5. Felipe Gomez’s girlfriend split up with him because he was hanging out with his friends all the time. → Felipe Gomez’s girlfriend split up with him because ___ .",
+       "answer": [
+        "she got tired of him gaming all the time"
+       ],
+       "alts": [
+        [
+         "he spent 20 hours online every day",
+         "he played online games all the time",
+         "he played through the night",
+         "he was online all the time"
+        ]
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "6. Dr. James Brown says online games give people a chance to fail. → Dr. James Brown says online games give people a chance to ___ .",
+       "answer": [
+        "prove themselves"
+       ]
+      }
+     ],
+     "fa": "این جمله‌ها غلط‌اند؛ با اطلاعات درست کاملشان کن."
+    },
+    {
+     "id": "u04-p1-ex-cc-b",
+     "type": "exercise",
+     "title": "B. Opinion or Fact?",
+     "instruction": "Mark these statements as opinions (O) or facts (F).",
+     "ref": "u04-p1-reading",
+     "items": [
+      {
+       "kind": "tf",
+       "q": "1. More than 100 million people could soon be playing online games.",
+       "answer": false,
+       "explain": "Opinion: it is a prediction (“could soon”) from a report by experts, not a proven fact.",
+       "labels": [
+        "Fact",
+        "Opinion"
+       ]
+      },
+      {
+       "kind": "tf",
+       "q": "2. Online games should be banned.",
+       "answer": false,
+       "explain": "Opinion: Jane Abbott says “I think…should”.",
+       "labels": [
+        "Fact",
+        "Opinion"
+       ]
+      },
+      {
+       "kind": "tf",
+       "q": "3. Jeong-Suk Kim has been accepted by a top university.",
+       "answer": true,
+       "explain": "Fact: it happened and can be checked.",
+       "labels": [
+        "Fact",
+        "Opinion"
+       ]
+      },
+      {
+       "kind": "tf",
+       "q": "4. Felipe Gomez spent 20 hours online every day.",
+       "answer": true,
+       "explain": "Fact: he describes what he really did.",
+       "labels": [
+        "Fact",
+        "Opinion"
+       ]
+      },
+      {
+       "kind": "tf",
+       "q": "5. Dr. James Brown studies the issue of online addiction.",
+       "answer": true,
+       "explain": "Fact: this is his job.",
+       "labels": [
+        "Fact",
+        "Opinion"
+       ]
+      },
+      {
+       "kind": "tf",
+       "q": "6. Gaming is no different from watching TV to relax.",
+       "answer": false,
+       "explain": "Opinion: this is what Jeong-Suk Kim thinks.",
+       "labels": [
+        "Fact",
+        "Opinion"
+       ]
+      }
+     ],
+     "fa": "مشخص کن هر جمله نظر (O) است یا واقعیت (F)."
+    },
+    {
+     "id": "u04-p1-b06",
+     "type": "heading",
+     "level": 2,
+     "text": "Looking at Vocabulary in Context"
+    },
+    {
+     "id": "u04-p1-ex-voc-a",
+     "type": "exercise",
+     "title": "A. Odd Word Out",
+     "instruction": "Find the words in bold in the text. For each line, circle the word that does not belong.",
+     "ref": "u04-p1-reading",
+     "items": [
+      {
+       "kind": "odd",
+       "q": "1. concerns (par. 1)",
+       "options": [
+        "hopes",
+        "worries",
+        "fears"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Concerns are worries or fears; hopes are positive."
+      },
+      {
+       "kind": "odd",
+       "q": "2. trend (par. 1)",
+       "options": [
+        "tendency",
+        "development",
+        "tradition"
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "A trend is a new tendency/development; a tradition is old and fixed."
+      },
+      {
+       "kind": "odd",
+       "q": "3. banned (par. 2)",
+       "options": [
+        "permitted",
+        "outlawed",
+        "forbidden"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Banned = forbidden/outlawed; permitted is the opposite."
+      },
+      {
+       "kind": "odd",
+       "q": "4. grounding (par. 2)",
+       "options": [
+        "praising",
+        "disciplining",
+        "punishing"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Grounding a child is a punishment; praising is the opposite."
+      },
+      {
+       "kind": "odd",
+       "q": "5. sneak out (par. 2)",
+       "options": [
+        "leave secretly",
+        "slip away",
+        "stay around"
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "Sneak out = leave secretly; stay around means not leaving."
+      },
+      {
+       "kind": "odd",
+       "q": "6. addicted (par. 5)",
+       "options": [
+        "hooked",
+        "bored",
+        "obsessed"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Addicted = hooked/obsessed; bored is the opposite feeling."
+      }
+     ],
+     "fa": "کلمه‌ای را که با بقیه هم‌معنی نیست پیدا کن."
+    },
+    {
+     "id": "u04-p1-ex-voc-b",
+     "type": "exercise",
+     "title": "B. Fill in the Blanks",
+     "instruction": "Fill in the blanks with the words in bold from A. Be sure to use the correct forms.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "fill",
+       "q": "1. South Africa was the first country to ___ smoking in all public areas.",
+       "answer": [
+        "ban"
+       ],
+       "bank": [
+        "concerns",
+        "trend",
+        "banned",
+        "grounding",
+        "sneak out",
+        "addicted"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "2. I think I’m ___ to coffee because I drink six cups every day.",
+       "answer": [
+        "addicted"
+       ],
+       "bank": [
+        "concerns",
+        "trend",
+        "banned",
+        "grounding",
+        "sneak out",
+        "addicted"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "3. Valerie tried to ___ of her house to see a movie, but her father saw her as she was leaving.",
+       "answer": [
+        "sneak out"
+       ],
+       "bank": [
+        "concerns",
+        "trend",
+        "banned",
+        "grounding",
+        "sneak out",
+        "addicted"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "4. The nuclear power station was shut down because of safety ___ .",
+       "answer": [
+        "concerns"
+       ],
+       "bank": [
+        "concerns",
+        "trend",
+        "banned",
+        "grounding",
+        "sneak out",
+        "addicted"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "5. Amy told her son that he could not go out at night because he was ___ .",
+       "answer": [
+        "grounded"
+       ],
+       "bank": [
+        "concerns",
+        "trend",
+        "banned",
+        "grounding",
+        "sneak out",
+        "addicted"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "6. Pop stars often start the latest hair and clothing ___ .",
+       "answer": [
+        "trends"
+       ],
+       "bank": [
+        "concerns",
+        "trend",
+        "banned",
+        "grounding",
+        "sneak out",
+        "addicted"
+       ]
+      }
+     ],
+     "fa": "جاهای خالی را با کلمه‌های پررنگ تمرین A (با شکل درست) پر کن."
+    },
+    {
+     "id": "u04-p1-b07",
+     "type": "heading",
+     "level": 2,
+     "text": "What’s Your Opinion?"
+    },
+    {
+     "id": "u04-p1-ex-op-a",
+     "type": "exercise",
+     "title": "A. What’s Your Opinion?",
+     "instruction": "Answer the questions for yourself. Then ask a partner the same questions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "1. Do you like to play online games?",
+       "model": "Yes, I do. I play football games online with my friends, but only at the weekend."
+      },
+      {
+       "kind": "open",
+       "q": "2. Do you know someone who is addicted to online games?",
+       "model": "Yes. My cousin plays games all night and he is always tired at school."
+      },
+      {
+       "kind": "open",
+       "q": "3. Do you think online games help people make friends?",
+       "model": "Yes, a little. You can meet people from other countries, but they are not real friends like at school."
+      },
+      {
+       "kind": "open",
+       "q": "4. Do you like outdoor activities more than using computers?",
+       "model": "Yes. I prefer hiking in the mountains because it is healthy and I can see real people."
+      },
+      {
+       "kind": "open",
+       "q": "5. Do you think there should be a limit to how long teenagers play online games?",
+       "model": "Yes. I think two hours a day is enough, because teenagers need time to study and sleep."
+      }
+     ],
+     "fa": "اول خودت جواب بده، بعد از هم‌گروهی‌ات بپرس."
+    },
+    {
+     "id": "u04-p1-ex-op-b",
+     "type": "exercise",
+     "title": "B. Discuss",
+     "instruction": "Ask a partner the same questions. Discuss your answers. Give reasons for your answers.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "Ask a partner the same questions and discuss your answers. Give reasons."
+      }
+     ],
+     "fa": "با هم‌گروهی‌ات گفت‌وگو کن و دلیل بیاور."
+    }
+   ]
+  },
+  {
+   "id": "u04-p2",
+   "title": "Part 2: The Internet: How Secure Is It?",
+   "kind": "part2",
+   "blocks": [
+    {
+     "id": "u04-p2-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Part 2: The Internet: How Secure Is It?"
+    },
+    {
+     "id": "u04-p2-b02",
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading"
+    },
+    {
+     "id": "u04-p2-ex-before",
+     "type": "exercise",
+     "title": "Before Reading",
+     "instruction": "Check (✓) the things you do on the Internet: use email, download music, buy things, do research for school.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Which of these things do you do on the Internet: use email, download music, buy things, do research for school?",
+       "model": "I use email and I do research for school. I sometimes download music, but I don’t buy things online."
+      }
+     ],
+     "fa": "کارهایی را که در اینترنت انجام می‌دهی علامت بزن."
+    },
+    {
+     "id": "u04-p2-b03",
+     "type": "skill",
+     "title": "Fluency Strategy: Ignoring Unknown Words",
+     "text": "To understand what the writer is saying, you don’t need to know the meaning of every word. Put your dictionary away. When you come to words you don’t know, ignore them. Keep reading. Think about what you can understand, not what you can’t."
+    },
+    {
+     "id": "u04-p2-ex-a",
+     "type": "exercise",
+     "title": "A. True, False, or Don’t Know?",
+     "instruction": "Use the strategy to read the text. Mark these statements true (T), false (F), or don’t know (?).",
+     "ref": "u04-p2-reading",
+     "items": [
+      {
+       "kind": "tf",
+       "q": "1. The article is about the history of the Internet.",
+       "answer": false,
+       "explain": "It is about Internet security and people’s experiences, not history."
+      },
+      {
+       "kind": "tf",
+       "q": "2. Linda Santos doesn’t use the Internet to pay bills anymore.",
+       "answer": false,
+       "explain": "She says: “I’ll continue paying my bills this way.”"
+      },
+      {
+       "kind": "tf",
+       "q": "3. Lee Mun Wu loves the Internet.",
+       "answer": true,
+       "explain": "He says: “I love the Internet!”"
+      },
+      {
+       "kind": "tf",
+       "q": "4. Owen O’Neil had a problem buying a camera.",
+       "answer": true,
+       "explain": "He paid for a camera but it never arrived; he was cheated."
+      }
+     ],
+     "fa": "درست (T)، غلط (F) یا نامشخص (?) را مشخص کن."
+    },
+    {
+     "id": "u04-p2-b04",
+     "type": "instruction",
+     "text": "B. Read the whole text quickly. Record your reading time below and in the chart on page 169.",
+     "fa": "متن را سریع بخوان و زمان خواندنت را ثبت کن."
+    },
+    {
+     "id": "u04-p2-b05",
+     "type": "chart",
+     "title": "Reading Rate Chart",
+     "note": "Record your start time, finish time and reading time for this text (book chart on page 169)."
+    },
+    {
+     "id": "u04-p2-reading",
+     "type": "reading",
+     "title": "The Internet: How Secure Is It?",
+     "words": 419,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "The Internet is used to buy and sell products, pay bills, and communicate with friends and coworkers.",
+        "But how secure is the information you send over the web?",
+        "How easy is it for other people to have access to your personal information?",
+        "Interactions Magazine asked four Internet users about their experiences."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "Linda Santos, 29, nurse: I pay all my bills online.",
+        "One day, I received an email from my bank.",
+        "It told me that someone was trying to withdraw money from my account, so I should email my password to the “bank official.”",
+        "I felt something was wrong, so I called my bank and asked about the email.",
+        "The bank said they never sent it.",
+        "It was an identity thief trying to take money from my account.",
+        "I’ll continue paying my bills this way, but I’ll be careful and watch out for scams."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "Emily Adams, 22, office worker: I was at work, and I sent an email to a friend of mine.",
+        "I was telling her all about this guy in our office that I secretly liked, Mark.",
+        "A few minutes later, a friend of Mark’s came over to my desk.",
+        "He said, “So I hear you like Mark?”",
+        "I was so embarrassed.",
+        "I couldn’t figure out how he knew.",
+        "It turned out I’d hit the wrong name on my address list, and the email went to someone else instead of my friend.",
+        "It was my own fault, but I’ll look over my emails more carefully before I click “Send” next time."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "Lee Mun Wu, 21, university student: I love the Internet!",
+        "I look up lots of information online.",
+        "I also download music.",
+        "I often buy things through Internet auction websites—furniture, clothes, accessories, CDs, even diet foods.",
+        "Some things are new but often they are secondhand and very cheap.",
+        "I have also sold some of my things on Internet auctions.",
+        "I only use sites I trust and I’ve never had a problem with security."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "Owen O’Neil, 26, artist: I’m nervous about using the Internet after my experience with one website.",
+        "The site was for people to buy and sell their things.",
+        "I saw a digital camera for half price.",
+        "I paid money into the guy’s bank account and waited for the camera to arrive.",
+        "It never showed up.",
+        "I called the person and found out the telephone number was not in use.",
+        "I checked the bank account but it was also not in use.",
+        "I was cheated!",
+        "Next time I want a camera I’ll go to the store."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u04-p2-b06",
+     "type": "heading",
+     "level": 2,
+     "text": "Checking Fluency and Comprehension"
+    },
+    {
+     "id": "u04-p2-ex-cf-a",
+     "type": "exercise",
+     "title": "A. Complete the Sentences",
+     "instruction": "Complete the sentences. Do not look back at the text.",
+     "ref": "u04-p2-reading",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "1. The article is mainly about ___ .",
+       "options": [
+        "a. how people pay bills online",
+        "b. what people think of Internet security"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Four users talk about how secure the Internet is."
+      },
+      {
+       "kind": "mcq",
+       "q": "2. Linda got an email from an ___ telling her to email her password.",
+       "options": [
+        "a. identity thief",
+        "b. official at her bank"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "The bank never sent it; it was an identity thief."
+      },
+      {
+       "kind": "mcq",
+       "q": "3. Emily was embarrassed because she ___ .",
+       "options": [
+        "a. told a friend she liked someone",
+        "b. sent an email to the wrong person"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "She hit the wrong name and the email went to someone else."
+      },
+      {
+       "kind": "mcq",
+       "q": "4. Lee likes to buy things on auction websites, and he has never ___ .",
+       "options": [
+        "a. sold things online",
+        "b. had a security problem"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "He has sold things too, but never had a problem with security."
+      },
+      {
+       "kind": "mcq",
+       "q": "5. Owen bought a camera online, but ___ .",
+       "options": [
+        "a. he never received it",
+        "b. the camera was broken"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "“It never showed up.”"
+      }
+     ],
+     "fa": "بدون نگاه کردن به متن، جمله‌ها را کامل کن."
+    },
+    {
+     "id": "u04-p2-ex-cf-b",
+     "type": "exercise",
+     "title": "B. Check Your Score",
+     "instruction": "Check your answers with a partner. Record your score on page 169.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "Check your answers with a partner and record your score."
+      }
+     ],
+     "fa": "جواب‌ها را با هم‌گروهی چک کن و امتیازت را ثبت کن."
+    },
+    {
+     "id": "u04-p2-b07",
+     "type": "heading",
+     "level": 2,
+     "text": "Expanding Vocabulary"
+    },
+    {
+     "id": "u04-p2-b08",
+     "type": "instruction",
+     "text": "Verbs with two or more parts are called phrasal verbs.",
+     "fa": "فعل‌هایی که از دو یا چند بخش ساخته می‌شوند «فعل‌های عبارتی» نام دارند."
+    },
+    {
+     "id": "u04-p2-ex-ev-a",
+     "type": "exercise",
+     "title": "A. Phrasal Verbs",
+     "instruction": "Find the phrasal verbs in bold in the text. Then match the halves of the definitions.",
+     "ref": "u04-p2-reading",
+     "items": [
+      {
+       "kind": "match",
+       "left": [
+        "1. If you watch out for something (par. 2),",
+        "2. If you figure something out (par. 3),",
+        "3. If you look over something (par. 3),",
+        "4. If you look something up (par. 4),",
+        "5. If something showed up (par. 5),",
+        "6. If you found out something (par. 5),"
+       ],
+       "right": [
+        "a. you search for information online or in a book.",
+        "b. you examine it carefully.",
+        "c. you discovered something.",
+        "d. you try to be careful of possible danger.",
+        "e. you solve a problem by thinking about it.",
+        "f. it appeared or arrived."
+       ],
+       "answer": [
+        3,
+        4,
+        1,
+        0,
+        5,
+        2
+       ]
+      }
+     ],
+     "fa": "فعل‌های عبارتی را در متن پیدا کن و دو نیمه‌ی تعریف‌ها را به هم وصل کن."
+    },
+    {
+     "id": "u04-p2-ex-ev-b",
+     "type": "exercise",
+     "title": "B. Fill in the Blanks",
+     "instruction": "Fill in the blanks with the words in bold from A. Be sure to use the correct forms.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "fill",
+       "q": "1. I waited for my friend for half an hour before she finally ___ .",
+       "answer": [
+        "showed up"
+       ],
+       "bank": [
+        "watch out for",
+        "figure out",
+        "look over",
+        "look up",
+        "show up",
+        "find out"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "2. Tom doesn’t know where the party is, but he can ___ from his sister.",
+       "answer": [
+        "find out"
+       ],
+       "bank": [
+        "watch out for",
+        "figure out",
+        "look over",
+        "look up",
+        "show up",
+        "find out"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "3. We’ve lost the cab company’s phone number, so I’ll have to ___ it ___ in the phone book.",
+       "answer": [
+        "look",
+        "up"
+       ],
+       "bank": [
+        "watch out for",
+        "figure out",
+        "look over",
+        "look up",
+        "show up",
+        "find out"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "4. In the area by the station you should ___ thieves and keep your money hidden.",
+       "answer": [
+        "watch out for"
+       ],
+       "bank": [
+        "watch out for",
+        "figure out",
+        "look over",
+        "look up",
+        "show up",
+        "find out"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "5. You should always ___ your essays before you hand them in to the teacher.",
+       "answer": [
+        "look over"
+       ],
+       "bank": [
+        "watch out for",
+        "figure out",
+        "look over",
+        "look up",
+        "show up",
+        "find out"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "6. I had trouble adding up the bill, but I finally ___ it ___ .",
+       "answer": [
+        "figured",
+        "out"
+       ],
+       "bank": [
+        "watch out for",
+        "figure out",
+        "look over",
+        "look up",
+        "show up",
+        "find out"
+       ]
+      }
+     ],
+     "fa": "جاهای خالی را با فعل‌های عبارتی تمرین A (با شکل درست) پر کن."
+    },
+    {
+     "id": "u04-p2-b09",
+     "type": "heading",
+     "level": 2,
+     "text": "What’s Your Opinion?"
+    },
+    {
+     "id": "u04-p2-ex-op-a",
+     "type": "exercise",
+     "title": "A. Would You Buy These Things Online?",
+     "instruction": "Would you buy these things online? Check (✓) Yes, No, or Maybe.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "1. a camera",
+       "model": "Maybe. I would buy one from a big store’s website, but not from a person I don’t know."
+      },
+      {
+       "kind": "open",
+       "q": "2. furniture",
+       "model": "No. I want to see and touch furniture before I buy it."
+      },
+      {
+       "kind": "open",
+       "q": "3. clothes",
+       "model": "Yes. Clothes are often cheaper online, and I can send them back if they don’t fit."
+      },
+      {
+       "kind": "open",
+       "q": "4. a car",
+       "model": "No. A car is very expensive, so I want to drive it first."
+      },
+      {
+       "kind": "open",
+       "q": "5. food",
+       "model": "Maybe. I sometimes order pizza online, but I buy fruit and vegetables at the market."
+      }
+     ],
+     "fa": "آیا این چیزها را آنلاین می‌خری؟ بله، نه یا شاید."
+    },
+    {
+     "id": "u04-p2-ex-op-b",
+     "type": "exercise",
+     "title": "B. Discuss",
+     "instruction": "Discuss your answers with a partner. Give reasons for your answers.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "Discuss your answers with a partner. Give reasons."
+      }
+     ],
+     "fa": "با هم‌گروهی‌ات گفت‌وگو کن و دلیل بیاور."
+    },
+    {
+     "id": "u04-p2-b10",
+     "type": "heading",
+     "level": 2,
+     "text": "Increasing Fluency"
+    },
+    {
+     "id": "u04-p2-ex-fluency",
+     "type": "exercise",
+     "title": "Increasing Fluency",
+     "instruction": "Scan the line to find the word on the left. Words may appear more than once. Can you finish in 15 seconds?",
+     "ref": null,
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "thing",
+       "options": [
+        "a. think",
+        "b. thing",
+        "c. thin",
+        "d. thing",
+        "e. fling"
+       ],
+       "answer": [
+        1,
+        3
+       ],
+       "explain": "“thing” appears in: b, d."
+      },
+      {
+       "kind": "mcq",
+       "q": "mine",
+       "options": [
+        "a. mine",
+        "b. mind",
+        "c. mine",
+        "d. miner",
+        "e. nine"
+       ],
+       "answer": [
+        0,
+        2
+       ],
+       "explain": "“mine” appears in: a, c."
+      },
+      {
+       "kind": "mcq",
+       "q": "send",
+       "options": [
+        "a. mend",
+        "b. bend",
+        "c. fend",
+        "d. send",
+        "e. send"
+       ],
+       "answer": [
+        3,
+        4
+       ],
+       "explain": "“send” appears in: d, e."
+      },
+      {
+       "kind": "mcq",
+       "q": "look",
+       "options": [
+        "a. lock",
+        "b. hook",
+        "c. look",
+        "d. cook",
+        "e. looks"
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "“look” appears in: c."
+      },
+      {
+       "kind": "mcq",
+       "q": "never",
+       "options": [
+        "a. never",
+        "b. ever",
+        "c. never",
+        "d. sever",
+        "e. nerve"
+       ],
+       "answer": [
+        0,
+        2
+       ],
+       "explain": "“never” appears in: a, c."
+      },
+      {
+       "kind": "mcq",
+       "q": "easy",
+       "options": [
+        "a. busy",
+        "b. easy",
+        "c. east",
+        "d. easier",
+        "e. easy"
+       ],
+       "answer": [
+        1,
+        4
+       ],
+       "explain": "“easy” appears in: b, e."
+      },
+      {
+       "kind": "mcq",
+       "q": "click",
+       "options": [
+        "a. lick",
+        "b. slick",
+        "c. click",
+        "d. click",
+        "e. crick"
+       ],
+       "answer": [
+        2,
+        3
+       ],
+       "explain": "“click” appears in: c, d."
+      },
+      {
+       "kind": "mcq",
+       "q": "bank",
+       "options": [
+        "a. bank",
+        "b. rank",
+        "c. dank",
+        "d. bonk",
+        "e. bank"
+       ],
+       "answer": [
+        0,
+        4
+       ],
+       "explain": "“bank” appears in: a, e."
+      }
+     ],
+     "fa": "در هر ردیف، کلمه‌ی سمت چپ را پیدا کن (ممکن است چند بار تکرار شده باشد). در ۱۵ ثانیه تمامش کن."
+    }
+   ]
+  },
+  {
+   "id": "u04-er",
+   "title": "Extensive Reading 4: The Adventures of Tom Sawyer",
+   "kind": "extensive",
+   "blocks": [
+    {
+     "id": "u04-er-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Extensive Reading 4: The Adventures of Tom Sawyer"
+    },
+    {
+     "id": "u04-er-b02",
+     "type": "reading",
+     "title": "Introduction",
+     "words": 94,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "This extract from an Oxford Bookworms reader gives you the opportunity to read more in English.",
+        "The more you read, the faster and more fluent you will become.",
+        "The Adventures of Tom Sawyer is set in America in the 19th century.",
+        "The story is about the adventures of a boy, Tom Sawyer, and his friends.",
+        "The extract you will read starts with Tom’s Aunt Polly looking everywhere for Tom.",
+        "She wants him to paint a fence instead of playing with his friends.",
+        "But Tom always prefers to play with his friends than to work."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u04-er-b03",
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading"
+    },
+    {
+     "id": "u04-er-ex-before",
+     "type": "exercise",
+     "title": "A. Predict",
+     "instruction": "What do you think will happen in the extract? Check (✓) your answers. Then read to see what happens.",
+     "ref": "u04-er-reading",
+     "items": [
+      {
+       "kind": "tf",
+       "q": "1. Tom will paint the fence for Aunt Polly.",
+       "answer": false,
+       "explain": "Tom paints only a little at the start; his friends paint almost all of it."
+      },
+      {
+       "kind": "tf",
+       "q": "2. Tom will play with his friends instead of painting the fence.",
+       "answer": false,
+       "explain": "He doesn’t go off to play: he stays at the fence and gets his friends to paint it. He only goes to play when it is finished."
+      },
+      {
+       "kind": "tf",
+       "q": "3. Tom’s friends will paint most of the fence for him.",
+       "answer": true,
+       "explain": "Joe and the other friends pay Tom to let them paint, and they paint the whole fence."
+      },
+      {
+       "kind": "tf",
+       "q": "4. Tom will play computer games instead of painting the fence.",
+       "answer": false,
+       "explain": "The story is set in the 19th century; there were no computer games."
+      }
+     ],
+     "fa": "حدس بزن در داستان چه اتفاقی می‌افتد؛ بعد از خواندن جواب‌ها را چک کن."
+    },
+    {
+     "id": "u04-er-b04",
+     "type": "instruction",
+     "text": "B. Now read the extract to see what happens.",
+     "fa": "حالا داستان را بخوان تا ببینی چه می‌شود."
+    },
+    {
+     "id": "u04-er-reading",
+     "type": "reading",
+     "title": "The Adventures of Tom Sawyer",
+     "words": 662,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "“Tom! Tom! Where are you?”"
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "No answer."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "“Where is that boy?",
+        "When I find him, I’m going to...”"
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "Aunt Polly looked under the bed.",
+        "Then she opened the door and looked out into the garden."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "“Tom!”"
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "She heard something behind her.",
+        "A small boy ran past, but Aunt Polly put out her hand and stopped him."
+       ]
+      },
+      {
+       "n": 7,
+       "sentences": [
+        "“Ah, there you are!",
+        "And what’s that in your pocket?”"
+       ]
+      },
+      {
+       "n": 8,
+       "sentences": [
+        "“Nothing, Aunt Polly.”"
+       ]
+      },
+      {
+       "n": 9,
+       "sentences": [
+        "“Nothing! It’s an apple!",
+        "I can see it.",
+        "Now listen, Tom.",
+        "Those apples are not for you, and I—”"
+       ]
+      },
+      {
+       "n": 10,
+       "sentences": [
+        "“Oh, Aunt Polly!",
+        "Quick—look behind you!”"
+       ]
+      },
+      {
+       "n": 11,
+       "sentences": [
+        "So Aunt Polly looked, and Tom was out of the house in a second.",
+        "She laughed quietly.",
+        "“I never learn.",
+        "I love that Tom, my dead sister’s child, but he isn’t an easy boy for an old lady.",
+        "Well, it’s Saturday tomorrow.",
+        "There’s no school, but it isn’t going to be a holiday for Tom.",
+        "Oh no!",
+        "He’s going to work tomorrow!”"
+       ]
+      },
+      {
+       "n": 12,
+       "sentences": [
+        "Saturday was a beautiful day.",
+        "It was summer, the sun was hot, and there were flowers in all the gardens.",
+        "It was a day for everybody to be happy."
+       ]
+      },
+      {
+       "n": 13,
+       "sentences": [
+        "Tom came out of his house with a brush and a big bucket of white paint in his hand.",
+        "He looked at the fence; it was three meters high and thirty meters long.",
+        "He put his brush in the paint and painted some of the fence.",
+        "He did it again.",
+        "Then he stopped and looked at the fence, put down his brush, and sat down.",
+        "There were hours of work in front of him, and he was the unhappiest boy in the town."
+       ]
+      },
+      {
+       "n": 14,
+       "sentences": [
+        "After ten minutes Tom had an idea, a wonderful idea.",
+        "He took up the brush again and began work.",
+        "He saw his friend Joe Harper in the street, but he didn’t look at him.",
+        "Joe had an apple in his hand.",
+        "He came up to Tom and looked at the fence."
+       ]
+      },
+      {
+       "n": 15,
+       "sentences": [
+        "“I am sorry, Tom.”"
+       ]
+      },
+      {
+       "n": 16,
+       "sentences": [
+        "Tom said nothing.",
+        "The paint brush moved up and down."
+       ]
+      },
+      {
+       "n": 17,
+       "sentences": [
+        "“Working for your aunt?” said Joe.",
+        "“I’m going down to the river.",
+        "I’m sorry you can’t come with me.”"
+       ]
+      },
+      {
+       "n": 18,
+       "sentences": [
+        "Tom put down his brush.",
+        "“You call this work?” he said."
+       ]
+      },
+      {
+       "n": 19,
+       "sentences": [
+        "“Painting a fence?” said Joe.",
+        "“Of course it’s work!”"
+       ]
+      },
+      {
+       "n": 20,
+       "sentences": [
+        "“Maybe it is and maybe it isn’t.",
+        "But I like it,” said Tom.",
+        "“I can go to the river any day.",
+        "I can’t paint a fence very often.”"
+       ]
+      },
+      {
+       "n": 21,
+       "sentences": [
+        "Joe watched Tom for about five minutes.",
+        "Tom painted very slowly and carefully.",
+        "He often stopped, moved back from the fence, and looked at his work with a smile.",
+        "Joe began to get very interested and said:"
+       ]
+      },
+      {
+       "n": 22,
+       "sentences": [
+        "“Tom, can I paint a little?”"
+       ]
+      },
+      {
+       "n": 23,
+       "sentences": [
+        "Tom thought for a second.",
+        "“I’m sorry, Joe.",
+        "You see, my aunt wants me to do it because I’m good at painting.",
+        "My brother Sid wanted to paint, too, but she said no.”"
+       ]
+      },
+      {
+       "n": 24,
+       "sentences": [
+        "“Oh, please, Tom, just a little.",
+        "I’m good at painting, too.",
+        "Hey, do you want some of my apple?”"
+       ]
+      },
+      {
+       "n": 25,
+       "sentences": [
+        "“No, Joe, I can’t—”"
+       ]
+      },
+      {
+       "n": 26,
+       "sentences": [
+        "“OK, you can have all my apple!”"
+       ]
+      },
+      {
+       "n": 27,
+       "sentences": [
+        "Tom gave Joe the brush.",
+        "He did not smile, but for the first time that day he was a very happy boy.",
+        "He sat down and ate Joe’s apple."
+       ]
+      },
+      {
+       "n": 28,
+       "sentences": [
+        "More friends came to laugh at Tom, but soon they all wanted to paint, too.",
+        "By the afternoon Tom had three balls, an old knife, a cat with one eye, an old blue bottle, and a lot of other exciting things.",
+        "He was the richest boy in St. Petersburg, and the fence—all thirty meters of it—was a beautiful white.",
+        "He went back to the house."
+       ]
+      },
+      {
+       "n": 29,
+       "sentences": [
+        "“Aunt Polly! Can I go and play now?”"
+       ]
+      },
+      {
+       "n": 30,
+       "sentences": [
+        "Aunt Polly came out of the house to look.",
+        "When she saw the beautiful white fence, she was very pleased.",
+        "She took Tom into the house and gave him an apple."
+       ]
+      },
+      {
+       "n": 31,
+       "sentences": [
+        "“Well, you can go and play.",
+        "But don’t come home late.”"
+       ]
+      },
+      {
+       "n": 32,
+       "sentences": [
+        "Tom quickly took a second apple and ran off."
+       ]
+      }
+     ],
+     "source": "Extract from The Adventures of Tom Sawyer, by Mark Twain, retold by Nick Bullard for the Oxford Bookworms Library, Oxford University Press."
+    },
+    {
+     "id": "u04-er-b05",
+     "type": "heading",
+     "level": 2,
+     "text": "After Reading"
+    },
+    {
+     "id": "u04-er-ex-after",
+     "type": "exercise",
+     "title": "After Reading",
+     "instruction": "Answer the questions.",
+     "ref": "u04-er-reading",
+     "items": [
+      {
+       "kind": "open",
+       "q": "1. Did Tom paint the whole fence by himself?",
+       "model": "No, he didn’t. He painted only a little. His friends painted most of the fence.",
+       "keywords": [
+        "no",
+        "friends"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "2. Did Joe want to paint the fence when he first saw Tom?",
+       "model": "No, he didn’t. He was going to the river and he felt sorry for Tom. He wanted to paint only after he watched Tom for a few minutes.",
+       "keywords": [
+        "no",
+        "river"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "3. Did Tom ask his friends to paint the fence?",
+       "model": "No, he didn’t. He made painting look like fun, so his friends asked him, and they even gave him things to paint it.",
+       "keywords": [
+        "no",
+        "asked him"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "4. Why did Aunt Polly give Tom an apple?",
+       "model": "Because she saw the beautiful white fence and she was very pleased.",
+       "keywords": [
+        "pleased",
+        "fence"
+       ]
+      }
+     ],
+     "fa": "به سؤال‌ها جواب بده."
+    },
+    {
+     "id": "u04-er-b06",
+     "type": "heading",
+     "level": 2,
+     "text": "Thinking About the Story"
+    },
+    {
+     "id": "u04-er-ex-thinking",
+     "type": "exercise",
+     "title": "Thinking About the Story",
+     "instruction": "Answer the questions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "1. Did you enjoy reading the extract? Do you want to read more about Tom’s adventures?",
+       "model": "Yes, I enjoyed it because Tom is very clever and funny. I want to read more about his adventures."
+      },
+      {
+       "kind": "open",
+       "q": "2. Do you like Tom? Why or why not?",
+       "model": "Yes, I like him. He is lazy, but he is smart and he has good ideas."
+      },
+      {
+       "kind": "open",
+       "q": "3. Do you think Tom likes to work?",
+       "model": "No, I don’t think so. He doesn’t like to work. He likes to play, and he gets other people to do his work."
+      }
+     ],
+     "fa": "به سؤال‌ها جواب بده (جواب شخصی)."
+    },
+    {
+     "id": "u04-er-b07",
+     "type": "heading",
+     "level": 2,
+     "text": "Timed Repeated Reading"
+    },
+    {
+     "id": "u04-er-b08",
+     "type": "instruction",
+     "text": "How many words can you read in one minute? Follow the instructions to practice increasing your reading speed.",
+     "fa": "در یک دقیقه چند کلمه می‌توانی بخوانی؟ طبق دستور تمرین کن تا سرعتت بیشتر شود."
+    },
+    {
+     "id": "u04-er-ex-timed",
+     "type": "exercise",
+     "title": "Timed Repeated Reading",
+     "instruction": "Follow the steps.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "1. Time yourself. Read the extract for one minute. When you stop, underline the last word you read and write “first” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "2. Go back to the beginning of the extract. Read again for one minute. Try to read faster this time. When you stop, underline the last word you read and write “second” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "3. Go back to the beginning of the extract. Read again for one minute. Try to read even faster this time. When you stop, underline the last word you read and write “third” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "4. Count the number of words you read each time. Record the three numbers on the Timed Repeated Reading Chart on page 169."
+      }
+     ],
+     "fa": "سه بار، هر بار یک دقیقه بخوان و تعداد کلمه‌ها را ثبت کن."
+    },
+    {
+     "id": "u04-er-b09",
+     "type": "chart",
+     "title": "Timed Repeated Reading Chart",
+     "note": "Record your three word counts (first, second, third) for this extract."
+    }
+   ]
+  }
+ ]
+}

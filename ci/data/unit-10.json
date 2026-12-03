@@ -1,0 +1,1684 @@
+{
+ "schema": 1,
+ "id": "unit-10",
+ "number": 10,
+ "title": "Animals",
+ "pages": [
+  127,
+  140
+ ],
+ "sections": [
+  {
+   "id": "u10-intro",
+   "title": "Unit 10: Animals",
+   "kind": "intro",
+   "blocks": [
+    {
+     "id": "u10-intro-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Unit 10: Animals"
+    },
+    {
+     "type": "exercise",
+     "id": "u10-intro-ex-a",
+     "title": "Getting Started",
+     "instruction": "Discuss the questions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "What different ways can you think of that people use animals?",
+       "model": "People use animals for food, like meat, milk, and eggs. They also use horses and camels for transportation, and dogs help police and blind people.",
+       "keywords": [
+        "food",
+        "transportation",
+        "work"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "Which animals are especially important to people in your country?",
+       "model": "In my country, sheep and cows are very important for food. Camels are important in the desert areas, and many people keep cats as pets."
+      }
+     ],
+     "fa": "درباره‌ی سوال‌ها بحث کن."
+    },
+    {
+     "id": "u10-intro-b02",
+     "type": "skill",
+     "title": "About This Unit",
+     "text": "This unit is about animals which are important to humans. In Part 1, you will read about how camels are helping people in Kenya. In Part 2, you will read about an animal which has a special place in an old story. The unit is followed by Extensive Reading 10, which is an extract from a book called The Coldest Place on Earth. It is about a race to the South Pole led by a group of brave men and working dogs."
+    }
+   ]
+  },
+  {
+   "id": "u10-p1",
+   "title": "Part 1: The Camel Library",
+   "kind": "part1",
+   "blocks": [
+    {
+     "id": "u10-p1-b01",
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading"
+    },
+    {
+     "type": "exercise",
+     "id": "u10-p1-ex-pre",
+     "title": "Before Reading",
+     "instruction": "Mark the statements true (T) or false (F).",
+     "ref": null,
+     "items": [
+      {
+       "kind": "tf",
+       "q": "Camels are found in the African country of Kenya.",
+       "answer": true,
+       "explain": "True. The text is about camels in northern Kenya."
+      },
+      {
+       "kind": "tf",
+       "q": "Camels cannot walk easily on rough roads.",
+       "answer": false,
+       "explain": "False. Unlike trucks, camels don't need good roads (par. 3)."
+      },
+      {
+       "kind": "tf",
+       "q": "Camels can carry heavy loads.",
+       "answer": true,
+       "explain": "True. “Camels can carry heavy things” (par. 3)."
+      },
+      {
+       "kind": "tf",
+       "q": "Camels cannot travel long distances without water.",
+       "answer": false,
+       "explain": "False. Camels can “travel long distances without water” (par. 3)."
+      }
+     ],
+     "fa": "جمله‌های درست (T) و غلط (F) را مشخص کن."
+    },
+    {
+     "id": "u10-p1-b02",
+     "type": "skill",
+     "title": "Comprehension Strategy: Identifying Meaning from Context",
+     "text": "You can often work out the meaning of words you don’t know from the words and phrases nearby. Try to work out the part of speech (noun, verb, adjective, adverb) of the new word. Look at the sentences before and after the word. They may use words with the same meaning, or with the opposite meaning."
+    },
+    {
+     "type": "exercise",
+     "id": "u10-p1-ex-a",
+     "title": "A. Words with More Than One Meaning",
+     "instruction": "The words in bold have more than one meaning. Find the words in the text. Use the strategy to work out the meanings, then circle the answers.",
+     "ref": "u10-p1-b04",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "Like (par. 1) means …",
+       "options": [
+        "enjoy (v)",
+        "similar to (prep)"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "“The camel library is like no other library” — here like is a preposition meaning similar to."
+      },
+      {
+       "kind": "mcq",
+       "q": "Mobile (par. 3) means …",
+       "options": [
+        "something that moves (adj)",
+        "a children’s toy (n)"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "A mobile library moves from place to place, carried by camels."
+      },
+      {
+       "kind": "mcq",
+       "q": "Poor (par. 3) means …",
+       "options": [
+        "not having enough money (adj)",
+        "to be in a bad condition (adj)"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "“The poor roads make driving difficult” — the roads are in bad condition."
+      },
+      {
+       "kind": "mcq",
+       "q": "Ground (par. 5) means …",
+       "options": [
+        "a child stays home as punishment (v)",
+        "the earth (n)"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "“The books are spread out on the ground, under some big trees” — the earth."
+      }
+     ],
+     "fa": "معنی کلمه‌های پررنگ را از روی متن پیدا کن و گزینه‌ی درست را انتخاب کن."
+    },
+    {
+     "id": "u10-p1-b03",
+     "type": "instruction",
+     "text": "B. Read the text again and answer the questions that follow.",
+     "fa": "متن را دوباره بخوان و به سوال‌های بعدی جواب بده."
+    },
+    {
+     "id": "u10-p1-b04",
+     "type": "reading",
+     "title": "The Camel Library",
+     "words": 406,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "The camel library is like no other library.",
+        "It is unique to Kenya.",
+        "Like traditional libraries, books can be borrowed and returned.",
+        "Unlike traditional libraries, the books are carried to people by camels."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "The camel library was started in northern Kenya, where many people live in remote villages.",
+        "Their nearest town, called Garissa, is hundreds of kilometers away.",
+        "Many of the villagers have never learned to read.",
+        "They cannot afford to buy books, let alone have access to the Internet.",
+        "Until 1996, the only library in the area was in Garissa.",
+        "The distance meant villagers could not get to it."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "The problem was solved with the creation of a mobile library.",
+        "However, while mobile libraries in other places use trucks, this one uses camels to take the books to the villages.",
+        "Camels are often the most efficient form of transportation in Northern Kenya, as the poor roads make driving difficult.",
+        "Trucks, buses, and cars often break down.",
+        "Camels can carry heavy things and travel long distances without water.",
+        "And, unlike trucks, they don’t need good roads."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "The Camel Library uses three camels.",
+        "They carry more than 200 books to ten villages in northern Kenya.",
+        "Four people travel with the camels.",
+        "One of them acts as a guard to make sure no one tries to steal the books—or the camels—along the way.",
+        "The camels walk from one village to another, five days a week.",
+        "The Camel Library spends one day in each village, and then goes to the next small town.",
+        "It visits each village once every two weeks."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "The Camel Library is very popular.",
+        "At each of the ten villages, the children eagerly wait for the camels to come.",
+        "The Camel Library is their only source of reading material.",
+        "Everyone in the village helps unload the books from the camels.",
+        "The books are spread out on the ground, under some big trees.",
+        "At the end of the day, everyone helps load the books onto the camels and thinks about the next visit in two weeks."
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "The books are in English, which the children in the villages are learning as a foreign language in school.",
+        "Swahili is the national language of Kenya, but there are not many books written in Swahili."
+       ]
+      },
+      {
+       "n": 7,
+       "sentences": [
+        "Books can be borrowed for only two weeks at a time.",
+        "If someone finishes a book quickly, he or she will have to wait until the Camel Library comes again before getting another one."
+       ]
+      }
+     ],
+     "source": "CD 2 Track 11"
+    },
+    {
+     "id": "u10-p1-b05",
+     "type": "heading",
+     "level": 2,
+     "text": "Checking Comprehension"
+    },
+    {
+     "type": "exercise",
+     "id": "u10-p1-ex-cc-a",
+     "title": "A. True or False",
+     "instruction": "Mark the statements true (T) or false (F). Correct the ones which are false.",
+     "ref": "u10-p1-b04",
+     "items": [
+      {
+       "kind": "tf",
+       "q": "The unique feature of the Camel Library is that it moves from place to place.",
+       "answer": false,
+       "explain": "False. Other mobile libraries also move; the unique feature is that camels carry the books (par. 1, 3). Correct: The unique feature is that the books are carried by camels."
+      },
+      {
+       "kind": "tf",
+       "q": "No other libraries anywhere else in the world use camels.",
+       "answer": true,
+       "explain": "True. “It is unique to Kenya” and other mobile libraries use trucks (par. 1, 3)."
+      },
+      {
+       "kind": "tf",
+       "q": "Camels are used because there aren’t many trucks in northern Kenya.",
+       "answer": false,
+       "explain": "False. Camels are used because the roads are poor and trucks often break down (par. 3)."
+      },
+      {
+       "kind": "tf",
+       "q": "The Camel Library stays in each village for five days.",
+       "answer": false,
+       "explain": "False. It spends one day in each village; the camels walk five days a week (par. 4)."
+      },
+      {
+       "kind": "tf",
+       "q": "The villagers don’t have access to books from anywhere else.",
+       "answer": true,
+       "explain": "True. “The Camel Library is their only source of reading material” (par. 5)."
+      },
+      {
+       "kind": "tf",
+       "q": "The books in the Camel Library are in Swahili, the national language.",
+       "answer": false,
+       "explain": "False. The books are in English; there are not many books in Swahili (par. 6)."
+      }
+     ],
+     "fa": "درست یا غلط بودن جمله‌ها را مشخص کن و غلط‌ها را اصلاح کن."
+    },
+    {
+     "id": "u10-p1-b06",
+     "type": "table",
+     "rows": [
+      [
+       "",
+       "Problem",
+       "Solution"
+      ],
+      [
+       "1. Cost of books",
+       "Villagers don’t have enough money to buy books. (example)",
+       "Villagers can borrow books from a library instead of buying books."
+      ],
+      [
+       "2. Distance",
+       "___",
+       "Started a mobile library."
+      ],
+      [
+       "3. Transport",
+       "Roads are bad, so driving is difficult.",
+       "___"
+      ],
+      [
+       "4. Risks",
+       "People might steal the books along the way.",
+       "___"
+      ]
+     ]
+    },
+    {
+     "type": "exercise",
+     "id": "u10-p1-ex-cc-b",
+     "title": "B. Complete the Chart",
+     "instruction": "Complete the chart with the missing information.",
+     "ref": "u10-p1-b04",
+     "items": [
+      {
+       "kind": "open",
+       "q": "2. Distance — Problem:",
+       "model": "The only library was in Garissa, hundreds of kilometers away, so villagers could not get to it.",
+       "keywords": [
+        "Garissa",
+        "far",
+        "kilometers",
+        "could not get"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "3. Transport — Solution:",
+       "model": "They use camels, because camels don’t need good roads.",
+       "keywords": [
+        "camels"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "4. Risks — Solution:",
+       "model": "One of the four people acts as a guard.",
+       "keywords": [
+        "guard"
+       ]
+      }
+     ],
+     "fa": "جاهای خالی جدول را کامل کن."
+    },
+    {
+     "id": "u10-p1-b07",
+     "type": "heading",
+     "level": 2,
+     "text": "Looking at Vocabulary in Context"
+    },
+    {
+     "type": "exercise",
+     "id": "u10-p1-ex-v-a",
+     "title": "A. Odd Word Out",
+     "instruction": "Find the words in bold in the text. Circle the odd word out in each line.",
+     "ref": "u10-p1-b04",
+     "items": [
+      {
+       "kind": "odd",
+       "q": "remote (par. 2)",
+       "options": [
+        "nearby",
+        "distant",
+        "far away"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Remote means far away; nearby is the opposite."
+      },
+      {
+       "kind": "odd",
+       "q": "efficient (par. 3)",
+       "options": [
+        "expensive",
+        "economical",
+        "effective"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Efficient means working well without waste; expensive doesn’t fit."
+      },
+      {
+       "kind": "odd",
+       "q": "break down (par. 3)",
+       "options": [
+        "stop working",
+        "start working",
+        "fail"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Break down means stop working; start working is the opposite."
+      },
+      {
+       "kind": "odd",
+       "q": "eagerly (par. 5)",
+       "options": [
+        "excitedly",
+        "happily",
+        "quietly"
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "Eagerly means with excitement; quietly doesn’t fit."
+      },
+      {
+       "kind": "odd",
+       "q": "material (par. 5)",
+       "options": [
+        "matter",
+        "things",
+        "transport"
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "Reading material means things to read; transport doesn’t fit."
+      },
+      {
+       "kind": "odd",
+       "q": "unload (par. 5)",
+       "options": [
+        "unpack",
+        "take down",
+        "pack"
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "Unload means take things off; pack is the opposite."
+      }
+     ],
+     "fa": "کلمه‌ای که به بقیه نمی‌خورد را پیدا کن."
+    },
+    {
+     "type": "exercise",
+     "id": "u10-p1-ex-v-b",
+     "title": "B. Fill in the Blanks",
+     "instruction": "Fill in the blanks with the words in bold from A. Use the correct forms.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "fill",
+       "q": "It took hours to ___ the car because we had so much luggage.",
+       "answer": [
+        "unload"
+       ],
+       "bank": [
+        "remote",
+        "efficient",
+        "break down",
+        "eagerly",
+        "material",
+        "unload"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "My cell phone doesn’t work in ___ areas like the mountains.",
+       "answer": [
+        "remote"
+       ],
+       "bank": [
+        "remote",
+        "efficient",
+        "break down",
+        "eagerly",
+        "material",
+        "unload"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "I was late for class yesterday because the bus ___ .",
+       "answer": [
+        "broke down"
+       ],
+       "bank": [
+        "remote",
+        "efficient",
+        "break down",
+        "eagerly",
+        "material",
+        "unload"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "Hundreds of fans are waiting ___ for Johnny Depp to arrive at the movie theater.",
+       "answer": [
+        "eagerly"
+       ],
+       "bank": [
+        "remote",
+        "efficient",
+        "break down",
+        "eagerly",
+        "material",
+        "unload"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "I take lecture notes on my laptop because it’s more ___ than taking notes by hand.",
+       "answer": [
+        "efficient"
+       ],
+       "bank": [
+        "remote",
+        "efficient",
+        "break down",
+        "eagerly",
+        "material",
+        "unload"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "I got bored waiting at reception because the only reading ___ they had was old magazines.",
+       "answer": [
+        "material"
+       ],
+       "bank": [
+        "remote",
+        "efficient",
+        "break down",
+        "eagerly",
+        "material",
+        "unload"
+       ]
+      }
+     ],
+     "fa": "جاهای خالی را با کلمه‌های پررنگ تمرین A (با شکل درست) پر کن."
+    },
+    {
+     "id": "u10-p1-b08",
+     "type": "heading",
+     "level": 2,
+     "text": "What’s Your Opinion?"
+    },
+    {
+     "type": "exercise",
+     "id": "u10-p1-ex-op-a",
+     "title": "A. Northern Kenya and Your Country",
+     "instruction": "Check (✔) the statements that are true for northern Kenya. Then check (✔) those that are true for your country.",
+     "ref": "u10-p1-b04",
+     "items": [
+      {
+       "kind": "tf",
+       "q": "Northern Kenya: Most people can get books easily.",
+       "answer": false,
+       "explain": "Not true: villagers cannot afford books and the only library was far away (par. 2).",
+       "labels": [
+        "✔",
+        "—"
+       ]
+      },
+      {
+       "kind": "tf",
+       "q": "Northern Kenya: Most people have Internet access.",
+       "answer": false,
+       "explain": "Not true: they cannot afford books, “let alone have access to the Internet” (par. 2).",
+       "labels": [
+        "✔",
+        "—"
+       ]
+      },
+      {
+       "kind": "tf",
+       "q": "Northern Kenya: There are mobile libraries.",
+       "answer": true,
+       "explain": "True: the Camel Library is a mobile library (par. 3).",
+       "labels": [
+        "✔",
+        "—"
+       ]
+      },
+      {
+       "kind": "tf",
+       "q": "Northern Kenya: Camels are the most efficient form of transportation.",
+       "answer": true,
+       "explain": "True: “Camels are often the most efficient form of transportation in Northern Kenya” (par. 3).",
+       "labels": [
+        "✔",
+        "—"
+       ]
+      },
+      {
+       "kind": "tf",
+       "q": "Northern Kenya: Children learn English in school.",
+       "answer": true,
+       "explain": "True: children learn English as a foreign language in school (par. 6).",
+       "labels": [
+        "✔",
+        "—"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "Your country: Which of the five statements are true for your country?",
+       "model": "In my country, most people can get books easily and most people have Internet access. Children learn English in school. There are not many mobile libraries, and cars are the most efficient transportation, not camels."
+      }
+     ],
+     "fa": "جمله‌هایی را که برای شمال کنیا و برای کشور خودت درست است علامت بزن."
+    },
+    {
+     "type": "exercise",
+     "id": "u10-p1-ex-op-b",
+     "title": "B. Discussion",
+     "instruction": "Discuss your answers with a partner.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Which things are the same in your country and northern Kenya? Which things are different?",
+       "model": "In both places, children learn English in school. But in my country, people can get books and use the Internet easily, and we use cars and buses, not camels."
+      }
+     ],
+     "fa": "جواب‌هایت را با هم‌کلاسی‌ات مقایسه کن."
+    }
+   ]
+  },
+  {
+   "id": "u10-p2",
+   "title": "Part 2: A Living Legend?",
+   "kind": "part2",
+   "blocks": [
+    {
+     "id": "u10-p2-b01",
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading"
+    },
+    {
+     "type": "exercise",
+     "id": "u10-p2-ex-pre",
+     "title": "Before Reading",
+     "instruction": "Discuss the questions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "How long do turtles live?",
+       "model": "Turtles can live a very long time. Some giant turtles live for more than 100 years."
+      },
+      {
+       "kind": "open",
+       "q": "Do you know what a legend is?",
+       "model": "Yes. A legend is an old story from the past. Many people know it, but it may not be true."
+      }
+     ],
+     "fa": "درباره‌ی سوال‌ها بحث کن."
+    },
+    {
+     "id": "u10-p2-b02",
+     "type": "skill",
+     "title": "Fluency Strategy: Predicting the Topic",
+     "text": "You can often predict the topic before you read. The topic is the general subject of the text. Look at the title and the pictures in the text. These will give you clues about the topic."
+    },
+    {
+     "type": "exercise",
+     "id": "u10-p2-ex-a",
+     "title": "A. Predicting the Topic",
+     "instruction": "Use the strategy to predict the topic. Then skim to check your answer.",
+     "ref": "u10-p2-b03",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "What is the topic of the text?",
+       "options": [
+        "Protecting the environment for turtles.",
+        "A famous turtle living in Vietnam.",
+        "Legends from around the world."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "The text is about the Hoan Kiem turtle in Hanoi, Vietnam, and its legend."
+      }
+     ],
+     "fa": "با کمک عنوان و تصویر، موضوع متن را حدس بزن؛ بعد سریع نگاه کن و جوابت را بررسی کن."
+    },
+    {
+     "type": "exercise",
+     "id": "u10-p2-ex-b",
+     "title": "B. Timed Reading",
+     "instruction": "Read the whole text quickly. Record your reading time below and in the chart on page 169.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "Start: ___  Finish: ___  Reading Time: ___"
+      }
+     ],
+     "fa": "کل متن را سریع بخوان و زمانت را ثبت کن."
+    },
+    {
+     "id": "u10-p2-b03",
+     "type": "reading",
+     "title": "A Living Legend?",
+     "words": 405,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "Hoan Kiem Lake is an oasis of calm in the middle of the city of Hanoi.",
+        "Local people and tourists don’t just come here to escape from the noise of the city.",
+        "They also hope to see the famous Hoan Kiem turtle."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "The legend of the Hoan Kiem turtle is well known in Vietnam.",
+        "The legend goes back to the fifteenth century, when China ruled the country.",
+        "According to the story, the gods gave a magic sword to the Vietnamese ruler, Emperor Le Loi.",
+        "They told him to use it to defeat the Chinese army.",
+        "After he defeated the Chinese, Le Loi was in a boat on a beautiful lake.",
+        "A giant turtle rose out of the water and told him to return the sword.",
+        "Before the Emperor could speak, the sword flew out of his hand and into the turtle’s mouth.",
+        "The turtle then disappeared into the lake, and returned the sword to the gods.",
+        "From that day on, the lake was known as the Ho Hoan Kiem, or the Lake of the Returned Sword."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "Some people think the legend of the turtle is just a story.",
+        "However, some scientists say the lake really is home to a unique species of giant turtle.",
+        "There have been many sightings of the turtles over the years.",
+        "Three turtles were seen in the 1960s.",
+        "Researchers say the turtles are around two meters long, and weigh about 200 kilograms."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "Dr. Ha Dinh Duc, a professor at Hanoi National University, has studied the Hoan Kiem turtles since 1991.",
+        "He believes one of these turtles is the turtle in the legend.",
+        "This would make it at least 550 years old.",
+        "The first time Dr. Duc saw one of the giant turtles was in 1991.",
+        "Until then, he had believed the turtles had all died.",
+        "He says it was love at first sight."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "He believes there now may only be one giant turtle left in the lake.",
+        "If so, then it may be the last of its kind in the world.",
+        "Dr. Duc has searched elsewhere in Vietnam and China for more, but he has only been able to find bones."
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "Dr. Duc has promised to protect the turtle, which he calls “great grandfather.”",
+        "He believes the lake should remain a safe environment for the turtle.",
+        "There is now a plan to clean up the lake, so that the turtle will survive in real life as well as in the legend."
+       ]
+      }
+     ],
+     "source": "CD 2 Track 12"
+    },
+    {
+     "id": "u10-p2-b04",
+     "type": "heading",
+     "level": 2,
+     "text": "Checking Fluency and Comprehension"
+    },
+    {
+     "type": "exercise",
+     "id": "u10-p2-ex-cf-a",
+     "title": "A. Comprehension",
+     "instruction": "Answer the questions. Do not look back at the text.",
+     "ref": "u10-p2-b03",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "Why is the Hoan Kiem turtle famous?",
+       "options": [
+        "Because it is the biggest turtle in the world.",
+        "Because it is thought to be the turtle in a famous legend.",
+        "Because it lives in the middle of a city."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Dr. Duc believes it is the turtle in the legend of the Returned Sword (par. 2, 4)."
+      },
+      {
+       "kind": "mcq",
+       "q": "According to the legend, how did Emperor Le Loi get the magic sword?",
+       "options": [
+        "He was given it by the turtle.",
+        "He found it in the middle of the lake.",
+        "He was given it by the gods."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "“The gods gave a magic sword to the Vietnamese ruler, Emperor Le Loi” (par. 2)."
+      },
+      {
+       "kind": "mcq",
+       "q": "According to Dr. Ha Dinh Duc, how old is the turtle?",
+       "options": [
+        "Over 200 years old.",
+        "Over 300 years old.",
+        "Over 500 years old."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "If it is the turtle in the legend, it is “at least 550 years old” (par. 4)."
+      },
+      {
+       "kind": "mcq",
+       "q": "Who has the nickname “great grandfather”?",
+       "options": [
+        "The turtle.",
+        "Dr. Ha Dinh Duc.",
+        "Emperor Le Loi."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Dr. Duc calls the turtle “great grandfather” (par. 6)."
+      },
+      {
+       "kind": "mcq",
+       "q": "How does Dr. Ha Dinh Duc think the turtle should be protected?",
+       "options": [
+        "By not letting people get too close to the lake.",
+        "By protecting the environment of the lake.",
+        "By making the legend more well known."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "He believes the lake should remain a safe environment; there is a plan to clean up the lake (par. 6)."
+      }
+     ],
+     "fa": "بدون نگاه کردن به متن، به سوال‌ها جواب بده."
+    },
+    {
+     "type": "exercise",
+     "id": "u10-p2-ex-cf-b",
+     "title": "B. Score",
+     "instruction": "Check your answers with a partner. Record your score on page 169.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "note",
+       "q": "Record your score in the chart on page 169."
+      }
+     ],
+     "fa": "جواب‌هایت را با هم‌کلاسی‌ات چک کن و نمره‌ات را ثبت کن."
+    },
+    {
+     "id": "u10-p2-b05",
+     "type": "heading",
+     "level": 2,
+     "text": "Expanding Vocabulary"
+    },
+    {
+     "type": "exercise",
+     "id": "u10-p2-ex-ev-a",
+     "title": "A. Suffixes -ist, -er, -or",
+     "instruction": "Find six nouns in the text which end in the suffixes –ist, –er, or –or. Complete the chart. Can you think of any more?",
+     "ref": "u10-p2-b03",
+     "items": [
+      {
+       "kind": "fill",
+       "q": "–ist (par. 1): ___",
+       "answer": [
+        "tourist"
+       ],
+       "alts": [
+        [
+         "tourists"
+        ]
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "–ist (par. 3): ___",
+       "answer": [
+        "scientist"
+       ],
+       "alts": [
+        [
+         "scientists"
+        ]
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "–er (par. 2): ___",
+       "answer": [
+        "ruler"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "–er (par. 3): ___",
+       "answer": [
+        "researcher"
+       ],
+       "alts": [
+        [
+         "researchers"
+        ]
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "–or (par. 2): ___",
+       "answer": [
+        "Emperor"
+       ],
+       "alts": [
+        [
+         "emperor"
+        ]
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "–or (par. 4): ___",
+       "answer": [
+        "professor"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "Can you think of any more nouns with –ist, –er, or –or?",
+       "model": "–ist: artist, dentist, pianist; –er: teacher, driver, singer; –or: actor, doctor, visitor."
+      }
+     ],
+     "fa": "شش اسم با پسوندهای ist-، er- و or- در متن پیدا کن."
+    },
+    {
+     "type": "exercise",
+     "id": "u10-p2-ex-ev-b",
+     "title": "B. Definitions",
+     "instruction": "Use the nouns from A to complete the definitions.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "fill",
+       "q": "A/An ___ is someone who leads a country.",
+       "answer": [
+        "ruler"
+       ],
+       "bank": [
+        "ruler",
+        "emperor",
+        "scientist",
+        "professor",
+        "researcher",
+        "tourist"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "A/An ___ is someone who leads an empire.",
+       "answer": [
+        "emperor"
+       ],
+       "bank": [
+        "ruler",
+        "emperor",
+        "scientist",
+        "professor",
+        "researcher",
+        "tourist"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "A/An ___ is an expert in biology, chemistry, or physics.",
+       "answer": [
+        "scientist"
+       ],
+       "bank": [
+        "ruler",
+        "emperor",
+        "scientist",
+        "professor",
+        "researcher",
+        "tourist"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "A/An ___ is a university teacher.",
+       "answer": [
+        "professor"
+       ],
+       "bank": [
+        "ruler",
+        "emperor",
+        "scientist",
+        "professor",
+        "researcher",
+        "tourist"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "A/An ___ is someone who studies a subject in detail.",
+       "answer": [
+        "researcher"
+       ],
+       "bank": [
+        "ruler",
+        "emperor",
+        "scientist",
+        "professor",
+        "researcher",
+        "tourist"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "A/An ___ is someone who visits a place on vacation.",
+       "answer": [
+        "tourist"
+       ],
+       "bank": [
+        "ruler",
+        "emperor",
+        "scientist",
+        "professor",
+        "researcher",
+        "tourist"
+       ]
+      }
+     ],
+     "fa": "با اسم‌های تمرین A تعریف‌ها را کامل کن."
+    },
+    {
+     "id": "u10-p2-b06",
+     "type": "heading",
+     "level": 2,
+     "text": "What’s Your Opinion?"
+    },
+    {
+     "type": "exercise",
+     "id": "u10-p2-ex-op-a",
+     "title": "A. Your Opinion",
+     "instruction": "Answer the questions for yourself.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Do you believe a turtle can live more than 500 years?",
+       "model": "No, I don’t. I know some turtles live more than 100 years, but 500 years is too long."
+      },
+      {
+       "kind": "open",
+       "q": "Do you think the legend could be true?",
+       "model": "No, I don’t think so. A turtle can’t talk, and a sword can’t fly. But maybe part of the story is true."
+      },
+      {
+       "kind": "open",
+       "q": "Do you think the Hoan Kiem turtle is the one in the legend?",
+       "model": "I don’t think so. It is probably a very old turtle, but not 550 years old."
+      },
+      {
+       "kind": "open",
+       "q": "Do you think the professor will be able to protect the turtle in the future?",
+       "model": "Yes, I think so. If they clean up the lake, the turtle will be safer."
+      },
+      {
+       "kind": "open",
+       "q": "Do you know any other legends about animals?",
+       "model": "Yes. In Iran, there is the legend of the Simorgh, a big magic bird that helped Zal in the Shahnameh."
+      }
+     ],
+     "fa": "به سوال‌ها برای خودت جواب بده."
+    },
+    {
+     "type": "exercise",
+     "id": "u10-p2-ex-op-b",
+     "title": "B. Discussion",
+     "instruction": "Ask a partner the same questions. Discuss your answers. Give reasons for your answers.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Ask your partner the questions in A. Are your answers the same? Why or why not?",
+       "model": "My partner thinks the legend could be true, but I don’t. We both think the professor can protect the turtle if the lake is clean."
+      }
+     ],
+     "fa": "همین سوال‌ها را از هم‌کلاسی‌ات بپرس و دلیل بیاور."
+    },
+    {
+     "id": "u10-p2-b07",
+     "type": "heading",
+     "level": 2,
+     "text": "Increasing Fluency"
+    },
+    {
+     "type": "exercise",
+     "id": "u10-p2-ex-if",
+     "title": "Increasing Fluency",
+     "instruction": "Scan the line to find the word on the left. Words may appear more than once. Can you finish in 15 seconds?",
+     "ref": null,
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "known",
+       "options": [
+        "known",
+        "know",
+        "noun",
+        "knows",
+        "known"
+       ],
+       "answer": [
+        0,
+        4
+       ],
+       "explain": "“known” appears in column(s) a, e."
+      },
+      {
+       "kind": "mcq",
+       "q": "one",
+       "options": [
+        "ore",
+        "one",
+        "one",
+        "owe",
+        "lone"
+       ],
+       "answer": [
+        1,
+        2
+       ],
+       "explain": "“one” appears in column(s) b, c."
+      },
+      {
+       "kind": "mcq",
+       "q": "story",
+       "options": [
+        "store",
+        "stony",
+        "stop",
+        "story",
+        "story"
+       ],
+       "answer": [
+        3,
+        4
+       ],
+       "explain": "“story” appears in column(s) d, e."
+      },
+      {
+       "kind": "mcq",
+       "q": "last",
+       "options": [
+        "last",
+        "lost",
+        "last",
+        "list",
+        "lest"
+       ],
+       "answer": [
+        0,
+        2
+       ],
+       "explain": "“last” appears in column(s) a, c."
+      },
+      {
+       "kind": "mcq",
+       "q": "weigh",
+       "options": [
+        "weight",
+        "might",
+        "weigh",
+        "weigh",
+        "sleigh"
+       ],
+       "answer": [
+        2,
+        3
+       ],
+       "explain": "“weigh” appears in column(s) c, d."
+      },
+      {
+       "kind": "mcq",
+       "q": "safe",
+       "options": [
+        "sale",
+        "safe",
+        "sage",
+        "safer",
+        "safe"
+       ],
+       "answer": [
+        1,
+        4
+       ],
+       "explain": "“safe” appears in column(s) b, e."
+      },
+      {
+       "kind": "mcq",
+       "q": "plan",
+       "options": [
+        "plan",
+        "plant",
+        "pram",
+        "pain",
+        "plan"
+       ],
+       "answer": [
+        0,
+        4
+       ],
+       "explain": "“plan” appears in column(s) a, e."
+      },
+      {
+       "kind": "mcq",
+       "q": "bones",
+       "options": [
+        "bone",
+        "bores",
+        "bones",
+        "tones",
+        "gone"
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "“bones” appears in column(s) c."
+      }
+     ],
+     "fa": "کلمه‌ی سمت چپ را در هر ردیف سریع پیدا کن (ممکن است بیش از یک بار باشد)."
+    }
+   ]
+  },
+  {
+   "id": "u10-er",
+   "title": "Extensive Reading 10: The Coldest Place on Earth",
+   "kind": "extensive",
+   "blocks": [
+    {
+     "id": "u10-er-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Extensive Reading 10: The Coldest Place on Earth"
+    },
+    {
+     "id": "u10-er-b02",
+     "type": "skill",
+     "title": "Introduction",
+     "text": "This extract from an Oxford Bookworms reader gives you the opportunity to read more in English. The more you read, the faster and more fluent you will become. The Coldest Place on Earth is set in 1910. It is a true story about a Norwegian man named Roald Amundsen. He has gathered a team of men to go with him to the North Pole. It will be a long journey by sea—first sailing south around Cape Horn in South America, then north up to Alaska, then across ice, with skis and dogs, to the Arctic and the North Pole. But Amundsen has a change of plan which the other men don’t yet know about. He wants to go to the South Pole, in Antarctica, instead. The extract you will read begins with Amundsen and his friends on the ship. They need to get the dogs that will help them cross the ice."
+    },
+    {
+     "id": "u10-er-b03",
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading"
+    },
+    {
+     "type": "exercise",
+     "id": "u10-er-ex-pre-a",
+     "title": "A. Predict",
+     "instruction": "What do you think will happen in the extract? Check (✔) your answers.",
+     "ref": "u10-er-b05",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "What happens in the extract? (Make your prediction, then check after reading.)",
+       "options": [
+        "Amundsen will get the dogs and begin the journey.",
+        "Amundsen will not find the dogs he needs.",
+        "Amundsen will tell the men about the change of plan, and they will be angry.",
+        "Amundsen will tell the men about the change of plan, and they will be excited."
+       ],
+       "answer": [
+        0,
+        3
+       ],
+       "explain": "He gets 99 dogs and the Fram sails; when he tells the men about the South Pole, Bjaaland is excited and says “It’s a wonderful idea.”"
+      }
+     ],
+     "fa": "حدس بزن در این بخش چه اتفاقی می‌افتد."
+    },
+    {
+     "id": "u10-er-b04",
+     "type": "instruction",
+     "text": "B. Now read the extract to see what happens.",
+     "fa": "حالا متن را بخوان تا ببینی چه اتفاقی می‌افتد."
+    },
+    {
+     "id": "u10-er-b05",
+     "type": "reading",
+     "title": "The Coldest Place on Earth",
+     "words": 720,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "The ship’s name was Fram, and the man was Roald Amundsen.",
+        "The Fram was the most beautiful ship on earth, Amundsen thought.",
+        "His friends were the best skiers on earth, too.",
+        "One of them, Olav Bjaaland, smiled at him."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "“North Pole, here we come, Captain,” he said."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "“Yes.” Amundsen said.",
+        "His friends could not see his face in the dark.",
+        "“Fram is going to the Arctic.”"
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "Everyone on the Fram was ready to go to the North Pole, to the Arctic.",
+        "Amundsen wanted to go there, too.",
+        "But first he wanted to go south.",
+        "His friends didn’t know that."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "At midnight on June 6th, the Fram moved quietly away from Amundsen’s house, out to sea."
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "The Fram went to an island in the south of Norway.",
+        "It was a very little island, with only one small wooden house, two trees, and nearly a hundred dogs."
+       ]
+      },
+      {
+       "n": 7,
+       "sentences": [
+        "“Look at that!” Bjaaland said.",
+        "“It’s an island of dogs!",
+        "There are dogs in the water, near the trees, on the house—dogs everywhere!”"
+       ]
+      },
+      {
+       "n": 8,
+       "sentences": [
+        "Two men came out of the house.",
+        "“Hassel!",
+        "Lindstrom!” Amundsen said.",
+        "“It’s good to see you!",
+        "How many dogs do you have for me?”"
+       ]
+      },
+      {
+       "n": 9,
+       "sentences": [
+        "“Ninety-nine, Roald,” said Hassel.",
+        "“The best ninety-nine dogs from Greenland.",
+        "And they’re very happy!",
+        "They don’t work; they just eat and play all day!",
+        "They’re having a wonderful summer here!”"
+       ]
+      },
+      {
+       "n": 10,
+       "sentences": [
+        "“Good, good.” Amundsen laughed.",
+        "“But that’s finished now.",
+        "Hey, Bjaaland!",
+        "Stop laughing—come down here and help me.",
+        "Let’s get all these dogs onto the ship!”"
+       ]
+      },
+      {
+       "n": 11,
+       "sentences": [
+        "It was not easy.",
+        "The dogs were fat and strong, and they didn’t want to go on the ship.",
+        "But at last, after three hours’ hard work, all ninety-nine were on the ship, and the Fram went out to sea again."
+       ]
+      },
+      {
+       "n": 12,
+       "sentences": [
+        "The men were not happy.",
+        "The weather was bad, the dogs were dirty, and some of the men were sick.",
+        "They began to ask questions."
+       ]
+      },
+      {
+       "n": 13,
+       "sentences": [
+        "“Why are we bringing dogs with us?” asked one man, Johansen.",
+        "“We’re going thousands of kilometers south, past Cape Horn, and then north to Alaska.",
+        "Why not wait, and get dogs in Alaska?”"
+       ]
+      },
+      {
+       "n": 14,
+       "sentences": [
+        "“Don’t ask me,” said his friend, Helmer Hanssen, “I don’t understand it.”"
+       ]
+      },
+      {
+       "n": 15,
+       "sentences": [
+        "The men talked for a long time.",
+        "Then, on September 9th, Amundsen called everyone to the back of the ship.",
+        "He stood quietly and looked at them.",
+        "Behind him was a big map.",
+        "It was not a map of the Arctic.",
+        "It was a map of Antarctica."
+       ]
+      },
+      {
+       "n": 16,
+       "sentences": [
+        "Bjaaland looked at Helmer Hanssen, and laughed.",
+        "Then Amundsen began to speak."
+       ]
+      },
+      {
+       "n": 17,
+       "sentences": [
+        "“Boys,” he said.",
+        "“I know you are unhappy.",
+        "You often ask me difficult questions, and I don’t answer.",
+        "Well, I’m going to answer all those questions now, today."
+       ]
+      },
+      {
+       "n": 18,
+       "sentences": [
+        "“We began to work for this journey two years ago.",
+        "Then, we wanted to be the first men at the North Pole.",
+        "But last year, Peary, an American, found the North Pole.",
+        "So America was first to the North Pole, not Norway.",
+        "We’re going there, but we’re too late.”"
+       ]
+      },
+      {
+       "n": 19,
+       "sentences": [
+        "“I don’t understand this,” Bjaaland thought.",
+        "“Why is Amundsen talking about the North Pole, with a map of Antarctica behind him?”"
+       ]
+      },
+      {
+       "n": 20,
+       "sentences": [
+        "Amundsen stopped for a minute, and looked at all the men slowly.",
+        "No one said anything."
+       ]
+      },
+      {
+       "n": 21,
+       "sentences": [
+        "“We have to go a long way south before we get to Alaska,” he said.",
+        "“Very near Antarctica, you know.",
+        "And Captain Scott, the Englishman, is going to the South Pole this year.",
+        "He wants to put his British flag there.",
+        "An American flag at the North Pole, a British flag at the South Pole.”"
+       ]
+      },
+      {
+       "n": 22,
+       "sentences": [
+        "Bjaaland began to understand.",
+        "He started to smile and couldn’t stop.",
+        "He was warm and excited."
+       ]
+      },
+      {
+       "n": 23,
+       "sentences": [
+        "“Well, boys,” Amundsen said slowly.",
+        "“Do we want the British to put their flag at the South Pole first?",
+        "How fast can we travel?",
+        "We have a lot of dogs, and some of the most wonderful skiers on earth—Bjaaland here is the best in Norway!",
+        "So I have an idea, boys.",
+        "Let’s go to the South Pole, and put the Norwegian flag there before the British!",
+        "What do you say?”"
+       ]
+      },
+      {
+       "n": 24,
+       "sentences": [
+        "For a minute or two it was very quiet.",
+        "Amundsen waited, and the men watched him and thought.",
+        "Then Bjaaland laughed."
+       ]
+      },
+      {
+       "n": 25,
+       "sentences": [
+        "“Yes!” he said.",
+        "“Why not?",
+        "It’s a ski race, isn’t it, and the English can’t ski!",
+        "It’s a wonderful idea, of course!",
+        "Let’s go!”"
+       ]
+      }
+     ],
+     "source": "Extract from The Coldest Place on Earth, by Tim Vicary, in the Oxford Bookworms Library, Oxford University Press. CD 2 Track 13. Total words: 720"
+    },
+    {
+     "id": "u10-er-b06",
+     "type": "heading",
+     "level": 2,
+     "text": "After Reading"
+    },
+    {
+     "type": "exercise",
+     "id": "u10-er-ex-ar",
+     "title": "After Reading",
+     "instruction": "Answer the questions.",
+     "ref": "u10-er-b05",
+     "items": [
+      {
+       "kind": "open",
+       "q": "Where do Amundsen’s friends think they’re going?",
+       "model": "They think they are going to the North Pole, in the Arctic.",
+       "keywords": [
+        "North Pole",
+        "Arctic"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "Which country’s flag is already at the North Pole?",
+       "model": "America’s flag. Peary, an American, found the North Pole first.",
+       "keywords": [
+        "America",
+        "American"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "What is Olav Bjaaland good at doing?",
+       "model": "He is good at skiing. He is the best skier in Norway.",
+       "keywords": [
+        "ski"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "Who is Captain Scott?",
+       "model": "He is an Englishman who is going to the South Pole this year. He wants to put the British flag there.",
+       "keywords": [
+        "Englishman",
+        "South Pole",
+        "British"
+       ]
+      }
+     ],
+     "fa": "به سوال‌ها جواب بده."
+    },
+    {
+     "id": "u10-er-b07",
+     "type": "heading",
+     "level": 2,
+     "text": "Thinking About the Story"
+    },
+    {
+     "type": "exercise",
+     "id": "u10-er-ex-ts-a",
+     "title": "A. Thinking About the Story",
+     "instruction": "Answer the questions.",
+     "ref": "u10-er-b05",
+     "items": [
+      {
+       "kind": "open",
+       "q": "Did you enjoy reading the extract? Do you want to read more about the race to the South Pole?",
+       "model": "Yes, I enjoyed it. I want to read more because I want to know who wins the race."
+      },
+      {
+       "kind": "open",
+       "q": "Do you think Amundsen and his men will get to the South Pole before the British?",
+       "model": "Yes, I think so. They have a lot of dogs and very good skiers, so they can travel fast."
+      },
+      {
+       "kind": "open",
+       "q": "Do you think all of the men and dogs will reach the South Pole?",
+       "model": "I think all the men will reach it, but maybe not all the dogs. The journey is very long and very cold."
+      }
+     ],
+     "fa": "به سوال‌ها جواب بده."
+    },
+    {
+     "type": "exercise",
+     "id": "u10-er-ex-ts-b",
+     "title": "B. Discussion",
+     "instruction": "Discuss your answer with your classmates.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Share your answers with your classmates. Do they agree with you?",
+       "model": "Most of my classmates think Amundsen will win the race, because the English can’t ski well."
+      }
+     ],
+     "fa": "جوابت را با هم‌کلاسی‌هایت در میان بگذار."
+    },
+    {
+     "id": "u10-er-b08",
+     "type": "heading",
+     "level": 2,
+     "text": "Timed Repeated Reading"
+    },
+    {
+     "type": "exercise",
+     "id": "u10-er-ex-trr",
+     "title": "Timed Repeated Reading",
+     "instruction": "How many words can you read in one minute? Follow the instructions to practice increasing your reading speed.",
+     "ref": "u10-er-b05",
+     "items": [
+      {
+       "kind": "note",
+       "q": "Time yourself. Read the extract for one minute. When you stop, underline the last word you read and write “first” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Go back to the beginning of the extract. Read again for one minute. Try to read faster this time. When you stop, underline the last word you read and write “second” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Go back to the beginning of the extract. Read again for one minute. Try to read even faster this time. When you stop, underline the last word you read and write “third” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Count the number of words you read each time. Record the three numbers on the Timed Repeated Reading Chart on page 169."
+      }
+     ],
+     "fa": "در یک دقیقه چند کلمه می‌توانی بخوانی؟ طبق مراحل تمرین کن."
+    },
+    {
+     "id": "u10-er-b09",
+     "type": "chart",
+     "title": "Timed Repeated Reading Chart",
+     "note": "Record your three one-minute word counts on the chart on page 169."
+    }
+   ]
+  }
+ ]
+}

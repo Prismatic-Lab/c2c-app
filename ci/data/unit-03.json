@@ -1,0 +1,1596 @@
+{
+ "schema": 1,
+ "id": "unit-03",
+ "number": 3,
+ "title": "The Supernatural",
+ "pages": [
+  29,
+  42
+ ],
+ "pdf_pages": [
+  35,
+  48
+ ],
+ "sections": [
+  {
+   "id": "u03-intro",
+   "title": "Unit 3: The Supernatural",
+   "kind": "intro",
+   "blocks": [
+    {
+     "id": "u03-intro-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Unit 3: The Supernatural"
+    },
+    {
+     "id": "u03-intro-b02",
+     "type": "skill",
+     "title": "Reading Strategies",
+     "text": "Comprehension: Finding Main Ideas in Paragraphs\nFluency: Predicting the Topic"
+    },
+    {
+     "id": "u03-intro-ex-warmup",
+     "type": "exercise",
+     "title": "Discuss the questions.",
+     "instruction": "Discuss the questions.",
+     "instruction_fa": "درباره‌ی این سؤال‌ها گفت‌وگو کن.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Have you ever asked someone to tell you what will happen in your future?",
+       "model": "No, I haven’t. But my aunt once read my future in a coffee cup, just for fun."
+      },
+      {
+       "kind": "open",
+       "q": "Are you superstitious? Do you believe in good and bad luck?",
+       "model": "Not really. I don’t believe in bad luck, but I sometimes say “knock on wood” when I talk about good things."
+      }
+     ]
+    },
+    {
+     "id": "u03-intro-b04",
+     "type": "instruction",
+     "text": "This unit is about the supernatural—things that cannot be explained by science. In Part 1, you will read about someone who says they have special abilities. In Part 2, you will read about beliefs around the world. The unit is followed by Extensive Reading 3, which is an extract from a book called The Phantom of the Opera. It is about a ghost that people believe lives in an opera house.",
+     "fa": "این درس درباره‌ی چیزهای ماوراءطبیعی است؛ چیزهایی که علم نمی‌تواند توضیح دهد."
+    }
+   ]
+  },
+  {
+   "id": "u03-p1",
+   "title": "Part 1: An Extra Sense?",
+   "kind": "part1",
+   "blocks": [
+    {
+     "id": "u03-p1-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Part 1: An Extra Sense?"
+    },
+    {
+     "id": "u03-p1-b02",
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading"
+    },
+    {
+     "id": "u03-p1-ex-before",
+     "type": "exercise",
+     "title": "Before Reading",
+     "instruction": "Discuss the questions.",
+     "instruction_fa": "درباره‌ی این سؤال‌ها گفت‌وگو کن.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "What is a “sixth sense”?",
+       "model": "It is a special sense, more than our five senses. People with a sixth sense can know things without seeing or hearing them.",
+       "keywords": [
+        "sense",
+        "know"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "Do some people know what will happen in the future?",
+       "model": "I don’t think so. Some people make good guesses, but nobody really knows the future."
+      }
+     ]
+    },
+    {
+     "id": "u03-p1-b04",
+     "type": "skill",
+     "title": "Comprehension Strategy: Finding Main Ideas in Paragraphs",
+     "text": "Every paragraph has a main idea. This is the most important thing the writer wants to say. The main idea is often near the beginning of the paragraph."
+    },
+    {
+     "id": "u03-p1-ex-a",
+     "type": "exercise",
+     "title": "A. Finding Main Ideas",
+     "instruction": "Read the text. Write the paragraph number with its main idea.",
+     "instruction_fa": "متن را بخوان و شماره‌ی هر پاراگراف را کنار ایده‌ی اصلی‌اش بنویس.",
+     "ref": "u03-r1",
+     "items": [
+      {
+       "kind": "match",
+       "left": [
+        "a. Naomi says she has psychic powers.",
+        "b. Psychics will continue to be popular in the future.",
+        "c. Many Americans believe in extrasensory perception.",
+        "d. Skeptics say ESP does not exist.",
+        "e. Carla is a client who believes in Naomi’s powers.",
+        "f. The term “ESP” dates back to the 1930s."
+       ],
+       "right": [
+        "Paragraph 1",
+        "Paragraph 2",
+        "Paragraph 3",
+        "Paragraph 4",
+        "Paragraph 5",
+        "Paragraph 6"
+       ],
+       "answer": [
+        0,
+        5,
+        2,
+        4,
+        1,
+        3
+       ],
+       "q": "Match each main idea with its paragraph. (a = 1 is done as an example.)"
+      }
+     ]
+    },
+    {
+     "id": "u03-p1-b06",
+     "type": "instruction",
+     "text": "B. Read the text again and answer the questions that follow.",
+     "fa": "متن را دوباره بخوان و به سؤال‌های بعد جواب بده."
+    },
+    {
+     "id": "u03-r1",
+     "type": "reading",
+     "title": "An Extra Sense?",
+     "words": 411,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "Naomi says that when the phone rings, she knows who is calling.",
+        "She knows, that is, before she picks up the phone.",
+        "She also knows what people are going to say before they say it.",
+        "Naomi says she is psychic.",
+        "She says she has a sixth sense, also known as “extrasensory perception,” or ESP.",
+        "Naomi works as a psychic in New York City.",
+        "She gives people advice about their careers, relationships, and many other areas of their lives.",
+        "She has had visits from some famous people, but she won’t say who."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "Carla, a 23-year-old shop assistant, is one of Naomi’s clients.",
+        "“She told me so many things about myself that she couldn’t have known,” says Carla.",
+        "“She knew I was engaged to be married.",
+        "She also said I didn’t like my job, and she was right both times!”",
+        "Naomi also advised Carla to take a course in graphic design.",
+        "Carla was amazed.",
+        "She had always wanted to do something more creative.",
+        "Now she has signed up for a design course in college."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "Carla is not alone.",
+        "Thousands of people visit psychics, and Americans spend 300 million dollars a year on telephone calls to psychic hotlines.",
+        "As many as half of all Americans believe in ESP."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "The term ESP was first used by researchers in the 1930s.",
+        "They did experiments with a pack of cards.",
+        "They asked people to predict what was on the cards.",
+        "The researchers believed people must be using an extra sense to predict some of the cards correctly."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "However, many people are skeptical about the idea of ESP.",
+        "They think it does not exist.",
+        "They say that, first of all, psychics just make good guesses.",
+        "They use clues, such as a client’s age and appearance, to guess things about their lives.",
+        "Some guesses turn out to be correct, while others do not.",
+        "However, clients often only remember the correct guesses.",
+        "They sometimes forget the times when the psychic is wrong.",
+        "Secondly, psychics often make a lot of very general statements.",
+        "These statements are true for many people, so they have a good chance of being right.",
+        "For example, a psychic may tell a client, “You are usually sociable, but you sometimes feel shy.”",
+        "This description is probably true for many people.",
+        "However, the client may think it is a unique description of himself or herself."
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "Skeptics and believers in ESP can probably agree on one prediction—people will continue to visit psychics like Naomi well into the future."
+       ]
+      }
+     ],
+     "audio": "CD 1 Track 8"
+    },
+    {
+     "id": "u03-p1-b08",
+     "type": "vocab",
+     "items": [
+      {
+       "word": "psychic",
+       "def": "having unusual powers, such as knowing what someone is thinking",
+       "example": "Naomi says she is psychic."
+      },
+      {
+       "word": "clients",
+       "def": "people who receive a service",
+       "example": "Carla, a 23-year-old shop assistant, is one of Naomi’s clients."
+      },
+      {
+       "word": "creative",
+       "def": "able to make new or different things",
+       "example": "She had always wanted to do something more creative."
+      },
+      {
+       "word": "predict",
+       "def": "say that something will happen in the future",
+       "example": "They asked people to predict what was on the cards."
+      },
+      {
+       "word": "skeptical",
+       "def": "doubtful that something is true",
+       "example": "Many people are skeptical about the idea of ESP."
+      },
+      {
+       "word": "unique",
+       "def": "being the only one; unusual",
+       "example": "The client may think it is a unique description of himself or herself."
+      }
+     ]
+    },
+    {
+     "id": "u03-p1-b09",
+     "type": "heading",
+     "level": 2,
+     "text": "Checking Comprehension"
+    },
+    {
+     "id": "u03-p1-ex-cc",
+     "type": "exercise",
+     "title": "Checking Comprehension",
+     "instruction": "Answer the questions.",
+     "instruction_fa": "به سؤال‌ها جواب بده.",
+     "ref": "u03-r1",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "What is the main topic of the article?",
+       "options": [
+        "Extrasensory perception.",
+        "Psychics working in New York.",
+        "The number of people who visit psychics."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "The whole article is about ESP: a psychic, a believer, the history of the term, and the skeptics’ view. b and c are details."
+      },
+      {
+       "kind": "mcq",
+       "q": "What does the author of the article think about ESP?",
+       "options": [
+        "It exists.",
+        "It doesn't exist.",
+        "The author doesn’t give an opinion."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "The author reports what believers and skeptics say but never gives a personal opinion."
+      },
+      {
+       "kind": "mcq",
+       "q": "What is true of Carla?",
+       "options": [
+        "Carla thinks Naomi made a lucky guess.",
+        "Carla didn't believe in ESP before visiting Naomi.",
+        "Carla believes Naomi has psychic powers."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "Carla says Naomi told her things “she couldn’t have known.” The text says nothing about what she believed before."
+      },
+      {
+       "kind": "mcq",
+       "q": "What did Carla do as a result of her visit to Naomi?",
+       "options": [
+        "She got engaged to be married.",
+        "She decided to visit Naomi regularly.",
+        "She decided to take a class."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "Paragraph 2: she signed up for a design course in college. She was already engaged before the visit."
+      },
+      {
+       "kind": "mcq",
+       "q": "Why did researchers first use the term ESP?",
+       "options": [
+        "To describe an extra sense.",
+        "To describe people who were good at guessing.",
+        "To describe people who had excellent sight and hearing."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Paragraph 4: the researchers believed people must be using an extra sense to predict the cards."
+      },
+      {
+       "kind": "mcq",
+       "q": "What might a skeptic NOT think about Carla's experience?",
+       "options": [
+        "Carla only remembered the correct things Naomi said.",
+        "Naomi used a sixth sense to tell Carla about her life.",
+        "Naomi used her five senses to make guesses about Carla."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Skeptics think ESP does not exist, so they would NOT say Naomi used a sixth sense. a and c are what skeptics say (par. 5)."
+      }
+     ]
+    },
+    {
+     "id": "u03-p1-b11",
+     "type": "heading",
+     "level": 2,
+     "text": "Looking at Vocabulary in Context"
+    },
+    {
+     "id": "u03-p1-ex-va",
+     "type": "exercise",
+     "title": "A. Vocabulary in Context",
+     "instruction": "Find the words in bold in the text. Match the definitions.",
+     "instruction_fa": "هر کلمه‌ی پررنگ را به تعریفش وصل کن.",
+     "ref": "u03-r1",
+     "items": [
+      {
+       "kind": "match",
+       "left": [
+        "1. psychic (par. 1)",
+        "2. clients (par. 2)",
+        "3. creative (par. 2)",
+        "4. predict (par. 4)",
+        "5. skeptical (par. 5)",
+        "6. unique (par. 5)"
+       ],
+       "right": [
+        "a. say that something will happen in the future",
+        "b. able to make new or different things",
+        "c. people who receive a service",
+        "d. doubtful that something is true",
+        "e. being the only one; unusual",
+        "f. having unusual powers, such as knowing what someone is thinking"
+       ],
+       "answer": [
+        5,
+        2,
+        1,
+        0,
+        3,
+        4
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u03-p1-ex-vb",
+     "type": "exercise",
+     "title": "B. Vocabulary in Context",
+     "instruction": "Fill in the blanks with the words from A.",
+     "instruction_fa": "جاهای خالی را با کلمه‌های تمرین A پر کن.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "fill",
+       "q": "My brother claims to have (1) ___ abilities.",
+       "answer": [
+        "psychic"
+       ],
+       "bank": [
+        "psychic",
+        "clients",
+        "creative",
+        "predict",
+        "skeptical",
+        "unique"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "He says that he can (2) ___ when good or bad luck will happen for someone.",
+       "answer": [
+        "predict"
+       ],
+       "bank": [
+        "psychic",
+        "clients",
+        "creative",
+        "predict",
+        "skeptical",
+        "unique"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "He thinks his powers are (3) ___ , but I think a lot of people say they can do the same thing.",
+       "answer": [
+        "unique"
+       ],
+       "bank": [
+        "psychic",
+        "clients",
+        "creative",
+        "predict",
+        "skeptical",
+        "unique"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "I am (4) ___ of his statements because I never believe anything he says.",
+       "answer": [
+        "skeptical"
+       ],
+       "bank": [
+        "psychic",
+        "clients",
+        "creative",
+        "predict",
+        "skeptical",
+        "unique"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "I think he is just lazy and he wants (5) ___ who will pay him money to hear that they will be rich and famous in the future.",
+       "answer": [
+        "clients"
+       ],
+       "bank": [
+        "psychic",
+        "clients",
+        "creative",
+        "predict",
+        "skeptical",
+        "unique"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "I think it would be better if he spent his time on a (6) ___ hobby like making art or music.",
+       "answer": [
+        "creative"
+       ],
+       "bank": [
+        "psychic",
+        "clients",
+        "creative",
+        "predict",
+        "skeptical",
+        "unique"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u03-p1-b14",
+     "type": "heading",
+     "level": 2,
+     "text": "What's Your Opinion?"
+    },
+    {
+     "id": "u03-p1-ex-op",
+     "type": "exercise",
+     "title": "What's Your Opinion?",
+     "instruction": "A. Interview other people in your class. For each question, find someone who answers “Yes” and write their name. B. Tell the rest of the class what you found out.",
+     "instruction_fa": "از هم‌کلاسی‌هایت این سؤال‌ها را بپرس و نام کسی را که «بله» می‌گوید بنویس.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Do you believe that you are psychic?",
+       "model": "No, I don’t. Sometimes I know who is calling, but I think it’s just a good guess."
+      },
+      {
+       "kind": "open",
+       "q": "Do you know someone who has a sixth sense?",
+       "model": "Yes. My grandmother often knows when something bad will happen in the family."
+      },
+      {
+       "kind": "open",
+       "q": "Do you not believe in stories about ESP?",
+       "model": "Yes, that’s right—I don’t believe them. I think psychics just make good guesses."
+      },
+      {
+       "kind": "open",
+       "q": "Do you want to be psychic?",
+       "model": "No. I don’t want to know the future. Life is more interesting when it’s a surprise."
+      },
+      {
+       "kind": "open",
+       "q": "Have you visited a psychic?",
+       "model": "No, I haven’t, and I don’t want to spend money on it."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u03-p2",
+   "title": "Part 2: Unlucky for Some?",
+   "kind": "part2",
+   "blocks": [
+    {
+     "id": "u03-p2-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Part 2: Unlucky for Some?"
+    },
+    {
+     "id": "u03-p2-b02",
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading"
+    },
+    {
+     "id": "u03-p2-ex-before",
+     "type": "exercise",
+     "title": "Before Reading",
+     "instruction": "Discuss what you would do in this situation.",
+     "instruction_fa": "در این موقعیت چه کار می‌کنی؟ گفت‌وگو کن.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "You arrive at a hotel. Your room number is an unlucky number. What would you do? a. Ask the hotel to change your room. b. Stay in the room feeling uncomfortable. c. Not care about it at all.",
+       "model": "I would choose c. I don’t care about unlucky numbers. A room number can’t bring bad luck.",
+       "keywords": [
+        "a",
+        "b",
+        "c"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u03-p2-b04",
+     "type": "skill",
+     "title": "Fluency Strategy: Predicting the Topic",
+     "text": "You can often predict the topic before you read. The topic is the general subject of the text. Look at the title and the pictures in the text. These will give you clues about the topic."
+    },
+    {
+     "id": "u03-p2-ex-a",
+     "type": "exercise",
+     "title": "A. Predicting the Topic",
+     "instruction": "Use the strategy to predict the topic. Then skim to check your answer.",
+     "instruction_fa": "از روی عنوان و تصویرها موضوع متن را حدس بزن، بعد سریع بخوان و چک کن.",
+     "ref": "u03-r2",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "What is the topic of the text?",
+       "options": [
+        "Lucky people",
+        "Unlucky numbers",
+        "Superstitions"
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "The text is about many superstitions (numbers, chopsticks, mirrors, washing your hair). Unlucky numbers are only one part."
+      }
+     ]
+    },
+    {
+     "id": "u03-p2-ex-b",
+     "type": "exercise",
+     "title": "B. Timed Reading",
+     "instruction": "Read the whole text quickly. Record your reading time in the chart below and on page 169.",
+     "instruction_fa": "کل متن را سریع بخوان و زمانت را ثبت کن.",
+     "ref": "u03-r2",
+     "items": [
+      {
+       "kind": "note",
+       "q": "Start: ___  Finish: ___  Reading Time: ___"
+      }
+     ]
+    },
+    {
+     "id": "u03-r2",
+     "type": "reading",
+     "title": "Unlucky for Some?",
+     "words": 403,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "An apple a day keeps the doctor away.",
+        "If you step on a crack, you’ll break your mother’s back.",
+        "Don’t sweep your house on New Year’s Day or you will sweep good fortune away.",
+        "If you wash your hair on the day of a test, the water will clean your memory and you will forget everything you studied.",
+        "If you break a mirror, seven years of bad luck is unavoidable.",
+        "These are examples of some the many superstitions around the world."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "A superstition is a belief that is not based on science.",
+        "Many of these beliefs date back hundreds of years ago, when unexplained events were thought to bring bad luck.",
+        "Even in the age of modern science, superstitions continue to affect people’s behavior."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "Many superstitions are related to numbers.",
+        "In some Western cultures, the number 13 is thought to be unlucky.",
+        "Some hotels skip 13 when they number their floors.",
+        "Friday the thirteenth is seen as an unlucky date in many countries.",
+        "In China, Japan, and Korea, the word for the number 4 sounds like the word for death, so it is also considered unlucky.",
+        "In many buildings, the fourth floor is skipped.",
+        "The floor numbers go from 3 to 5, or the fourth floor is labeled F instead of 4."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "Superstitions are often linked to everyday objects.",
+        "In Korea, if a woman holds her chopsticks too close to the tip, she is warned that it will take her a long time to get married.",
+        "Dropping your chopsticks in China will bring bad luck.",
+        "If you find an uneven pair of chopsticks at your table, you will miss your next boat, train, or plane."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "One recent study suggested that people who believe in superstitions actually seem to have more bad luck than other people.",
+        "For example, people who believe that Friday the thirteenth is unlucky seem to have more accidents on that date.",
+        "The cause of this bad luck is not the date itself.",
+        "Instead, say the researchers, people may actually behave differently on that date.",
+        "People who believe 13 is unlucky may feel more nervous and uncomfortable, which may lead them to drive badly, for example.",
+        "People who don’t believe 13 is unlucky are unaffected."
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "Even people who are not superstitious sometimes stop and think before certain actions.",
+        "For your next test, do you think washing your hair will make you forget all the answers?",
+        "Do you want to risk it?"
+       ]
+      }
+     ],
+     "audio": "CD 1 Track 9",
+     "timed": true
+    },
+    {
+     "id": "u03-p2-b08",
+     "type": "heading",
+     "level": 2,
+     "text": "Checking Fluency and Comprehension"
+    },
+    {
+     "id": "u03-p2-ex-cf",
+     "type": "exercise",
+     "title": "A. Checking Fluency and Comprehension",
+     "instruction": "Answer the questions. Do not look back at the text.",
+     "instruction_fa": "بدون نگاه کردن به متن به سؤال‌ها جواب بده.",
+     "ref": "u03-r2",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "What is the main purpose of the article?",
+       "options": [
+        "To give examples of study tips.",
+        "To describe different superstitions.",
+        "To explain why some numbers are unlucky."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "The article describes superstitions from many countries; numbers are only one example."
+      },
+      {
+       "kind": "mcq",
+       "q": "How do some hotels number their floors?",
+       "options": [
+        "Eleven, twelve, fourteen, fifteen.",
+        "Eleven, twelve, thirteen, fourteen.",
+        "Eleven, thirteen, fourteen, fifteen."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Paragraph 3: some hotels skip 13 when they number their floors."
+      },
+      {
+       "kind": "mcq",
+       "q": "What do some people believe might happen if you drop your chopsticks?",
+       "options": [
+        "You might never get married.",
+        "You might be late for a flight.",
+        "You might have bad luck."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "Paragraph 4: “Dropping your chopsticks in China will bring bad luck.”"
+      },
+      {
+       "kind": "mcq",
+       "q": "Why is the number 4 unlucky in some countries?",
+       "options": [
+        "Because it is an unlucky date.",
+        "Because it is not a floor in many buildings.",
+        "Because it sounds like the word for death in some languages."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "Paragraph 3: in China, Japan, and Korea the word for 4 sounds like the word for death."
+      },
+      {
+       "kind": "mcq",
+       "q": "Why do researchers believe people have more accidents on Friday the thirteenth?",
+       "options": [
+        "Because they are nervous.",
+        "Because they have bad luck.",
+        "Because they don't believe in good luck."
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Paragraph 5: people who believe 13 is unlucky may feel more nervous and uncomfortable and drive badly."
+      }
+     ]
+    },
+    {
+     "id": "u03-p2-b10",
+     "type": "instruction",
+     "text": "B. Check your answers with a partner. Record your score on page 169.",
+     "fa": "جواب‌هایت را با هم‌کلاسی‌ات چک کن و نمره‌ات را ثبت کن."
+    },
+    {
+     "id": "u03-p2-b11",
+     "type": "heading",
+     "level": 2,
+     "text": "Expanding Vocabulary"
+    },
+    {
+     "id": "u03-p2-ex-eva",
+     "type": "exercise",
+     "title": "A. Prefixes",
+     "instruction": "The prefix un- gives words the opposite meaning. Scan the text for six words beginning with un-. Then use them to complete the definitions.",
+     "instruction_fa": "شش کلمه که با un- شروع می‌شوند در متن پیدا کن و با آن‌ها تعریف‌ها را کامل کن.",
+     "ref": "u03-r2",
+     "items": [
+      {
+       "kind": "fill",
+       "q": "Someone who doesn’t feel calm and relaxed is ___ .",
+       "answer": [
+        "uncomfortable"
+       ],
+       "explain": "Paragraph 5: “may feel more nervous and uncomfortable.”"
+      },
+      {
+       "kind": "fill",
+       "q": "If bad things often happen to you, you are ___ .",
+       "answer": [
+        "unlucky"
+       ],
+       "explain": "Paragraphs 3 and 5: “unlucky.”"
+      },
+      {
+       "kind": "fill",
+       "q": "Something that is not changed by things is ___ .",
+       "answer": [
+        "unaffected"
+       ],
+       "explain": "Paragraph 5: people who don’t believe 13 is unlucky “are unaffected.”"
+      },
+      {
+       "kind": "fill",
+       "q": "Something you don’t know the reasons for is ___ .",
+       "answer": [
+        "unexplained"
+       ],
+       "explain": "Paragraph 2: “unexplained events.”"
+      },
+      {
+       "kind": "fill",
+       "q": "Something you can’t stop happening is ___ .",
+       "answer": [
+        "unavoidable"
+       ],
+       "explain": "Paragraph 1: “seven years of bad luck is unavoidable.”"
+      },
+      {
+       "kind": "fill",
+       "q": "If a set of things are not regular, they are ___ .",
+       "answer": [
+        "uneven"
+       ],
+       "explain": "Paragraph 4: “an uneven pair of chopsticks.”"
+      }
+     ]
+    },
+    {
+     "id": "u03-p2-ex-evb",
+     "type": "exercise",
+     "title": "B. Prefixes",
+     "instruction": "Fill in the blanks. Use the words from A, with or without the prefix un-.",
+     "instruction_fa": "جاهای خالی را با کلمه‌های تمرین A، با یا بدون un-، پر کن.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "fill",
+       "q": "I feel so ___ on this sofa that I could go to sleep on it.",
+       "answer": [
+        "comfortable"
+       ],
+       "bank": [
+        "comfortable",
+        "uncomfortable",
+        "lucky",
+        "unlucky",
+        "affected",
+        "unaffected",
+        "explained",
+        "unexplained",
+        "avoidable",
+        "unavoidable",
+        "even",
+        "uneven"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "My friend is so ___ that she wins things all the time.",
+       "answer": [
+        "lucky"
+       ],
+       "bank": [
+        "comfortable",
+        "uncomfortable",
+        "lucky",
+        "unlucky",
+        "affected",
+        "unaffected",
+        "explained",
+        "unexplained",
+        "avoidable",
+        "unavoidable",
+        "even",
+        "uneven"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "These pictures look ___ —the middle one is higher than the others.",
+       "answer": [
+        "uneven"
+       ],
+       "bank": [
+        "comfortable",
+        "uncomfortable",
+        "lucky",
+        "unlucky",
+        "affected",
+        "unaffected",
+        "explained",
+        "unexplained",
+        "avoidable",
+        "unavoidable",
+        "even",
+        "uneven"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "Some of the events leading up to the death of Princess Diana are still ___ .",
+       "answer": [
+        "unexplained"
+       ],
+       "bank": [
+        "comfortable",
+        "uncomfortable",
+        "lucky",
+        "unlucky",
+        "affected",
+        "unaffected",
+        "explained",
+        "unexplained",
+        "avoidable",
+        "unavoidable",
+        "even",
+        "uneven"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "Scott didn’t check his essay before he turned it in, so he made some simple and ___ mistakes.",
+       "answer": [
+        "avoidable"
+       ],
+       "bank": [
+        "comfortable",
+        "uncomfortable",
+        "lucky",
+        "unlucky",
+        "affected",
+        "unaffected",
+        "explained",
+        "unexplained",
+        "avoidable",
+        "unavoidable",
+        "even",
+        "uneven"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "Many of the houses on our street lost power after the storm but ours was ___ so we were fine.",
+       "answer": [
+        "unaffected"
+       ],
+       "bank": [
+        "comfortable",
+        "uncomfortable",
+        "lucky",
+        "unlucky",
+        "affected",
+        "unaffected",
+        "explained",
+        "unexplained",
+        "avoidable",
+        "unavoidable",
+        "even",
+        "uneven"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u03-p2-b14",
+     "type": "heading",
+     "level": 2,
+     "text": "What's Your Opinion?"
+    },
+    {
+     "id": "u03-p2-ex-op",
+     "type": "exercise",
+     "title": "What's Your Opinion?",
+     "instruction": "A. Do you think these things are lucky or unlucky? Check (✔) your answers. B. Discuss your answers with a partner.",
+     "instruction_fa": "به نظرت این کارها خوش‌شانسی می‌آورند یا بدشانسی؟ گفت‌وگو کن.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "walking under a ladder (Lucky / Unlucky)",
+       "model": "Unlucky. In many Western countries people say it brings bad luck. Also, something might fall on you!"
+      },
+      {
+       "kind": "open",
+       "q": "finding a cricket in the house (Lucky / Unlucky)",
+       "model": "Lucky. In China and some other countries, a cricket in the house is a sign of good luck."
+      },
+      {
+       "kind": "open",
+       "q": "sleeping with your head facing north (Lucky / Unlucky)",
+       "model": "Unlucky. In Japan, dead people are laid with their heads to the north, so people say it is unlucky."
+      },
+      {
+       "kind": "open",
+       "q": "trimming your nails at night (Lucky / Unlucky)",
+       "model": "Unlucky. My grandmother says we shouldn’t cut our nails at night. It is an old belief in many Asian countries."
+      },
+      {
+       "kind": "open",
+       "q": "knocking on wood (Lucky / Unlucky)",
+       "model": "Lucky. People knock on wood so their good luck continues."
+      }
+     ]
+    },
+    {
+     "id": "u03-p2-b16",
+     "type": "heading",
+     "level": 2,
+     "text": "Increasing Fluency"
+    },
+    {
+     "id": "u03-p2-ex-if",
+     "type": "exercise",
+     "title": "Increasing Fluency",
+     "instruction": "Scan the line to find the word on the left. Words may appear more than once. Can you finish in 15 seconds?",
+     "instruction_fa": "در هر ردیف، کلمه‌ی سمت چپ را (ممکن است بیش از یک بار باشد) سریع پیدا کن. ۱۵ ثانیه!",
+     "ref": null,
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "seem",
+       "options": [
+        "seem",
+        "seam",
+        "seen",
+        "seer",
+        "seem"
+       ],
+       "answer": [
+        0,
+        4
+       ],
+       "explain": "“seem” appears in column(s) a, e.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "close",
+       "options": [
+        "closer",
+        "lose",
+        "chose",
+        "close",
+        "closet"
+       ],
+       "answer": [
+        3
+       ],
+       "explain": "“close” appears in column(s) d.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "floor",
+       "options": [
+        "flour",
+        "floor",
+        "four",
+        "fool",
+        "flood"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "“floor” appears in column(s) b.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "boat",
+       "options": [
+        "boat",
+        "boot",
+        "bloat",
+        "boat",
+        "coat"
+       ],
+       "answer": [
+        0,
+        3
+       ],
+       "explain": "“boat” appears in column(s) a, d.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "date",
+       "options": [
+        "bate",
+        "late",
+        "date",
+        "dare",
+        "dale"
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "“date” appears in column(s) c.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "sweep",
+       "options": [
+        "sweet",
+        "sleep",
+        "swept",
+        "sweep",
+        "sweep"
+       ],
+       "answer": [
+        3,
+        4
+       ],
+       "explain": "“sweep” appears in column(s) d, e.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "keeps",
+       "options": [
+        "feeds",
+        "keeps",
+        "keep",
+        "leaps",
+        "jeeps"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "“keeps” appears in column(s) b.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "break",
+       "options": [
+        "break",
+        "beak",
+        "breaks",
+        "break",
+        "bread"
+       ],
+       "answer": [
+        0,
+        3
+       ],
+       "explain": "“break” appears in column(s) a, d.",
+       "multi": true
+      }
+     ],
+     "timed_seconds": 15
+    }
+   ]
+  },
+  {
+   "id": "u03-er",
+   "title": "Extensive Reading 3: The Phantom of the Opera",
+   "kind": "extensive",
+   "blocks": [
+    {
+     "id": "u03-er-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Extensive Reading 3: The Phantom of the Opera"
+    },
+    {
+     "id": "u03-er-b02",
+     "type": "heading",
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "id": "u03-er-b03",
+     "type": "instruction",
+     "text": "This extract from an Oxford Bookworms reader gives you the opportunity to read more in English. The more you read, the faster and more fluent you will become. The Phantom of the Opera is set in 1880, in the Paris Opera House in France. Everyone is talking about the Phantom of the Opera, the ghost that lives somewhere under the Opera House. Everyone is afraid of the ghost—the singers, the dancers, and the stage workers. But who has actually seen him? The extract you will read begins with one of the dancers telling the others that she has just seen the ghost.",
+     "fa": "مقدمه‌ی داستان: هرچه بیشتر بخوانی، سریع‌تر و روان‌تر می‌شوی."
+    },
+    {
+     "id": "u03-er-ex-a",
+     "type": "exercise",
+     "title": "Before Reading",
+     "instruction": "A. What do you think will happen in the extract? Check (✔) your answers.",
+     "instruction_fa": "حدس بزن در داستان چه اتفاقی می‌افتد؛ بعد از خواندن چک کن.",
+     "ref": "u03-er",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "What happens in the extract? (Check all that happen.)",
+       "options": [
+        "One of the dancers pretends to be the ghost.",
+        "The ghost appears on stage in the middle of a show.",
+        "Someone who saw the ghost is found dead.",
+        "The opera directors close the Opera House because everyone is afraid of the ghost."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "Joseph Buquet, who saw the ghost two days before, is found dead under the stage. The other things do not happen. This is a prediction task: check after reading.",
+       "multi": true
+      }
+     ]
+    },
+    {
+     "id": "u03-er-b05",
+     "type": "instruction",
+     "text": "B. Now read the extract to see what happens.",
+     "fa": "حالا داستان را بخوان تا ببینی چه می‌شود."
+    },
+    {
+     "id": "u03-er",
+     "type": "reading",
+     "title": "The Phantom of the Opera",
+     "source": "Extract from The Phantom of the Opera, retold by Jennifer Bassett for the Oxford Bookworms Library, Oxford University Press.",
+     "words": 691,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "“Quick!",
+        "Quick!",
+        "Close the door!",
+        "It’s him!”",
+        "Annie Sorelli ran into the dressing room, her face white."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "One of the girls ran and closed the door, and then they all turned to Annie Sorelli."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "“Who?",
+        "Where?",
+        "What’s the matter?” they cried."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "“It’s the ghost!” Annie said.",
+        "“In the passage.",
+        "I saw him.",
+        "He came through the wall in front of me!",
+        "And...and I saw his face!”"
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "Most of the girls were afraid, but one of them, a tall girl with black hair, laughed."
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "“Pooh!” she said.",
+        "“Everybody says they see the Opera ghost, but there isn’t really a ghost.",
+        "You saw a shadow on the wall.”",
+        "But she did not open the door or look into the passage."
+       ]
+      },
+      {
+       "n": 7,
+       "sentences": [
+        "“Lots of people see him,” a second girl said.",
+        "“Joseph Buquet saw him two days ago.",
+        "Don’t you remember?”"
+       ]
+      },
+      {
+       "n": 8,
+       "sentences": [
+        "Then all the girls began to talk at once."
+       ]
+      },
+      {
+       "n": 9,
+       "sentences": [
+        "“Joseph says the ghost is tall, and he wears a black evening coat.”"
+       ]
+      },
+      {
+       "n": 10,
+       "sentences": [
+        "“He has the head of a dead man, with a yellow face and no nose...”"
+       ]
+      },
+      {
+       "n": 11,
+       "sentences": [
+        "“...And no eyes—only black holes!”"
+       ]
+      },
+      {
+       "n": 12,
+       "sentences": [
+        "Then little Meg Giry spoke for the first time.",
+        "“Don’t talk about him.",
+        "He doesn’t like it.",
+        "My mother told me.”"
+       ]
+      },
+      {
+       "n": 13,
+       "sentences": [
+        "“Your mother?” the girl with black hair said.",
+        "“What does your mother know about the ghost?”"
+       ]
+      },
+      {
+       "n": 14,
+       "sentences": [
+        "“She says that Joseph Buquet is a fool.",
+        "The ghost doesn’t like people talking about him, and one day Joseph Buquet is going to be sorry, very sorry.”"
+       ]
+      },
+      {
+       "n": 15,
+       "sentences": [
+        "“But what does your mother know?",
+        "Tell us, tell us!” all the girls cried."
+       ]
+      },
+      {
+       "n": 16,
+       "sentences": [
+        "“Oh dear!” said Meg.",
+        "“But please don’t say a word to anyone.",
+        "You know my mother is the doorkeeper for some of the boxes in the Opera House.",
+        "Well, Box 5 is the ghost’s box!",
+        "He watches the operas from that box, and sometimes he leaves flowers for my mother!”"
+       ]
+      },
+      {
+       "n": 17,
+       "sentences": [
+        "“The ghost has a box!",
+        "And leaves flowers in it!”"
+       ]
+      },
+      {
+       "n": 18,
+       "sentences": [
+        "“Oh, Meg, your mother’s telling you stories!",
+        "How can the ghost have a box?”"
+       ]
+      },
+      {
+       "n": 19,
+       "sentences": [
+        "“It’s true, it’s true, I tell you!” Meg said.",
+        "“Nobody buys tickets for Box 5, but the ghost always comes to it on opera nights.”"
+       ]
+      },
+      {
+       "n": 20,
+       "sentences": [
+        "“So somebody does come there?”"
+       ]
+      },
+      {
+       "n": 21,
+       "sentences": [
+        "“Why, no!...The ghost comes, but there is nobody there.”"
+       ]
+      },
+      {
+       "n": 22,
+       "sentences": [
+        "The performers looked at Meg.",
+        "“But how does your mother know?” one of them asked."
+       ]
+      },
+      {
+       "n": 23,
+       "sentences": [
+        "“There’s no man in a black evening coat with a yellow face.",
+        "That’s all wrong.",
+        "My mother never sees the ghost in Box 5, but she hears him!",
+        "He talks to her, but there is nobody there!",
+        "And he doesn’t like people talking about him!”"
+       ]
+      },
+      {
+       "n": 24,
+       "sentences": [
+        "But that evening the performers could not stop talking about the Opera ghost.",
+        "They talked before the opera, all through the opera, and after the opera.",
+        "But they talked very quietly, and they looked behind them before they spoke."
+       ]
+      },
+      {
+       "n": 25,
+       "sentences": [
+        "When the opera finished, the girls went back to their dressing room.",
+        "Suddenly, they heard somebody in the passage, and Madame Giry, Meg’s mother, ran into the room.",
+        "She was a fat, motherly woman, with a red, happy face.",
+        "But tonight her face was white."
+       ]
+      },
+      {
+       "n": 26,
+       "sentences": [
+        "“Oh girls.” she cried.",
+        "“Joseph Buquet is dead!",
+        "You know he works a long way down, on the fourth floor under the stage.",
+        "The other stage workers found his dead body there an hour ago—with a rope around his neck!”"
+       ]
+      },
+      {
+       "n": 27,
+       "sentences": [
+        "“It’s the ghost!” cried Meg Giry.",
+        "“The ghost killed him!”"
+       ]
+      },
+      {
+       "n": 28,
+       "sentences": [
+        "The Opera House was famous, and the directors of the Opera House were very important men.",
+        "It was the first week of work for the two new directors, Monsieur Armand Moncharmin and Monsieur Firmin Richard.",
+        "In the directors’ office the next day, the two men talked about Joseph Buquet."
+       ]
+      },
+      {
+       "n": 29,
+       "sentences": [
+        "“It was an accident,” Monsieur Armand said angrily.",
+        "“Or Buquet killed himself.”"
+       ]
+      },
+      {
+       "n": 30,
+       "sentences": [
+        "“An accident?...Killed himself?” Monsieur Firmin said.",
+        "“Which story do you want, my friend?",
+        "Or do you want the story of the ghost?”"
+       ]
+      },
+      {
+       "n": 31,
+       "sentences": [
+        "“Don’t talk to me about ghosts!” Monsieur Armand said.",
+        "“We have 1,500 people working for us in this Opera House, and everybody is talking about the ghost.",
+        "They’re all crazy!",
+        "I don’t want to hear about the ghost, OK?”"
+       ]
+      }
+     ],
+     "numbered": false,
+     "audio": "CD 1 Track 10"
+    },
+    {
+     "id": "u03-er-b07",
+     "type": "heading",
+     "level": 2,
+     "text": "After Reading"
+    },
+    {
+     "id": "u03-er-ex-ar",
+     "type": "exercise",
+     "title": "After Reading",
+     "instruction": "Answer the questions.",
+     "instruction_fa": "به سؤال‌ها جواب بده.",
+     "ref": "u03-er",
+     "items": [
+      {
+       "kind": "open",
+       "q": "What did Annie see in the passage?",
+       "model": "She saw the ghost. He came through the wall in front of her, and she saw his face.",
+       "keywords": [
+        "ghost"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "According to Meg’s mother, what does the ghost dislike?",
+       "model": "He doesn’t like people talking about him.",
+       "keywords": [
+        "talking about him"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "What did the ghost leave in the box for Madame Giry?",
+       "model": "He sometimes left flowers for her in Box 5.",
+       "keywords": [
+        "flowers"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "What did Monsieur Armand Moncharmin think happened to Joseph Buquet?",
+       "model": "He thought it was an accident, or that Buquet killed himself.",
+       "keywords": [
+        "accident",
+        "killed himself"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u03-er-b09",
+     "type": "heading",
+     "level": 2,
+     "text": "Thinking About the Story"
+    },
+    {
+     "id": "u03-er-ex-ts",
+     "type": "exercise",
+     "title": "Thinking About the Story",
+     "instruction": "Answer the questions.",
+     "instruction_fa": "نظرت را درباره‌ی داستان بگو.",
+     "ref": "u03-er",
+     "items": [
+      {
+       "kind": "open",
+       "q": "Did you enjoy reading the extract? Do you want to read more about the phantom and the opera house?",
+       "model": "Yes, I enjoyed it. It is a little scary, and I want to know who the ghost really is."
+      },
+      {
+       "kind": "open",
+       "q": "What do you think happened to Joseph Buquet?",
+       "model": "I think the ghost killed him because Joseph talked about him too much. Meg’s mother said he would be sorry."
+      },
+      {
+       "kind": "open",
+       "q": "What do you think will happen at the opera house?",
+       "model": "I think more strange things will happen, and the new directors will have problems with the ghost."
+      }
+     ]
+    },
+    {
+     "id": "u03-er-b11",
+     "type": "heading",
+     "level": 2,
+     "text": "Timed Repeated Reading"
+    },
+    {
+     "id": "u03-er-ex-trr",
+     "type": "exercise",
+     "title": "Timed Repeated Reading",
+     "instruction": "How many words can you read in one minute? Follow the instructions to practice increasing your reading speed.",
+     "instruction_fa": "در یک دقیقه چند کلمه می‌خوانی؟ سه بار تمرین کن و هر بار سریع‌تر بخوان.",
+     "ref": "u03-er",
+     "items": [
+      {
+       "kind": "note",
+       "q": "Time yourself. Read the extract for one minute. When you stop, underline the last word you read and write “first” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Go back to the beginning of the extract. Read again for one minute. Try to read faster this time. When you stop, underline the last word you read and write “second” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Go back to the beginning of the extract. Read again for one minute. Try to read even faster this time. When you stop, underline the last word you read and write “third” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Count the number of words you read each time. Record the three numbers on the Timed Repeated Reading Chart on page 169."
+      }
+     ]
+    },
+    {
+     "id": "u03-er-b13",
+     "type": "chart",
+     "title": "Timed Repeated Reading Chart",
+     "note": "Record your three one-minute word counts on the chart on page 169."
+    }
+   ]
+  }
+ ],
+ "strategies": [
+  "Comprehension: Finding Main Ideas in Paragraphs",
+  "Fluency: Predicting the Topic"
+ ]
+}

@@ -1,0 +1,1781 @@
+{
+ "schema": 1,
+ "id": "unit-02",
+ "number": 2,
+ "title": "Sleep",
+ "pages": [
+  15,
+  28
+ ],
+ "pdf_pages": [
+  21,
+  34
+ ],
+ "sections": [
+  {
+   "id": "u02-intro",
+   "title": "Unit 2: Sleep",
+   "kind": "intro",
+   "blocks": [
+    {
+     "id": "u02-intro-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Unit 2: Sleep"
+    },
+    {
+     "id": "u02-intro-b02",
+     "type": "skill",
+     "title": "Reading Strategies",
+     "text": "Comprehension: Identifying Meaning from Context\nFluency: Skimming for the Main Idea"
+    },
+    {
+     "id": "u02-intro-ex-warmup",
+     "type": "exercise",
+     "title": "Discuss the questions.",
+     "instruction": "Discuss the questions.",
+     "instruction_fa": "درباره‌ی این سؤال‌ها گفت‌وگو کن.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "How much sleep do you think most people need?",
+       "model": "I think most people need about seven or eight hours of sleep every night.",
+       "keywords": [
+        "hours"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "Do you think you get enough sleep?",
+       "model": "No, I don’t. I often go to bed after midnight and get up early, so I usually sleep only six hours."
+      }
+     ]
+    },
+    {
+     "id": "u02-intro-b04",
+     "type": "instruction",
+     "text": "This unit is about sleep. In Part 1, you will read about how much sleep people need. In Part 2, you will read about a university student’s sleeping habits. The unit is followed by Extensive Reading 2, which is an extract from a book called The President’s Murderer. It is about a man who is afraid to sleep, because he is being chased by police.",
+     "fa": "این درس درباره‌ی خواب است."
+    }
+   ]
+  },
+  {
+   "id": "u02-p1",
+   "title": "Part 1: Getting Enough Sleep",
+   "kind": "part1",
+   "blocks": [
+    {
+     "id": "u02-p1-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Part 1: Getting Enough Sleep"
+    },
+    {
+     "id": "u02-p1-b02",
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading"
+    },
+    {
+     "id": "u02-p1-ex-before",
+     "type": "exercise",
+     "title": "Before Reading",
+     "instruction": "Discuss the questions.",
+     "instruction_fa": "درباره‌ی این سؤال‌ها گفت‌وگو کن.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "Do teenagers need more sleep than other people?",
+       "model": "Yes, I think so. Teenagers are growing and they study a lot, so they need more sleep than adults.",
+       "keywords": [
+        "more",
+        "nine hours"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "Have you ever fallen asleep in a public place?",
+       "model": "Yes. Once I fell asleep on the bus on my way home from school because I was very tired."
+      }
+     ]
+    },
+    {
+     "id": "u02-p1-b04",
+     "type": "skill",
+     "title": "Comprehension Strategy: Identifying Meaning from Context",
+     "text": "You can often work out the meaning of words you don’t know from the words and phrases nearby. Try to work out the part of speech (noun, verb, adjective, adverb) of the new word. Look at the sentences before and after the word. They may use words with the same meaning, or with the opposite meaning."
+    },
+    {
+     "id": "u02-p1-ex-a",
+     "type": "exercise",
+     "title": "A. Identifying Meaning from Context",
+     "instruction": "Find the words in bold in the text. Use the strategy to work out the meanings, then circle the answers.",
+     "instruction_fa": "معنی کلمه‌های پررنگ را از روی متن حدس بزن: هم‌معنی است یا متضاد؟",
+     "ref": "u02-r1",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "Nodded off (par. 1) probably has ___ to “stay awake.”",
+       "options": [
+        "a similar meaning",
+        "the opposite meaning"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Some students find it hard to stay awake, and a few have “nodded off completely” = fallen asleep, the opposite of staying awake."
+      },
+      {
+       "kind": "mcq",
+       "q": "Sleep deprivation (par. 4) probably has ___ to “not getting the amount of sleep someone needs.”",
+       "options": [
+        "a similar meaning",
+        "the opposite meaning"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Paragraph 4 starts: “Teenagers aren’t the only ones who aren’t getting enough sleep. … sleep deprivation is becoming part of the culture.”"
+      },
+      {
+       "kind": "mcq",
+       "q": "Impaired (par. 6) probably has ___ to “badly affected.”",
+       "options": [
+        "a similar meaning",
+        "the opposite meaning"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "The sentence before says work or studies “can be badly affected”; then “their ability to drive can also be impaired.”"
+      }
+     ]
+    },
+    {
+     "id": "u02-p1-b06",
+     "type": "instruction",
+     "text": "B. Read the text again and answer the questions that follow.",
+     "fa": "متن را دوباره بخوان و به سؤال‌های بعد جواب بده."
+    },
+    {
+     "id": "u02-r1",
+     "type": "reading",
+     "title": "Getting Enough Sleep",
+     "words": 415,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "The lecture hall is filled with about 60 students, all around 18 or 19 years old.",
+        "The professor is explaining a point about economic theory to the class.",
+        "It is nine o’clock in the morning, but some of the students seem to be finding it hard to stay awake.",
+        "A few have nodded off completely.",
+        "It could be that they are bored with the lecture.",
+        "But, according to researchers, it is more likely that they simply haven’t had enough sleep."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "Experts say that most teenagers need about nine hours of sleep a night.",
+        "This is more than either adults or children need.",
+        "For most adults, seven to eight hours a night is generally enough, although the exact amount is different for each person.",
+        "Infants, who need about 16 hours a day, are the only age group that needs more sleep than teenagers."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "However, research shows that many teenagers are not getting the amount of sleep they need.",
+        "In one survey, around half the teenagers interviewed said they slept an average of six hours a night.",
+        "That is three hours less than experts say they should get."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "Teenagers aren’t the only ones who aren’t getting enough sleep.",
+        "In many societies, sleep deprivation is becoming part of the culture.",
+        "When people “work hard and play hard,” there is not much time left for sleep.",
+        "These people often see the symptoms of sleep deprivation as part of normal life.",
+        "For example, a person might think he or she is yawning because of boredom.",
+        "In fact, experts say it means they probably haven’t had enough sleep."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "The problem can get worse over time.",
+        "When people have too little sleep over a long period, they build up a “sleep debt.”",
+        "If a person misses one hour of sleep every night for a week, then by the end of the week he or she will need to catch up on seven hours of sleep."
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "The effects of sleep deprivation can be serious.",
+        "Research shows that people who don’t get enough sleep find it hard to make decisions.",
+        "Their work or studies can be badly affected.",
+        "Their ability to drive can also be impaired.",
+        "Thousands of traffic accidents each year are caused by sleep deprived people.",
+        "In addition, long-term sleep disorders can cause high blood pressure and may lead to heart attacks."
+       ]
+      },
+      {
+       "n": 7,
+       "sentences": [
+        "Drinking coffee, or soft drinks with caffeine, cannot help people who are sleep deprived.",
+        "There is only one thing to do if you feel sleepy: start going to bed earlier."
+       ]
+      }
+     ],
+     "audio": "CD 1 Track 5"
+    },
+    {
+     "id": "u02-p1-b08",
+     "type": "vocab",
+     "items": [
+      {
+       "word": "nodded off",
+       "def": "fell asleep (without wanting to)",
+       "example": "A few have nodded off completely."
+      },
+      {
+       "word": "experts",
+       "def": "people with special knowledge or skills",
+       "example": "Experts say that most teenagers need about nine hours of sleep a night."
+      },
+      {
+       "word": "average",
+       "def": "the usual amount: more on some nights and less on other nights",
+       "example": "They slept an average of six hours a night."
+      },
+      {
+       "word": "sleep deprivation",
+       "def": "not getting the amount of sleep you need",
+       "example": "In many societies, sleep deprivation is becoming part of the culture."
+      },
+      {
+       "word": "symptoms",
+       "def": "signs of an illness or problem",
+       "example": "These people often see the symptoms of sleep deprivation as part of normal life."
+      },
+      {
+       "word": "debt",
+       "def": "something you must pay back",
+       "example": "They build up a “sleep debt.”"
+      },
+      {
+       "word": "impaired",
+       "def": "badly affected; made weaker",
+       "example": "Their ability to drive can also be impaired."
+      },
+      {
+       "word": "disorders",
+       "def": "illnesses; health problems",
+       "example": "Long-term sleep disorders can cause high blood pressure."
+      }
+     ]
+    },
+    {
+     "id": "u02-p1-b09",
+     "type": "heading",
+     "level": 2,
+     "text": "Checking Comprehension"
+    },
+    {
+     "id": "u02-p1-ex-cca",
+     "type": "exercise",
+     "title": "A. Checking Comprehension",
+     "instruction": "These sentences are false. Complete the new sentences with correct information.",
+     "instruction_fa": "این جمله‌ها غلط‌اند؛ جمله‌ی درست را با اطلاعات متن کامل کن.",
+     "ref": "u02-r1",
+     "items": [
+      {
+       "kind": "fill",
+       "q": "Adults need the same amount of sleep as teenagers. → Adults need ___ .",
+       "answer": [
+        "seven to eight hours of sleep a night"
+       ],
+       "alts": [
+        [
+         "less sleep than teenagers",
+         "seven to eight hours",
+         "7–8 hours of sleep",
+         "less sleep"
+        ]
+       ],
+       "explain": "Paragraph 2: teenagers need about nine hours; for most adults seven to eight hours is enough."
+      },
+      {
+       "kind": "fill",
+       "q": "Teenagers should probably sleep about six hours every night. → Teenagers should probably sleep about ___ .",
+       "answer": [
+        "nine hours every night"
+       ],
+       "alts": [
+        [
+         "nine hours",
+         "9 hours",
+         "nine hours a night"
+        ]
+       ],
+       "explain": "Paragraph 2: most teenagers need about nine hours of sleep a night."
+      },
+      {
+       "kind": "fill",
+       "q": "Infants need less sleep than adults. → Infants need ___ .",
+       "answer": [
+        "more sleep than adults"
+       ],
+       "alts": [
+        [
+         "about 16 hours a day",
+         "more sleep than adults (about 16 hours a day)",
+         "16 hours of sleep a day"
+        ]
+       ],
+       "explain": "Paragraph 2: infants need about 16 hours a day—more than any other age group."
+      },
+      {
+       "kind": "fill",
+       "q": "People yawn when they are bored. → People yawn when ___ .",
+       "answer": [
+        "they haven’t had enough sleep"
+       ],
+       "alts": [
+        [
+         "they have not had enough sleep",
+         "they are sleep deprived",
+         "they are tired",
+         "they don't get enough sleep"
+        ]
+       ],
+       "explain": "Paragraph 4: yawning probably means they haven’t had enough sleep, not boredom."
+      },
+      {
+       "kind": "fill",
+       "q": "Drivers with sleeping problems cause a few traffic accidents each year. → Drivers with sleeping problems cause ___ .",
+       "answer": [
+        "thousands of traffic accidents each year"
+       ],
+       "alts": [
+        [
+         "thousands of accidents each year",
+         "thousands of traffic accidents"
+        ]
+       ],
+       "explain": "Paragraph 6: thousands of traffic accidents each year are caused by sleep deprived people."
+      },
+      {
+       "kind": "fill",
+       "q": "Coffee helps people who have sleep problems. → Coffee ___ .",
+       "answer": [
+        "cannot help people who are sleep deprived"
+       ],
+       "alts": [
+        [
+         "doesn’t help people who have sleep problems",
+         "cannot help people who have sleep problems",
+         "does not help"
+        ]
+       ],
+       "explain": "Paragraph 7: coffee or drinks with caffeine cannot help people who are sleep deprived."
+      }
+     ]
+    },
+    {
+     "id": "u02-p1-ex-ccb",
+     "type": "exercise",
+     "title": "B. Checking Comprehension",
+     "instruction": "Fill in the blanks with these words: sixteen, impair, cause, caffeine, seven, nod off.",
+     "instruction_fa": "جاهای خالی را با این کلمه‌ها پر کن.",
+     "ref": "u02-r1",
+     "items": [
+      {
+       "kind": "fill",
+       "q": "Every day, adults should get at least (1) ___ hours of sleep, while infants need around (2) ___ hours of sleep.",
+       "answer": [
+        "seven",
+        "sixteen"
+       ],
+       "bank": [
+        "sixteen",
+        "impair",
+        "cause",
+        "caffeine",
+        "seven",
+        "nod off"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "Sleep disorders can (3) ___ serious problems.",
+       "answer": [
+        "cause"
+       ],
+       "bank": [
+        "sixteen",
+        "impair",
+        "cause",
+        "caffeine",
+        "seven",
+        "nod off"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "Not sleeping enough can (4) ___ your ability to make decisions.",
+       "answer": [
+        "impair"
+       ],
+       "bank": [
+        "sixteen",
+        "impair",
+        "cause",
+        "caffeine",
+        "seven",
+        "nod off"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "People who (5) ___ while they are driving might have a traffic accident.",
+       "answer": [
+        "nod off"
+       ],
+       "bank": [
+        "sixteen",
+        "impair",
+        "cause",
+        "caffeine",
+        "seven",
+        "nod off"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "(6) ___ cannot solve sleep problems.",
+       "answer": [
+        "Caffeine"
+       ],
+       "alts": [
+        [
+         "caffeine"
+        ]
+       ],
+       "bank": [
+        "sixteen",
+        "impair",
+        "cause",
+        "caffeine",
+        "seven",
+        "nod off"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u02-p1-b12",
+     "type": "heading",
+     "level": 2,
+     "text": "Looking at Vocabulary in Context"
+    },
+    {
+     "id": "u02-p1-ex-va",
+     "type": "exercise",
+     "title": "A. Vocabulary in Context",
+     "instruction": "Find the words in bold in the text. Circle the correct definitions.",
+     "instruction_fa": "تعریف درست هر کلمه‌ی پررنگ را انتخاب کن.",
+     "ref": "u02-r1",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "Experts (par. 2) are people ___",
+       "options": [
+        "with special knowledge or skills",
+        "who are not paid for their work"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Experts know a lot about a subject—here, researchers who study sleep."
+      },
+      {
+       "kind": "mcq",
+       "q": "If you sleep for an average (par. 3) of six hours a night, you sleep for ___",
+       "options": [
+        "exactly six hours every night",
+        "more on some nights and less other nights"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "An average is the middle amount, so some nights are longer and some shorter."
+      },
+      {
+       "kind": "mcq",
+       "q": "Deprivation (par. 4) means ___",
+       "options": [
+        "having enough of something",
+        "not having enough of something"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Sleep deprivation = not getting enough sleep."
+      },
+      {
+       "kind": "mcq",
+       "q": "Symptoms (par. 4) of an illness are the ___ of the illness.",
+       "options": [
+        "signs",
+        "causes"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Yawning is given as a sign (symptom) of sleep deprivation."
+      },
+      {
+       "kind": "mcq",
+       "q": "A debt (par. 5) is ___",
+       "options": [
+        "something you must pay back",
+        "a special advantage"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "A “sleep debt” is sleep you must catch up on (pay back) later."
+      },
+      {
+       "kind": "mcq",
+       "q": "Disorders (par. 6) are ___",
+       "options": [
+        "illnesses",
+        "accidents"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Sleep disorders are health problems that can cause high blood pressure."
+      }
+     ]
+    },
+    {
+     "id": "u02-p1-ex-vb",
+     "type": "exercise",
+     "title": "B. Vocabulary in Context",
+     "instruction": "Fill in the blanks with the words in bold from A. Be sure to use the correct forms.",
+     "instruction_fa": "جاهای خالی را با کلمه‌های پررنگ تمرین A (به شکل درست) پر کن.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "fill",
+       "q": "Sandy took out many loans for medical school, so it will take him a long time to pay off his ___ .",
+       "answer": [
+        "debts"
+       ],
+       "alts": [
+        [
+         "debt"
+        ]
+       ],
+       "bank": [
+        "experts",
+        "average",
+        "deprivation",
+        "symptoms",
+        "debt",
+        "disorders"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "I want the advice of an ___ , so I hired the best lawyer in town.",
+       "answer": [
+        "expert"
+       ],
+       "bank": [
+        "experts",
+        "average",
+        "deprivation",
+        "symptoms",
+        "debt",
+        "disorders"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "The ___ temperature in San Francisco during the summer is 17 degrees.",
+       "answer": [
+        "average"
+       ],
+       "bank": [
+        "experts",
+        "average",
+        "deprivation",
+        "symptoms",
+        "debt",
+        "disorders"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "That medical practice takes care of people with eating ___ .",
+       "answer": [
+        "disorders"
+       ],
+       "bank": [
+        "experts",
+        "average",
+        "deprivation",
+        "symptoms",
+        "debt",
+        "disorders"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "Food ___ is a big problem in many African countries.",
+       "answer": [
+        "deprivation"
+       ],
+       "bank": [
+        "experts",
+        "average",
+        "deprivation",
+        "symptoms",
+        "debt",
+        "disorders"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "Common ___ of the flu include fever, sore throat, and pain.",
+       "answer": [
+        "symptoms"
+       ],
+       "bank": [
+        "experts",
+        "average",
+        "deprivation",
+        "symptoms",
+        "debt",
+        "disorders"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u02-p1-b15",
+     "type": "heading",
+     "level": 2,
+     "text": "What's Your Opinion?"
+    },
+    {
+     "id": "u02-p1-ex-op",
+     "type": "exercise",
+     "title": "What's Your Opinion?",
+     "instruction": "A. Do you agree or disagree with the statements? Check (✔) your answers. B. Discuss your answers with a partner.",
+     "instruction_fa": "با این جمله‌ها موافقی یا مخالف؟ با هم‌کلاسی‌ات گفت‌وگو کن.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "It’s OK to sleep in class if you’re tired. (Agree / Disagree / Not sure)",
+       "model": "I disagree. It is not polite to the teacher. It is better to go to bed earlier the night before."
+      },
+      {
+       "kind": "open",
+       "q": "I can make good decisions even when I’m tired. (Agree / Disagree / Not sure)",
+       "model": "I disagree. The text says tired people find it hard to make decisions, and I make mistakes when I’m tired too."
+      },
+      {
+       "kind": "open",
+       "q": "I sleep longer hours on the weekend. (Agree / Disagree / Not sure)",
+       "model": "I agree. On Fridays I sleep until ten o’clock because I don’t have classes."
+      },
+      {
+       "kind": "open",
+       "q": "I often drink caffeine to help me stay awake. (Agree / Disagree / Not sure)",
+       "model": "I agree. I drink tea or coffee when I study at night, but I know it doesn’t solve the problem."
+      },
+      {
+       "kind": "open",
+       "q": "People who are tired shouldn’t be allowed to drive. (Agree / Disagree / Not sure)",
+       "model": "I agree. Thousands of accidents are caused by tired drivers, so it is dangerous."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "u02-p2",
+   "title": "Part 2: The Experts Are Wrong!",
+   "kind": "part2",
+   "blocks": [
+    {
+     "id": "u02-p2-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Part 2: The Experts Are Wrong!"
+    },
+    {
+     "id": "u02-p2-b02",
+     "type": "heading",
+     "level": 2,
+     "text": "Before Reading"
+    },
+    {
+     "id": "u02-p2-ex-before",
+     "type": "exercise",
+     "title": "Before Reading",
+     "instruction": "Discuss the questions.",
+     "instruction_fa": "درباره‌ی این سؤال‌ها گفت‌وگو کن.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "What is your usual daily routine?",
+       "model": "I get up at seven, go to university from eight to two, have lunch, and study in the afternoon. I go to bed at about midnight."
+      },
+      {
+       "kind": "open",
+       "q": "Do you sleep more or less than other people your age?",
+       "model": "I think I sleep less than other people my age. I usually sleep six hours because I study late."
+      }
+     ]
+    },
+    {
+     "id": "u02-p2-b04",
+     "type": "skill",
+     "title": "Fluency Strategy: Skimming for the Main Idea",
+     "text": "Skimming is reading fast to understand the writer’s main idea, or message. Read the title, the first paragraph, and the first sentences in the other paragraphs. Then read the last paragraph. Read quickly; details are not important."
+    },
+    {
+     "id": "u02-p2-ex-a",
+     "type": "exercise",
+     "title": "A. Skimming for the Main Idea",
+     "instruction": "Use the strategy to skim the text. Circle the main idea.",
+     "instruction_fa": "متن را سریع بخوان (skim) و ایده‌ی اصلی را انتخاب کن.",
+     "ref": "u02-r2",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "What is the main idea of the text?",
+       "options": [
+        "Experts think my sleep habits are unhealthy.",
+        "Some world leaders have been famous for not sleeping much.",
+        "Don’t listen to expert advice about sleeping if you want to be successful."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "The title (“The Experts Are Wrong!”) and the last paragraph (“if you want to be successful, then don’t listen to the experts”) give the main idea; a and b are details."
+      }
+     ]
+    },
+    {
+     "id": "u02-p2-ex-b",
+     "type": "exercise",
+     "title": "B. Timed Reading",
+     "instruction": "Read the whole text quickly. Record your reading time below and on the chart on page 169.",
+     "instruction_fa": "کل متن را سریع بخوان و زمانت را ثبت کن.",
+     "ref": "u02-r2",
+     "items": [
+      {
+       "kind": "note",
+       "q": "Start: ___  Finish: ___  Reading Time: ___"
+      }
+     ]
+    },
+    {
+     "id": "u02-r2",
+     "type": "reading",
+     "title": "The Experts Are Wrong!",
+     "source": "Posted by: Young-soo Kim, August 4th",
+     "words": 403,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "I am a 17-year-old high school student in Seoul, Korea.",
+        "I also work part-time at a store that my parents own, so I am very busy.",
+        "I only have time to sleep three or four hours each night."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "I know this is less than experts say we need, but I don’t plan to change.",
+        "I think a lot of expert advice is unrealistic.",
+        "If you slept the number of hours that they recommend, you would spend a third of your life sleeping.",
+        "If I slept that much, I would never have time to do all the things I do now."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "During the week, my day begins at six o’clock.",
+        "From seven in the morning to seven in the evening, I go to school and attend classes, participate in club activities, and study.",
+        "From seven to nine in the evening, I go to a private school called a hagwon to study for university entrance exams.",
+        "At ten o’clock, I go to my parents’ store and work until two in the morning.",
+        "I go to sleep from about two-thirty until my day starts again at six o’clock.",
+        "On the weekend, I work longer hours at the store, and I usually get to sleep in until eight."
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "Experts might think that my sleeping habits aren’t healthy.",
+        "Some might even say I have a sleep disorder, but I don’t think I have a problem.",
+        "I feel very healthy and full of energy.",
+        "I am never sick.",
+        "Well, I’m almost never sick.",
+        "Sometimes I have colds, but I take vitamins to get over them quickly.",
+        "I exercise nearly every day.",
+        "I also play soccer at school, and I go to a gym on the weekend."
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "I think you have to push yourself to be really successful.",
+        "I want to get a good job and earn a lot of money, so I need to work hard and get into a good university.",
+        "I can afford to have less sleep now if it means I’ll have a better chance in a future job interview.",
+        "World leaders like John F.",
+        "Kennedy and Margaret Thatcher were famous for not sleeping much.",
+        "If it worked for the President of the United States and the Prime Minister of Britain, then it can’t be such a bad idea."
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "Here is my advice: if you want to be successful, then don’t listen to the experts.",
+        "Some of them don’t understand what it takes to get ahead."
+       ]
+      }
+     ],
+     "audio": "CD 1 Track 6",
+     "timed": true
+    },
+    {
+     "id": "u02-p2-b08",
+     "type": "heading",
+     "level": 2,
+     "text": "Checking Fluency and Comprehension"
+    },
+    {
+     "id": "u02-p2-ex-cf",
+     "type": "exercise",
+     "title": "A. Checking Fluency and Comprehension",
+     "instruction": "Complete the sentences. Do not look back at the text.",
+     "instruction_fa": "بدون نگاه کردن به متن جمله‌ها را کامل کن.",
+     "ref": "u02-r2",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "Young-soo studies at a hagwon ___",
+       "options": [
+        "from seven in the morning to seven in the evening.",
+        "in the morning, from two-thirty to six o’clock.",
+        "in the evening, from seven o’clock to nine o’clock."
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "Paragraph 3: “From seven to nine in the evening, I go to a private school called a hagwon.”"
+      },
+      {
+       "kind": "mcq",
+       "q": "After studying at a private school, Young-soo ___",
+       "options": [
+        "goes to sleep.",
+        "works at a part-time job.",
+        "plays soccer."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Paragraph 3: at ten o’clock he goes to his parents’ store and works until two in the morning."
+      },
+      {
+       "kind": "mcq",
+       "q": "On weekends, Young-soo gets up ___ on weekdays.",
+       "options": [
+        "later than",
+        "earlier than",
+        "at the same time as"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "Weekdays he starts at six; on the weekend he sleeps in until eight."
+      },
+      {
+       "kind": "mcq",
+       "q": "Young-soo takes vitamins to ___",
+       "options": [
+        "get more sleep.",
+        "feel better when he’s sick.",
+        "study and exercise more often."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Paragraph 4: “Sometimes I have colds, but I take vitamins to get over them quickly.”"
+      },
+      {
+       "kind": "mcq",
+       "q": "To get ahead in life, Young-soo thinks he should ___",
+       "options": [
+        "listen to world leaders.",
+        "work hard and stay healthy.",
+        "sleep less than three hours a night."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "He says you have to push yourself and work hard, and he exercises and feels healthy. He sleeps three or four hours, not less than three."
+      }
+     ]
+    },
+    {
+     "id": "u02-p2-b10",
+     "type": "instruction",
+     "text": "B. Check your answers with a partner. Record your score on page 169.",
+     "fa": "جواب‌هایت را با هم‌کلاسی‌ات چک کن و نمره‌ات را ثبت کن."
+    },
+    {
+     "id": "u02-p2-b11",
+     "type": "heading",
+     "level": 2,
+     "text": "Expanding Vocabulary"
+    },
+    {
+     "id": "u02-p2-ex-eva",
+     "type": "exercise",
+     "title": "A. Word Formation",
+     "instruction": "Find the verbs or adjectives in the text that are related to these nouns.",
+     "instruction_fa": "فعل یا صفتِ مربوط به این اسم‌ها را در متن پیدا کن.",
+     "ref": "u02-r2",
+     "items": [
+      {
+       "kind": "fill",
+       "q": "recommendation (par. 2) → ___",
+       "answer": [
+        "recommend"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "attendance (par. 3) → ___",
+       "answer": [
+        "attend"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "participation (par. 3) → ___",
+       "answer": [
+        "participate"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "health (par. 4) → ___",
+       "answer": [
+        "healthy"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "success (par. 5) → ___",
+       "answer": [
+        "successful"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "fame (par. 5) → ___",
+       "answer": [
+        "famous"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u02-p2-ex-evb",
+     "type": "exercise",
+     "title": "B. Word Formation",
+     "instruction": "Fill in the blanks with the nouns, adjectives, or verbs from A.",
+     "instruction_fa": "جاهای خالی را با اسم، صفت یا فعل‌های تمرین A پر کن.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "fill",
+       "q": "The doctor says I am very fit and ___ .",
+       "answer": [
+        "healthy"
+       ],
+       "bank": [
+        "recommendation",
+        "recommend",
+        "attendance",
+        "attend",
+        "participation",
+        "participate",
+        "health",
+        "healthy",
+        "success",
+        "successful",
+        "fame",
+        "famous"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "You need to work hard to be ___ in your career.",
+       "answer": [
+        "successful"
+       ],
+       "bank": [
+        "recommendation",
+        "recommend",
+        "attendance",
+        "attend",
+        "participation",
+        "participate",
+        "health",
+        "healthy",
+        "success",
+        "successful",
+        "fame",
+        "famous"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "I didn’t understand what everyone was talking about, so I couldn’t really ___ in their conversation.",
+       "answer": [
+        "participate"
+       ],
+       "bank": [
+        "recommendation",
+        "recommend",
+        "attendance",
+        "attend",
+        "participation",
+        "participate",
+        "health",
+        "healthy",
+        "success",
+        "successful",
+        "fame",
+        "famous"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "When Penelope Cruz started starring in Hollywood films, her ___ spread around the world.",
+       "answer": [
+        "fame"
+       ],
+       "bank": [
+        "recommendation",
+        "recommend",
+        "attendance",
+        "attend",
+        "participation",
+        "participate",
+        "health",
+        "healthy",
+        "success",
+        "successful",
+        "fame",
+        "famous"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "I chose the restaurant because of a friend’s ___ .",
+       "answer": [
+        "recommendation"
+       ],
+       "bank": [
+        "recommendation",
+        "recommend",
+        "attendance",
+        "attend",
+        "participation",
+        "participate",
+        "health",
+        "healthy",
+        "success",
+        "successful",
+        "fame",
+        "famous"
+       ]
+      },
+      {
+       "kind": "fill",
+       "q": "I missed lots of classes last semester, so the college said my ___ must improve this year.",
+       "answer": [
+        "attendance"
+       ],
+       "bank": [
+        "recommendation",
+        "recommend",
+        "attendance",
+        "attend",
+        "participation",
+        "participate",
+        "health",
+        "healthy",
+        "success",
+        "successful",
+        "fame",
+        "famous"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u02-p2-b14",
+     "type": "heading",
+     "level": 2,
+     "text": "What's Your Opinion?"
+    },
+    {
+     "id": "u02-p2-ex-op",
+     "type": "exercise",
+     "title": "What's Your Opinion?",
+     "instruction": "A. How often do you do these things? Check (✔) your answers. B. Discuss your answers with a partner. Who do you think has better habits?",
+     "instruction_fa": "هر کدام از این کارها را چقدر انجام می‌دهی؟ با هم‌کلاسی‌ات مقایسه کن.",
+     "ref": null,
+     "items": [
+      {
+       "kind": "open",
+       "q": "sleep more than eight hours a night (Often / Sometimes / Never)",
+       "model": "Sometimes. I sleep more than eight hours only on the weekend."
+      },
+      {
+       "kind": "open",
+       "q": "study late at night (Often / Sometimes / Never)",
+       "model": "Often. I study late before exams, but then I feel tired the next day."
+      },
+      {
+       "kind": "open",
+       "q": "exercise on the weekend (Often / Sometimes / Never)",
+       "model": "Sometimes. I go hiking in the mountains on some Fridays."
+      },
+      {
+       "kind": "open",
+       "q": "take vitamins (Often / Sometimes / Never)",
+       "model": "Never. I try to eat fruit and vegetables instead."
+      },
+      {
+       "kind": "open",
+       "q": "get sick (Often / Sometimes / Never)",
+       "model": "Sometimes. I usually get a cold once or twice in winter."
+      }
+     ]
+    },
+    {
+     "id": "u02-p2-b16",
+     "type": "heading",
+     "level": 2,
+     "text": "Increasing Fluency"
+    },
+    {
+     "id": "u02-p2-ex-if",
+     "type": "exercise",
+     "title": "Increasing Fluency",
+     "instruction": "Scan the line to find the word on the left. Words may appear more than once. Can you finish in 15 seconds?",
+     "instruction_fa": "در هر ردیف، کلمه‌ی سمت چپ را (ممکن است بیش از یک بار باشد) سریع پیدا کن. ۱۵ ثانیه!",
+     "ref": null,
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "hours",
+       "options": [
+        "ours",
+        "hour",
+        "hours",
+        "sours",
+        "fours"
+       ],
+       "answer": [
+        2
+       ],
+       "explain": "“hours” appears in column(s) c.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "spend",
+       "options": [
+        "spend",
+        "sped",
+        "spent",
+        "send",
+        "spend"
+       ],
+       "answer": [
+        0,
+        4
+       ],
+       "explain": "“spend” appears in column(s) a, e.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "colds",
+       "options": [
+        "cold",
+        "colds",
+        "scold",
+        "sold",
+        "holds"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "“colds” appears in column(s) b.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "push",
+       "options": [
+        "plush",
+        "bush",
+        "posh",
+        "push",
+        "rush"
+       ],
+       "answer": [
+        3
+       ],
+       "explain": "“push” appears in column(s) d.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "sleep",
+       "options": [
+        "sleep",
+        "sheep",
+        "sleep",
+        "sleet",
+        "seep"
+       ],
+       "answer": [
+        0,
+        2
+       ],
+       "explain": "“sleep” appears in column(s) a, c.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "nearly",
+       "options": [
+        "yearly",
+        "nearly",
+        "nearly",
+        "early",
+        "pearly"
+       ],
+       "answer": [
+        1,
+        2
+       ],
+       "explain": "“nearly” appears in column(s) b, c.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "stay",
+       "options": [
+        "stray",
+        "stay",
+        "stays",
+        "slay",
+        "clay"
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "“stay” appears in column(s) b.",
+       "multi": true
+      },
+      {
+       "kind": "mcq",
+       "q": "takes",
+       "options": [
+        "takes",
+        "stake",
+        "taker",
+        "steak",
+        "tales"
+       ],
+       "answer": [
+        0
+       ],
+       "explain": "“takes” appears in column(s) a.",
+       "multi": true
+      }
+     ],
+     "timed_seconds": 15
+    }
+   ]
+  },
+  {
+   "id": "u02-er",
+   "title": "Extensive Reading 2: The President's Murderer",
+   "kind": "extensive",
+   "blocks": [
+    {
+     "id": "u02-er-b01",
+     "type": "heading",
+     "level": 1,
+     "text": "Extensive Reading 2: The President’s Murderer"
+    },
+    {
+     "id": "u02-er-b02",
+     "type": "heading",
+     "level": 2,
+     "text": "Introduction"
+    },
+    {
+     "id": "u02-er-b03",
+     "type": "instruction",
+     "text": "This extract from an Oxford Bookworms reader gives you the opportunity to read more in English. The more you read, the faster and more fluent you will become. The President’s Murderer is about a police hunt for a man named Alex Dinon. He was found guilty of murdering the President. He was put in jail for life, but he escaped. The police almost caught him but he got away. They have been searching for him for the last 24 hours. Both Dinon and the police are very tired. The extract you will read starts with the Chief of Police, Eva Hine, speaking to Felix, a young police inspector.",
+     "fa": "مقدمه‌ی داستان: هرچه بیشتر بخوانی، سریع‌تر و روان‌تر می‌شوی."
+    },
+    {
+     "id": "u02-er-ex-a",
+     "type": "exercise",
+     "title": "Before Reading",
+     "instruction": "A. What do you think will happen in the extract? Check (✔) your answers.",
+     "instruction_fa": "حدس بزن در داستان چه اتفاقی می‌افتد؛ بعد از خواندن چک کن.",
+     "ref": "u02-er",
+     "items": [
+      {
+       "kind": "mcq",
+       "q": "What happens in the extract? (Check all that happen.)",
+       "options": [
+        "Dinon falls asleep, and the police catch him.",
+        "Dinon falls asleep, and an old lady finds him.",
+        "The police inspector falls asleep, and Dinon gets away.",
+        "The Chief of Police brings Dinon back to jail."
+       ],
+       "answer": [
+        1
+       ],
+       "explain": "Dinon sleeps under some trees in a field and an old woman, Marta, finds him. The police do not catch him in this extract. This is a prediction task: check after reading.",
+       "multi": true
+      }
+     ]
+    },
+    {
+     "id": "u02-er-b05",
+     "type": "instruction",
+     "text": "B. Now read the extract to see what happens.",
+     "fa": "حالا داستان را بخوان تا ببینی چه می‌شود."
+    },
+    {
+     "id": "u02-er",
+     "type": "reading",
+     "title": "The President’s Murderer",
+     "source": "Extract from The President’s Murderer, by Jennifer Bassett, in the Oxford Bookworms Library, Oxford University Press.",
+     "words": 738,
+     "paragraphs": [
+      {
+       "n": 1,
+       "sentences": [
+        "“What are you saying?",
+        "You lost him?” the Chief of Police said angrily."
+       ]
+      },
+      {
+       "n": 2,
+       "sentences": [
+        "The young police inspector in front of her was tired.",
+        "Very tired.",
+        "He wanted to sit down, but people did not sit down in the Chief’s office.",
+        "They stood and waited, and perhaps the Chief said, “Sit down.”",
+        "Then they sat down—but not before."
+       ]
+      },
+      {
+       "n": 3,
+       "sentences": [
+        "So the inspector stood.",
+        "“I’m sorry, Chief,” he said.",
+        "“We couldn’t find him in the trees.",
+        "We looked all night, but it was dark and...”"
+       ]
+      },
+      {
+       "n": 4,
+       "sentences": [
+        "The Chief of Police put her hands on the desk in front of her.",
+        "“You had five men with you, Inspector, and two dogs.",
+        "And you couldn’t find him!”"
+       ]
+      },
+      {
+       "n": 5,
+       "sentences": [
+        "Eva Hine, the Chief of Police, was a tall woman of about fifty.",
+        "Her eyes were gray and very cold.",
+        "Dangerous eyes.",
+        "When Eva Hine said “Jump!,” people jumped.",
+        "They did not ask questions first."
+       ]
+      },
+      {
+       "n": 6,
+       "sentences": [
+        "The inspector waited, and the Chief of Police looked at him coldly.",
+        "“What are you waiting for?” she asked.",
+        "“Go out and find him!",
+        "Three months ago this man—Alex Dinon—killed the President of our country.",
+        "He’s a murderer—a dangerous man.",
+        "Twenty-four hours ago he escaped from prison, and our new President wants him back in prison—today!",
+        "Now!",
+        "At once!”"
+       ]
+      },
+      {
+       "n": 7,
+       "sentences": [
+        "The inspector quickly left the room."
+       ]
+      },
+      {
+       "n": 8,
+       "sentences": [
+        "His name was Felix, and he was thirty-three years old.",
+        "That was young for an inspector, but he was a good policeman.",
+        "He liked his job, and worked long hours, but he was sometimes afraid of Eva Hine, the Chief of Police."
+       ]
+      },
+      {
+       "n": 9,
+       "sentences": [
+        "Ten minutes later he was back in his office, and Adam came into his room.",
+        "Adam was twenty-five, and usually worked with Felix on important jobs."
+       ]
+      },
+      {
+       "n": 10,
+       "sentences": [
+        "“What did the Chief say?” Adam asked."
+       ]
+      },
+      {
+       "n": 11,
+       "sentences": [
+        "“Find Dinon quickly,” Felix said.",
+        "“So, let’s begin.",
+        "Have we got photographs of Dinon?",
+        "And what about his family?”"
+       ]
+      },
+      {
+       "n": 12,
+       "sentences": [
+        "Adam put some photographs on the desk.",
+        "“He’s got a wife and two young children,” he said."
+       ]
+      },
+      {
+       "n": 13,
+       "sentences": [
+        "“Right.",
+        "I want photographs on television and in all the newspapers.",
+        "Four men can watch his house and family, day and night—four hours on, and four hours off.",
+        "Next, I want policemen at all the airports and...”"
+       ]
+      },
+      {
+       "n": 14,
+       "sentences": [
+        "Telephones rang, and people came and went in the office.",
+        "Felix and Adam worked on, late into the night."
+       ]
+      },
+      {
+       "n": 15,
+       "sentences": [
+        "The next morning Alex Dinon was forty kilometers south of the prison.",
+        "He moved quickly and stayed away from towns and villages.",
+        "It was winter and the weather was cold, so there were not many people in the fields.",
+        "He looked behind him often, but nobody saw him and nobody followed him."
+       ]
+      },
+      {
+       "n": 16,
+       "sentences": [
+        "At midday he found a quiet field and lay down under some small trees.",
+        "He slept at once."
+       ]
+      },
+      {
+       "n": 17,
+       "sentences": [
+        "At about three o’clock Alex opened his eyes, and saw an old woman in front of him."
+       ]
+      },
+      {
+       "n": 18,
+       "sentences": [
+        "“What are you doing in my field, young man?” she said.",
+        "Alex sat up quickly.",
+        "“I’m sorry,” he said.",
+        "“I was tired, and needed some sleep.",
+        "I’m going now.”"
+       ]
+      },
+      {
+       "n": 19,
+       "sentences": [
+        "“You’re very dirty,” the old woman said.",
+        "“Look at you!",
+        "Where are you going?”"
+       ]
+      },
+      {
+       "n": 20,
+       "sentences": [
+        "“North,” Alex said.",
+        "He stood up and began to move away."
+       ]
+      },
+      {
+       "n": 21,
+       "sentences": [
+        "“Don’t run away.",
+        "I’m only an old woman.”",
+        "She looked at him carefully.",
+        "“You’re dirty, and hungry, and tired...and afraid.",
+        "Am I right?”"
+       ]
+      },
+      {
+       "n": 22,
+       "sentences": [
+        "Alex smiled slowly.",
+        "“Yes,” he said."
+       ]
+      },
+      {
+       "n": 23,
+       "sentences": [
+        "“Well, come back to my house and have some food.",
+        "And you can have some of my husband’s old clothes.",
+        "He died last winter.”"
+       ]
+      },
+      {
+       "n": 24,
+       "sentences": [
+        "Alex looked at her.",
+        "It was true.",
+        "He was hungry and tired and dirty.",
+        "And afraid...but not of this old woman.",
+        "“Thank you very much,” he said."
+       ]
+      },
+      {
+       "n": 25,
+       "sentences": [
+        "The old woman’s name was Marta.",
+        "Her house was very small, but she put some wonderful hot food in front of Alex.",
+        "He ate quickly, and Marta watched him."
+       ]
+      },
+      {
+       "n": 26,
+       "sentences": [
+        "“Oh, you were hungry,” she laughed."
+       ]
+      },
+      {
+       "n": 27,
+       "sentences": [
+        "Alex smiled, but did not stop eating."
+       ]
+      },
+      {
+       "n": 28,
+       "sentences": [
+        "Marta found some old clothes for him, and then made some coffee.",
+        "She said nothing, but watched him with a smile.",
+        "Alex finished eating and drank some coffee.",
+        "He began to feel better."
+       ]
+      },
+      {
+       "n": 29,
+       "sentences": [
+        "“How did you escape from prison?” Marta asked suddenly."
+       ]
+      },
+      {
+       "n": 30,
+       "sentences": [
+        "Alex’s face went white.",
+        "He stared at Marta and said nothing."
+       ]
+      },
+      {
+       "n": 31,
+       "sentences": [
+        "Marta laughed.",
+        "“It’s all right,” she said.",
+        "“I’m not afraid of the President’s murderer.",
+        "You can stay here tonight, Alex Dinon, and have a good sleep.",
+        "I don’t like the police, and I’m not going to tell them.”"
+       ]
+      }
+     ],
+     "numbered": false,
+     "audio": "CD 1 Track 7"
+    },
+    {
+     "id": "u02-er-b07",
+     "type": "heading",
+     "level": 2,
+     "text": "After Reading"
+    },
+    {
+     "id": "u02-er-ex-ar",
+     "type": "exercise",
+     "title": "After Reading",
+     "instruction": "Answer the questions.",
+     "instruction_fa": "به سؤال‌ها جواب بده.",
+     "ref": "u02-er",
+     "items": [
+      {
+       "kind": "open",
+       "q": "Why is the Chief of Police angry?",
+       "model": "Because the inspector lost Dinon. He had five men and two dogs, but he couldn’t find him in the trees.",
+       "keywords": [
+        "lost",
+        "couldn’t find"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "What does Felix want to put on television and in newspapers?",
+       "model": "He wants to put photographs of Dinon on television and in all the newspapers.",
+       "keywords": [
+        "photographs"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "Where does Dinon go to sleep?",
+       "model": "He goes to sleep under some small trees in a quiet field.",
+       "keywords": [
+        "field",
+        "trees"
+       ]
+      },
+      {
+       "kind": "open",
+       "q": "How does Marta help Dinon?",
+       "model": "She gives him hot food, coffee, and her dead husband’s old clothes, and she lets him stay at her house for the night. She won’t tell the police.",
+       "keywords": [
+        "food",
+        "clothes",
+        "stay"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "u02-er-b09",
+     "type": "heading",
+     "level": 2,
+     "text": "Thinking About the Story"
+    },
+    {
+     "id": "u02-er-ex-ts",
+     "type": "exercise",
+     "title": "Thinking About the Story",
+     "instruction": "Answer the questions.",
+     "instruction_fa": "نظرت را درباره‌ی داستان بگو.",
+     "ref": "u02-er",
+     "items": [
+      {
+       "kind": "open",
+       "q": "Did you enjoy reading the extract? Do you want to read more about the President’s murderer?",
+       "model": "Yes, I enjoyed it. I want to know if Alex really killed the President and if the police find him."
+      },
+      {
+       "kind": "open",
+       "q": "Why do you think Marta helped Alex Dinon?",
+       "model": "I think she was kind and lonely because her husband died. She also doesn’t like the police."
+      },
+      {
+       "kind": "open",
+       "q": "Do you think the police will catch Alex?",
+       "model": "I think the police will catch him in the end, because Felix is a good policeman and his photo is on TV."
+      }
+     ]
+    },
+    {
+     "id": "u02-er-b11",
+     "type": "heading",
+     "level": 2,
+     "text": "Timed Repeated Reading"
+    },
+    {
+     "id": "u02-er-ex-trr",
+     "type": "exercise",
+     "title": "Timed Repeated Reading",
+     "instruction": "How many words can you read in one minute? Follow the instructions to practice increasing your reading speed.",
+     "instruction_fa": "در یک دقیقه چند کلمه می‌خوانی؟ سه بار تمرین کن و هر بار سریع‌تر بخوان.",
+     "ref": "u02-er",
+     "items": [
+      {
+       "kind": "note",
+       "q": "Time yourself. Read the extract for one minute. When you stop, underline the last word you read and write “first” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Go back to the beginning of the extract. Read again for one minute. Try to read faster this time. When you stop, underline the last word you read and write “second” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Go back to the beginning of the extract. Read again for one minute. Try to read even faster this time. When you stop, underline the last word you read and write “third” in the margin."
+      },
+      {
+       "kind": "note",
+       "q": "Count the number of words you read each time. Record the three numbers on the Timed Repeated Reading Chart on page 169."
+      }
+     ]
+    },
+    {
+     "id": "u02-er-b13",
+     "type": "chart",
+     "title": "Timed Repeated Reading Chart",
+     "note": "Record your three one-minute word counts on the chart on page 169."
+    }
+   ]
+  }
+ ],
+ "strategies": [
+  "Comprehension: Identifying Meaning from Context",
+  "Fluency: Skimming for the Main Idea"
+ ]
+}
